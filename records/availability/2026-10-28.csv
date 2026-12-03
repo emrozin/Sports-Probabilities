@@ -129,7 +129,7 @@ player_id,name,team,position,status,chance_this_round,chance_next_round,news,new
 119,João Pedro Loureiro da Costa,Brighton,DEF,available,,,,,174,0,0.18,0.61,4.5
 116,Lewis Dunk,Brighton,DEF,available,100.0,100.0,,2026-09-22T09:30:09.629652Z,569,6,0.03,0.11,4.5
 504,Luka Vušković,Brighton,DEF,available,,,,,707,8,1.24,0.18,5.2
-130,Mats Wieffer,Brighton,DEF,doubtful,25.0,75.0,Knee injury - 75% chance of playing,2026-09-04T09:30:08.612904Z,156,2,0.12,0.13,4.8
+130,Mats Wieffer,Brighton,DEF,available,25.0,100.0,,2026-09-04T09:30:08.612904Z,156,2,0.12,0.13,4.8
 115,Maxim De Cuyper,Brighton,DEF,available,,,,,670,8,1.85,1.08,5.3
 120,Michael Svoboda,Brighton,DEF,available,,,,,5,0,0.00,0.00,5.0
 114,Olivier Boscagli,Brighton,DEF,available,,,,,629,8,0.14,0.78,4.5
@@ -155,7 +155,7 @@ player_id,name,team,position,status,chance_this_round,chance_next_round,news,new
 134,Nehemiah Oriola,Brighton,MID,available,,,,,0,0,0.00,0.00,4.4
 124,Pascal Groß,Brighton,MID,available,,,,,700,8,2.16,1.51,6.2
 133,Tom Watson,Brighton,MID,unavailable,0.0,0.0,Has joined Leicester City on loan for the rest of the season,2026-08-03T14:05:44.459483Z,0,0,0.00,0.00,5.0
-122,Yankuba Minteh,Brighton,MID,doubtful,50.0,75.0,Leg injury - 75% chance of playing,2026-08-14T18:00:06.418033Z,0,0,0.00,0.00,5.8
+122,Yankuba Minteh,Brighton,MID,available,50.0,100.0,,2026-08-14T18:00:06.418033Z,0,0,0.00,0.00,5.8
 129,Yasin Ayari,Brighton,MID,available,100.0,100.0,,2026-08-30T18:00:07.935334Z,574,7,1.46,0.23,5.4
 658,Younes Ibrahim,Brighton,MID,available,,,,,0,0,0.00,0.00,4.5
 135,Zadok Yohanna,Brighton,MID,injured,0.0,0.0,Unspecified injury - Expected back 31 Oct,2026-09-10T13:00:08.617941Z,12,0,0.00,0.03,4.8
@@ -247,7 +247,7 @@ player_id,name,team,position,status,chance_this_round,chance_next_round,news,new
 224,Eddie Nketiah,Crystal Palace,FWD,available,100.0,100.0,,2026-09-12T14:00:09.427136Z,239,3,1.13,0.63,5.4
 223,Jean-Philippe Mateta,Crystal Palace,FWD,available,100.0,100.0,,2026-08-28T21:00:08.020382Z,152,2,1.96,0.03,6.3
 222,Jørgen Strand Larsen,Crystal Palace,FWD,doubtful,75.0,75.0,Ankle injury - 75% chance of playing,2026-10-23T17:00:09.672494Z,440,5,1.41,0.53,6.0
-198,Dean Henderson,Crystal Palace,GK,doubtful,50.0,75.0,Foot injury - 75% chance of playing,2026-09-12T14:00:09.378740Z,270,3,0.00,0.00,4.9
+198,Dean Henderson,Crystal Palace,GK,available,50.0,100.0,,2026-09-12T14:00:09.378740Z,270,3,0.00,0.00,4.9
 555,Remi Matthews,Crystal Palace,GK,available,,,,,0,0,0.00,0.00,4.0
 199,Walter Benítez,Crystal Palace,GK,available,,,,,450,5,0.00,0.00,4.5
 210,Adam Wharton,Crystal Palace,MID,available,100.0,100.0,,2026-07-23T12:01:23.498963Z,706,8,0.18,1.22,5.4
@@ -457,7 +457,7 @@ player_id,name,team,position,status,chance_this_round,chance_next_round,news,new
 368,Dominik Szoboszlai,Liverpool,MID,injured,0.0,0.0,Hamstring injury - Unknown return date,2026-10-17T15:00:08.293301Z,471,6,1.52,1.06,6.7
 374,Endo Wataru,Liverpool,MID,available,100.0,100.0,,2026-07-23T12:01:23.612529Z,0,0,0.00,0.00,4.8
 370,Federico Chiesa,Liverpool,MID,available,100.0,100.0,,2026-08-27T13:30:07.598926Z,2,0,0.00,0.00,5.3
-366,Florian Wirtz,Liverpool,MID,doubtful,,75.0,Ankle injury - 75% chance of playing,2026-10-25T17:00:09.888666Z,621,8,1.23,1.03,7.2
+366,Florian Wirtz,Liverpool,MID,available,,100.0,,2026-10-25T17:00:09.888666Z,621,8,1.23,1.03,7.2
 383,Harvey Elliott,Liverpool,MID,unavailable,0.0,0.0,Has joined Valencia on loan for the rest of the season,2026-09-02T16:05:49.104326Z,0,0,0.00,0.00,5.4
 378,James McConnell,Liverpool,MID,available,,,,,0,0,0.00,0.00,4.4
 381,Lewis Koumas,Liverpool,MID,available,,,,,120,1,0.43,0.01,5.0
@@ -647,7 +647,7 @@ player_id,name,team,position,status,chance_this_round,chance_next_round,news,new
 533,Nordi Mukiele,Sunderland,DEF,available,100.0,100.0,,2026-08-09T08:30:05.954750Z,591,7,0.83,0.34,5.4
 535,Omar Alderete,Sunderland,DEF,available,100.0,100.0,,2026-08-09T08:30:05.962393Z,119,1,0.00,0.01,4.8
 536,Reinildo Mandava,Sunderland,DEF,available,100.0,100.0,,2026-09-12T21:30:09.421687Z,612,7,0.00,0.34,4.4
-541,Thomas Meunier,Sunderland,DEF,doubtful,75.0,75.0,Groin injury - 75% chance of playing,2026-10-10T16:30:09.200467Z,429,6,0.49,0.58,4.4
+541,Thomas Meunier,Sunderland,DEF,available,75.0,100.0,,2026-10-10T16:30:09.200467Z,429,6,0.49,0.58,4.4
 534,Trai Hume,Sunderland,DEF,available,,,,,476,5,0.16,0.35,4.2
 552,Brian Brobbey,Sunderland,FWD,available,75.0,100.0,,2026-10-19T11:00:09.674071Z,463,6,3.17,0.13,5.7
 651,Juan Angulo,Sunderland,FWD,available,,,,,9,0,0.00,0.00,4.5
