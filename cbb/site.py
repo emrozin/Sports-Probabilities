@@ -557,7 +557,7 @@ def conference_tournament_odds() -> dict | None:
     d = data()
     if "conference_odds" not in d:
         result = None
-        with connect() as conn:
+        with connect() if DB_PATH.exists() else closing(sqlite3.connect(":memory:")) as conn:
             if conn.execute("SELECT name FROM sqlite_master WHERE name = 'cbb_conference_odds'").fetchone():
                 odds = pd.read_sql("SELECT * FROM cbb_conference_odds", conn)
                 if not odds.empty:

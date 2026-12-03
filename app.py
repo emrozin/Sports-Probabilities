@@ -1002,3 +1002,5 @@ def home(request: Request):
     import overview
     return overview.today_page(request)
 app.include_router(overview_router)
+from scoreboard import router as scoreboard_router  # noqa: E402
+app.include_router(scoreboard_router)

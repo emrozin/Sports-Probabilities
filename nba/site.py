@@ -332,6 +332,8 @@ def sportsbook_props(games: pd.DataFrame, today: str) -> tuple[list[dict], dict 
     """The model against DraftKings' prop lines (nba/prop_lines.py): today's and tomorrow's biggest
     disagreements, and the record on settled lines."""
     from nba.prop_lines import compare, scores
+    if not DB_PATH.exists():
+        return [], None
     with connect() as conn:
         if conn.execute("SELECT name FROM sqlite_master WHERE name = 'nba_prop_lines'").fetchone() is None:
             return [], None

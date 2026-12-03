@@ -1234,3 +1234,11 @@ tr.is-mine th[scope="row"]::before { content: "★ "; color: var(--accent); }
 /* track records: each week's games fold away, newest week open */
 .week-games { margin-top: 0.75rem; max-width: none; color: inherit; }
 .week-games > summary { margin-bottom: 0.75rem; }
+
+/* the scoreboard: every model's live record */
+.dev-table.scoreboard { max-width: 52rem; width: 100%; }
+.dev-table.scoreboard tbody th { text-align: left; }
+.dev-table.scoreboard tr:nth-last-child(2) th, .dev-table.scoreboard tr:nth-last-child(2) td { font-weight: inherit; }
+.dev-table.scoreboard td.up { color: var(--good, #1a7f37); }
+.dev-table.scoreboard td.down { color: var(--bad, #b3261e); }
+@media (max-width: 640px) { .scoreboard .wide-only { display: none; } }

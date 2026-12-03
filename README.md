@@ -91,8 +91,16 @@ Pulling ratings toward each squad's value (FPL prices or Transfermarkt valuation
 | Rounds 1–10 | 0.9558 | **0.9492** | 0.9500 | 0.9473 |
 | Rounds 11–38 | 0.9800 | 0.9826 | **0.9797** | 0.9605 |
 
-The fading version closes 11% of the overall gap to the market, and about two-thirds of the gap in rounds 1–10. One caveat: on the tuning seasons the full-strength version scored slightly better, so the held-out seasons decided between two finalists. The fading version is preferred because, by design, it can't cause the late-season loss. It isn't used for live predictions yet.
+The fading version closes 11% of the overall gap to the market, and about two-thirds of the gap in rounds 1–10. One caveat: on the tuning seasons the full-strength version scored slightly better, so the held-out seasons decided between two finalists. The fading version is preferred because, by design, it can't cause the late-season loss. It isn't used for live predictions yet. **Update (December 2026):** once Championship matches were added to rate promoted teams, squad value stopped helping: on top of that data no setting beat the model on the tuning seasons, and the chosen one made the held-out seasons worse (0.9757 to 0.9769). Both fix the same thing. So it stays out (`epl/experiments.py`).
 
+
+### What didn't help (`epl/experiments.py`)
+
+Tested in December 2026, each chosen on 2016/17-2020/21 and checked once on 2021/22-2025/26 (held-out log loss; the current model scores 0.9757):
+
+- **An Elo rating blended in** (20% Elo, the best share on the tuning seasons): 0.9754. Unlike the cross-league European model, which gained from Elo, the Premier League model is far ahead of a plain Elo rating (0.9834), so mixing it in barely moves it; not worth the extra parts.
+- **Short rest** (3 days or fewer since a club's previous Premier League or European match): it fitted well on the tuning seasons and then made the held-out ones worse (0.9760 to 0.9776 on those matches), the sign of fitting noise. **A European game midweek** made no difference. The NFL model found the same for byes and short weeks.
+- **Squad value** on top of the Championship data (above).
 ## NFL
 
 Data: every game since 1999 from [nflverse](https://github.com/nflverse/nfldata) (scores, spreads, totals, moneylines from 2006, starting quarterbacks, rest days, weather), plus weekly team and player stats with expected points added (EPA) from [nflverse-data](https://github.com/nflverse/nflverse-data): about 126,000 player-games, in the same database.
@@ -290,7 +298,7 @@ So the site's **Betting** page leads with that verdict and recommends a stake of
 
 ## Website
 
-A FastAPI app with Jinja templates, currently run locally. Tabs in the header switch between the sports. Every game is a card in the two teams' own colors (`colors.py`; when two teams' colors are too alike, the away team wears its second one), with big win chances, the model's bar next to the betting market's, and a tag where the model and the market disagree by 5 points or more. Team pages chart the model's win chance for each game (and, for NFL teams, the model's rating week by week, refitted as it stood at the time). The site follows the device's light or dark mode, works on phones, and keeps longer explanations behind "How to read this". Premier League pages (with the same menu and layout as the other soccer competitions: Upcoming, Results, Table and odds, Club ratings, Track record):
+A FastAPI app with Jinja templates, currently run locally. Tabs in the header switch between the sports. Every game is a card in the two teams' own colors (`colors.py`; when two teams' colors are too alike, the away team wears its second one), with big win chances, the model's bar next to the betting market's, and a tag where the model and the market disagree by 5 points or more. Team pages chart the model's win chance for each game (and, for NFL teams, the model's rating week by week, refitted as it stood at the time). The site follows the device's light or dark mode, works on phones, and keeps longer explanations behind "How to read this". **The scoreboard** (`/scoreboard/`, `scoreboard.py`) puts every model's live record side by side: games, the chance it typically gave what happened, how often its favorite won, and the betting market's typical chance on the same games. Premier League pages (with the same menu and layout as the other soccer competitions: Upcoming, Results, Table and odds, Club ratings, Track record):
 
 - **Upcoming:** next fixtures with model probabilities next to the bookmakers' odds
 - **Match pages:** exact-score grid, over/under (with the market's view), both teams to score
@@ -341,7 +349,7 @@ College football (`/cfb/`) and college basketball (`/cbb/`) pages: upcoming game
 - **One command updates everything:** `update.py` runs the results, xG, backtest, fixtures, prediction and availability steps in order, stopping at the first failure.
 - **Automatic updates on the Mac:** `scheduled/install.sh` sets up a macOS launchd job that runs `update.py --record` every day at 10:07 and 17:37, and a quick late-news run (`update.py --record --late`: the NBA injury report, predictions, ESPN's lines and the bet log) at 18:37, before most tip-offs, since lines are slow to catch up with late scratches (each runs once on waking if the Mac was asleep), logging to `logs/update.log`; `scheduled/status.sh` shows how the last runs went. The update now takes too long for GitHub's free runners with the NBA backtest, so the scheduled GitHub run is switched off (its manual button still works) and the records are committed from the Mac: after every run, `scheduled/push_records.sh` commits whatever changed in `records/` (and nothing else) and pushes it, so the public track record stays current. It needs Git on the command line to have a saved GitHub login once (`brew install gh`, `gh auth login`, `gh auth setup-git`); `scheduled/status.sh` shows the last push.
 - **GitHub Actions** runs the test suite on every push, and used to run the update for every sport and commit new predictions to `records/` before kickoff. If one sport's data source fails, the others still update.
-- **303 pytest tests** cover the importers (including format quirks and source changes), the model (valid probabilities, recovering known team strengths from simulated leagues, no look-ahead in the backtest), the prediction record (nothing changes after kickoff), the simulator, the NFL importers, models and player projections (including that nothing uses the game being predicted), the college and NBA importers, models, player lineups and props, ESPN's feeds (read from saved samples), playoff and conference title simulations (including tiebreakers), the betting rule (stakes, settling, the bankroll simulation, the live log and line movement), back-to-backs and the "why" breakdowns, search, the page cache, preseason ratings, spreads and totals, the European cups and leagues (ESPN's feed, the Europe-wide ratings, two-legged ties and the season simulations), the sportsbook prop lines, the Premier League fixtures from ESPN's schedule, and every sport's website. Tests use simulated leagues and temporary databases, never real data or the network.
+- **307 pytest tests** cover the importers (including format quirks and source changes), the model (valid probabilities, recovering known team strengths from simulated leagues, no look-ahead in the backtest), the prediction record (nothing changes after kickoff), the simulator, the NFL importers, models and player projections (including that nothing uses the game being predicted), the college and NBA importers, models, player lineups and props, ESPN's feeds (read from saved samples), playoff and conference title simulations (including tiebreakers), the betting rule (stakes, settling, the bankroll simulation, the live log and line movement), back-to-backs and the "why" breakdowns, search, the page cache, preseason ratings, spreads and totals, the European cups and leagues (ESPN's feed, the Europe-wide ratings, two-legged ties and the season simulations), the sportsbook prop lines, the Premier League fixtures from ESPN's schedule, and every sport's website. Tests use simulated leagues and temporary databases, never real data or the network.
 
 ## Project structure
 
@@ -356,6 +364,7 @@ espn.py                 Betting lines from ESPN for NBA and college games, saved
 betting.py              The betting rule: edges, Kelly stakes, past-season test, the live bet log and line movement
 betting_experiments.py  What was tried to improve the rule, tested on held-out seasons
 overview.py             The Today (home), Betting, Search and How it works pages
+scoreboard.py           Every model's live record against the market, on one page
 betting_lines.py        Spreads and totals: the betting rule tried on point spreads and over/unders
 warm_cache.py           The update's last step: precomputes slow page data into data/cache/
 college.py              Shared parts of the college game pages (form, head to head, why this pick)
@@ -369,6 +378,7 @@ epl/                    Premier League
   import_understat.py     Understat xG; fills in results before football-data.co.uk posts them
   import_fixtures.py      Upcoming fixtures and pre-match odds
   import_espn_fixtures.py The next three weeks of fixtures, from ESPN's schedule (football-data.co.uk only lists the next round)
+  experiments.py          Ideas tested and not used: squad value with Championship data, an Elo blend, rest and European games
   model.py                The model, backtest and scoring
   run_backtest.py         Saves walk-forward backtest predictions
   predict_upcoming.py     Predicts upcoming matches and records them before kickoff
@@ -483,7 +493,6 @@ pytest                        # run the tests
 - Betting lines for the current college football season, to compare upcoming games with the market
 - Player availability: decide after a season of the team-news experiment whether it replaces the Premier League forecast (and try the same for the other soccer leagues)
 - Test the model-market blend with pre-match (not closing) odds, once they're collected
-- Use the fading squad-value adjustment for live predictions
 
 ## Acknowledgements
 

@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% block title %}Scoreboard | Sports probabilities{% endblock %}
+
+{% block content %}
+<div class="intro">
+  <h1>Scoreboard</h1>
+  <p class="lede">How every model has done on its live forecasts, saved before each game, next to the betting market.</p>
+  <details class="explain">
+    <summary>How to read this</summary>
+    <p><strong>Typical chance</strong> is the chance a forecast usually gave what actually happened: its log loss turned back into a probability, so higher is better, and a forecast that's confident and wrong is punished hard. Two-outcome sports (a winner and a loser) score far higher than soccer's three outcomes, so compare each row with its own market, not with other sports.</p>
+    <p>The model and the market are compared only on the games where the market's odds were saved, so neither gets an easier set. A few weeks of games swing these numbers a lot; each sport's backtest, on thousands of past games, is the steadier evidence until the live record grows.</p>
+  </details>
+</div>
+
+<div class="table-wrap">
+  <table class="dev-table scoreboard">
+    <thead>
+      <tr>
+        <th scope="col">Model</th>
+        <th scope="col" class="num">Games</th>
+        <th scope="col" class="num"><abbr title="The chance the model typically gave what happened, on all its live games">Typical chance</abbr></th>
+        <th scope="col" class="num wide-only"><abbr title="Two-outcome sports: how often the team the model gave over 50% won">Favorite won</abbr></th>
+        <th scope="col" class="num wide-only"><abbr title="Games with the market's odds saved">With odds</abbr></th>
+        <th scope="col" class="num">Model</th>
+        <th scope="col" class="num">Market</th>
+        <th scope="col" class="num"><abbr title="Model minus market, in percentage points of typical chance (30 or more games with odds)">Gap</abbr></th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for r in rows %}
+      <tr>
+        <th scope="row"><a href="{{ r.url }}">{{ r.sport }}</a>{% if r.since %}<span class="muted small block">since {{ r.since }}</span>{% endif %}</th>
+        {% if r.games %}
+        <td class="num">{{ r.games }}</td>
+        <td class="num"><strong>{{ r.model }}%</strong></td>
+        <td class="num wide-only">{{ r.favorite ~ '%' if r.favorite else '–' }}</td>
+        <td class="num wide-only">{{ r.priced or '–' }}</td>
+        <td class="num">{{ r.model_priced ~ '%' if r.model_priced else '–' }}</td>
+        <td class="num">{{ r.market ~ '%' if r.market else '–' }}</td>
+        <td class="num {{ 'up' if r.gap is not none and r.gap > 0 else 'down' if r.gap is not none and r.gap < 0 else '' }}">{% if r.gap is not none %}{{ '%+.1f'|format(r.gap) }}{% else %}–{% endif %}</td>
+        {% else %}
+        <td class="num muted" colspan="7" style="text-align: left">No finished live forecasts yet</td>
+        {% endif %}
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+<p class="note">Every forecast counted here is in a public file in the <a href="https://github.com/emrozin/Sports-Probabilities/tree/main/records">records folder</a>, committed before the game. Each model's name links to its full track record.</p>
+{% endblock %}
