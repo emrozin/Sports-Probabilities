@@ -33,7 +33,7 @@
       <span class="key-item"><span class="swatch seg-away"></span>{{ m.away }} win</span>
     </p>
     {% if finished %}
-    <p class="section-note">The model gave this result <strong>{{ m.model_actual }}%</strong>{% if m.market_actual is not none %}; the market gave it {{ m.market_actual }}%{% endif %}.</p>
+    <p class="section-note">The model gave this result <strong>{{ m.model_actual|chance }}%</strong>{% if m.market_actual is not none %}; the market gave it {{ m.market_actual|chance }}%{% endif %}.</p>
     {% endif %}
   </div>
 </section>
@@ -48,7 +48,12 @@
 {% if news %}
 <section class="detail-section team-news">
   <h2>Team news</h2>
-  <p class="section-note">Who's injured, suspended or doubtful, from the Fantasy Premier League feed ({{ news.date }}). Regulars (started at least half their team's games) come first. The model doesn't use this yet: there isn't a history of pre-match team news to test it on, so it's being collected first.</p>
+  <p class="section-note">Who's injured, suspended or doubtful, from the Fantasy Premier League feed ({{ news.date }}). Regulars (started at least half their team's games) come first.</p>
+  {% if news.experiment %}
+  <p class="section-note"><strong>With this team news</strong> (regulars ruled out: {{ m.home }} {{ news.experiment.out.home }}, {{ m.away }} {{ news.experiment.out.away }}), the model's chances would be <strong>{{ news.experiment.model.home|chance }}% / {{ news.experiment.model.draw|chance }}% / {{ news.experiment.model.away|chance }}%</strong> instead of {{ m.model.home|chance }}% / {{ m.model.draw|chance }}% / {{ m.model.away|chance }}%. This is an experiment, not the forecast above: on past seasons, knowing exactly who missed a match helped a little (a team without its regulars mostly concedes more), but there's no history of pre-match team news to test it on. Both versions are saved before kickoff, and the forecast will switch if the live record shows this one does better.</p>
+  {% else %}
+  <p class="section-note">No regulars are ruled out, so the team news doesn't change the forecast.</p>
+  {% endif %}
   <div class="form-columns">
     {% for s in news.sides %}
     <div>

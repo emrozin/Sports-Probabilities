@@ -16,6 +16,24 @@ BASE = os.environ.get("SITE_BASE", "").rstrip("/")  # "" locally, the repository
 
 templates = Jinja2Templates(directory=ROOT / "templates")
 templates.env.globals["base"] = BASE
+
+
+def chance(value):
+    """A whole-number chance for display: 0 and 100 become '<1' and '>99', since a model is never that sure."""
+    if value is None:
+        return value
+    try:
+        v = float(value)
+    except (TypeError, ValueError):
+        return value
+    if v <= 0:
+        return "<1"
+    if v >= 100:
+        return ">99"
+    return value
+
+
+templates.env.filters["chance"] = chance
 # The sport menu in the header: (label, sport code, home page)
 templates.env.globals["sports"] = [("Today", "today", f"{BASE}/"), ("Soccer", "soccer", f"{BASE}/premier-league/"),
                                    ("NFL", "nfl", f"{BASE}/nfl/"),
@@ -77,7 +95,7 @@ def odds_text(p) -> str:
         return "✓"
     if p > 0.995:
         return ">99%"
-    if p < 0.005:
+    if round(p * 100) < 1:          # includes exactly 0.5%, which Python rounds down to 0
         return "<1%"
     return f"{p * 100:.0f}%"
 

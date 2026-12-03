@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+{% from "cbb/macros.html" import conference_filter %}
+{% block title %}Conference tournaments | College basketball probabilities{% endblock %}
+
+{% macro pct_cell(c, extra='') %}<td class="num odds-cell {{ extra }}" style="--strength: {{ c.value }}">{{ c.text }}</td>{% endmacro %}
+
+{% block content %}
+<div class="intro">
+  <h1>Conference tournaments{% if season %}: {{ season }}{% endif %}</h1>
+  {% if groups %}
+  <p class="lede">Each team's chance of winning its conference tournament, and the NCAA tournament bid that comes with it, from the rest of the season played out {{ simulations }} times. Updated {{ as_of }}.</p>
+  <details class="explain">
+    <summary>How this works</summary>
+    <p>Every remaining conference game gets a random result from the model: its expected margin plus the usual game-to-game spread. The conference standings (by conference record, then point margin in conference games) set the seeds, and the tournament is played out on a neutral court. That's simpler than each conference's real tiebreakers, and a few conferences play their early rounds at the higher seed's arena.</p>
+    <p>Formats differ: how many teams qualify, and who gets byes. Each conference's bracket comes from its own tournament last March, with every team replaced by its seed, so this season's teams fill the same shape. A conference without a tournament last season gets the usual bracket, with byes for the top seeds.</p>
+    <p>Tested on the 2020&ndash;21 to 2025&ndash;26 seasons (376 tournaments, odds made on 1 February and 1 March, each from games before that day): the chances are honest. Teams given 5&ndash;15% won 11% of the time, 15&ndash;30% won 19%, 30&ndash;50% won 42%, and the favorite won 44% of the time (it was given 41% on average). Conference tournaments are close to coin flips between the best few teams; a dash means it didn't happen in any simulation, not that the team is eliminated.</p>
+  </details>
+  {% endif %}
+</div>
+{% if conferences %}{{ conference_filter(conferences, conference, base_url) }}{% endif %}
+{% if groups %}
+<div class="standings-grid">
+  {% for g in groups %}
+  <section class="division odds-conference">
+    <h2>{{ g.label }}</h2>
+    <div class="table-wrap">
+      <table class="league odds-table">
+        <thead>
+          <tr>
+            <th scope="col">Team</th>
+            <th scope="col" class="num">Conf</th>
+            <th scope="col" class="num wide-only"><abbr title="Average final conference record in the simulations">Proj.</abbr></th>
+            <th scope="col" class="num">Champion</th>
+            <th scope="col" class="num"><abbr title="Chance of finishing first in the conference standings">Top seed</abbr></th>
+            {% if not g.everyone_qualifies %}<th scope="col" class="num"><abbr title="Chance of finishing high enough to play in the tournament">Qualify</abbr></th>{% endif %}
+            {% if before_as_of %}<th scope="col" class="num wide-only"><abbr title="Change in the chance of winning since {{ before_as_of }}">Week</abbr></th>{% endif %}
+          </tr>
+        </thead>
+        <tbody>
+          {% for r in g.rows %}
+          <tr>
+            <th scope="row">{{ cbb_chip(r.team) }}<a class="team-link" href="{{ r.url }}">{{ r.team }}</a></th>
+            <td class="num"><strong>{{ r.conf }}</strong></td>
+            <td class="num wide-only muted">{{ r.proj }}</td>
+            {{ pct_cell(r.champion, 'odds-main') }}
+            {{ pct_cell(r.top_seed) }}
+            {% if not g.everyone_qualifies %}{{ pct_cell(r.qualify) }}{% endif %}
+            {% if before_as_of %}<td class="num wide-only change change-{{ r.change.dir if r.change else '' }}">{{ r.change.text if r.change else '' }}</td>{% endif %}
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </section>
+  {% endfor %}
+</div>
+<p class="note">Odds are saved to <a href="https://github.com/emrozin/Sports-Probabilities/blob/main/records/cbb_conference_odds.csv">a public file</a> on every update, so their history can be checked too.</p>
+{% else %}
+<section class="empty">
+  <h2>No conference tournament odds yet</h2>
+  <p>Run <code>python -m cbb.conference</code> to simulate the rest of the season.</p>
+</section>
+{% endif %}
+{% endblock %}

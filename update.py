@@ -71,8 +71,9 @@ SPORTS = {
         ("epl.import_understat", "Expected goals (xG)"),
         ("epl.run_backtest", "Backtest predictions"),
         ("epl.import_fixtures", "Upcoming fixtures and odds"),
+        ("epl.import_espn_fixtures", "Fixtures for the next three weeks (ESPN's schedule)"),
+        ("epl.fetch_availability", "Player availability snapshot (before predicting: the team-news experiment uses it)"),
         ("epl.predict_upcoming", "Predictions for upcoming matches"),
-        ("epl.fetch_availability", "Player availability snapshot"),
     ],
     "NFL": [
         ("nfl.import_nfl", "Games, results and lines"),
@@ -101,6 +102,7 @@ SPORTS = {
         ("cbb.import_cbb", "Games and results"),
         ("cbb.run_backtest", "Backtest predictions"),
         ("cbb.predict_upcoming", "Predictions for upcoming games"),
+        ("cbb.conference", "Conference tournament odds (season simulation)"),
     ],
     "Champions League": [
         ("ucl.import_espn", "Games, results, fixtures and odds (ESPN)"),
@@ -129,7 +131,7 @@ LATE_STEPS = {"Late news": [
 ]}
 RECORDING_STEPS = {"epl.predict_upcoming", "nfl.predict_upcoming", "nfl.predict_players", "nfl.season",
                    "nba.live", "nba.predict_upcoming", "nba.predict_players", "nba.prop_lines", "nba.season",
-                   "cfb.predict_upcoming", "cfb.conference", "cbb.predict_upcoming", "ucl.predict_upcoming", "ucl.season",
+                   "cfb.predict_upcoming", "cfb.conference", "cbb.predict_upcoming", "cbb.conference", "ucl.predict_upcoming", "ucl.season",
                    "espn", "betting"}
 BUILD_STEP = ("build_site", "Static website (docs/)")
 

@@ -19,16 +19,17 @@ COLUMNS = ["season", "date", "home", "away", "model_name", "model_version",
 KEY = ["season", "date", "home", "away", "model_name", "model_version"]
 
 
-def read_record() -> pd.DataFrame:
-    if not RECORD_PATH.exists():
+def read_record(path: Path | None = None) -> pd.DataFrame:
+    path = path or RECORD_PATH
+    if not path.exists():
         return pd.DataFrame(columns=COLUMNS)
     # round_trip: read numbers back exactly as written (the default reader can differ in the last digit)
-    return pd.read_csv(RECORD_PATH, dtype={"date": str, "created_at": str}, float_precision="round_trip")
+    return pd.read_csv(path, dtype={"date": str, "created_at": str}, float_precision="round_trip")
 
 
-def restore(conn: sqlite3.Connection) -> int:
+def restore(conn: sqlite3.Connection, path: Path | None = None) -> int:
     """Copy every recorded prediction into the database (replacing any local version). Returns how many."""
-    record = read_record()
+    record = read_record(path)
     restored = 0
     for r in record.itertuples():
         found = conn.execute("""
@@ -59,7 +60,7 @@ def restore(conn: sqlite3.Connection) -> int:
     return restored
 
 
-def export(conn: sqlite3.Connection, model_name: str, model_version: str) -> int:
+def export(conn: sqlite3.Connection, model_name: str, model_version: str, path: Path | None = None) -> int:
     """Write the database's live predictions to the record, keeping any recorded rows it doesn't have."""
     current = pd.read_sql("""
         SELECT g.season, g.date, h.name AS home, a.name AS away, p.model_name, p.model_version,
@@ -78,10 +79,11 @@ def export(conn: sqlite3.Connection, model_name: str, model_version: str) -> int
         WHERE p.model_name = ? AND p.model_version = ?
         GROUP BY p.game_id
     """, conn, params=(model_name, model_version))
-    combined = (pd.concat([read_record().reindex(columns=COLUMNS), current], ignore_index=True)
+    path = path or RECORD_PATH
+    combined = (pd.concat([read_record(path).reindex(columns=COLUMNS), current], ignore_index=True)
                   .drop_duplicates(subset=KEY, keep="last")          # the database's version wins
                   .sort_values(["date", "home"]))
-    RECORD_PATH.parent.mkdir(exist_ok=True)
+    path.parent.mkdir(exist_ok=True)
     # Probabilities are written at full precision, so restoring the record gives back exactly what was saved.
-    combined[COLUMNS].to_csv(RECORD_PATH, index=False)
+    combined[COLUMNS].to_csv(path, index=False)
     return len(combined)

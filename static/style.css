@@ -1224,3 +1224,13 @@ tr.is-mine th[scope="row"]::before { content: "★ "; color: var(--accent); }
 .cup-switch { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0 0 1.25rem; }
 .cup-switch a { padding: 0.3rem 0.8rem; border: 1px solid var(--line); border-radius: 999px; text-decoration: none; color: var(--ink); font-size: 0.92rem; }
 .cup-switch a[aria-current="page"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+
+/* long tags (e.g. "Model 12 pts higher on Jacksonville State") wrap on phones instead of pushing the card wider */
+@media (max-width: 480px) {
+  .card-top .edge { white-space: normal; text-align: right; line-height: 1.25; }
+  .card-top { align-items: flex-start; }
+}
+
+/* track records: each week's games fold away, newest week open */
+.week-games { margin-top: 0.75rem; max-width: none; color: inherit; }
+.week-games > summary { margin-bottom: 0.75rem; }

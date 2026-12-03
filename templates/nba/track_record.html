@@ -13,7 +13,7 @@
   {% if record_chart %}{{ record_line(record_chart, 'The record so far, week by week') }}{% endif %}
   {% if calibration %}{{ calibration_section(calibration) }}{% endif %}
   {% for w in weeks %}
-  <section class="day"><h2>{{ w.label }}</h2>{{ scorecard(w.summary) }}<ul class="matches">{% for g in w.games %}{{ game_card(g) }}{% endfor %}</ul></section>
+  <section class="day"><h2>{{ w.label }}</h2>{{ scorecard(w.summary) }}<details class="explain week-games"{% if loop.first %} open{% endif %}><summary>{{ w.games|length }} game{{ "" if w.games|length == 1 else "s" }}</summary><ul class="matches">{% for g in w.games %}{{ game_card(g) }}{% endfor %}</ul></details></section>
   {% endfor %}
 {% else %}
   <section class="empty"><h2>No finished live predictions yet</h2><p>Forecasts are saved before tip-off and appear here once the games are played.</p></section>

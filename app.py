@@ -709,6 +709,13 @@ def match_page(request: Request, match_date: str, slug: str):
         snap, snap_date = latest()
         if snap_date:
             news = {"date": day_label(snap_date), "sides": [{"team": t, "players": team_news(t, snap)} for t in (m.away, m.home)]}
+            if has_goals:
+                from epl import availability
+                out = {side: availability.regulars_out(snap, team) for side, team in (("home", m.home), ("away", m.away))}
+                if out["home"] or out["away"]:
+                    adjusted = availability.chances(*availability.adjust(m.exp_home, m.exp_away, len(out["home"]), len(out["away"])))
+                    news["experiment"] = {"model": percentages(adjusted["home"], adjusted["draw"], adjusted["away"]),
+                                          "out": {side: len(names) for side, names in out.items()}}
     return templates.TemplateResponse(request, "match.html", {
         "active": None,
         "moved": moved,
@@ -805,6 +812,22 @@ def live_scores(df: pd.DataFrame) -> dict:
     }
 
 
+def news_experiment(df: pd.DataFrame) -> dict | None:
+    """The team-news experiment (epl/availability.py) against the official forecast, on the same finished matches."""
+    from epl import availability, records
+    record = records.read_record(availability.RECORD_PATH)
+    if record.empty:
+        return None
+    news = record.rename(columns={"home_win": "news_home", "draw": "news_draw", "away_win": "news_away"})
+    both = df.merge(news[["date", "home", "away", "news_home", "news_draw", "news_away"]], on=["date", "home", "away"])
+    if both.empty:
+        return None
+    pick = lambda prefix: np.array([getattr(r, f"{prefix}_{r.result}") for r in both.itertuples()], dtype=float)
+    official, experiment = -np.log(pick("model")).mean(), -np.log(pick("news")).mean()
+    return {"matches": len(both), "official": typical_probability(official), "experiment": typical_probability(experiment),
+            "better": experiment < official}
+
+
 @app.get("/track-record/", response_class=HTMLResponse)
 def track_record(request: Request):
     d = data()
@@ -843,6 +866,7 @@ def track_record(request: Request):
                             "benchmark": [getattr(r, f"mkt_{r.result}") for r in g.itertuples()]})
     return templates.TemplateResponse(request, "track_record.html", {
         "active": "track",
+        "news_experiment": news_experiment(df),
         "calibration": calib,
         "record_chart": record_chart(chart_weeks, "the betting market"),
         "overall": live_scores(df),

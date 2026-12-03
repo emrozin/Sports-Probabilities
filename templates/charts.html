@@ -93,7 +93,7 @@
       </div>
       <div class="chart-x" aria-hidden="true">{% for p in chart.labels %}<span style="left: {{ p.x }}%"{% if not loop.first and not loop.last %} class="x-mid"{% endif %}>{{ p.label }}</span>{% endfor %}</div>
     </div>
-    <p class="chart-unit">The market went from {{ chart.first }} to {{ chart.now }}{% if finished %} by the last update before the game{% endif %}{% if chart.toward_model is not none %}, {{ 'in the model\'s direction' if chart.toward_model else 'against the model' }}{% endif %}. Each point is an update where a chance moved; the market's chance has the bookmaker's margin removed. When the market moves toward the model before the game, that's a sign the model saw something real; consistently moving away means the market knew better.</p>
+    <p class="chart-unit">{% if chart.first == chart.now %}The market stayed at {{ chart.now }}{% if finished %} up to the last update before the game{% endif %}.{% else %}The market went from {{ chart.first }} to {{ chart.now }}{% if finished %} by the last update before the game{% endif %}{% if chart.toward_model is not none %}, {{ 'in the model\'s direction' if chart.toward_model else 'against the model' }}{% endif %}.{% endif %} Each point is an update where a chance moved; the market's chance has the bookmaker's margin removed. When the market moves toward the model before the game, that's a sign the model saw something real; consistently moving away means the market knew better.</p>
   </figure>
 </section>
 {% endmacro %}

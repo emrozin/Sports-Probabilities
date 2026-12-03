@@ -36,6 +36,12 @@
 </section>
 
 {% if record_chart %}<section class="detail-section">{{ record_line(record_chart, 'The record so far, week by week') }}</section>{% endif %}
+{% if news_experiment %}
+<section class="detail-section">
+  <h2>Team-news experiment</h2>
+  <p class="section-note">A second version of every forecast, adjusted for the regulars Fantasy Premier League's team news rules out, is saved before kickoff in <a href="{{ record_url|replace('live_predictions', 'epl_news_predictions') }}">its own file</a>. On the {{ news_experiment.matches }} finished matches both versions covered, it gave the actual result a typical probability of <strong>{{ news_experiment.experiment }}%</strong>, against <strong>{{ news_experiment.official }}%</strong> for the official forecast{% if news_experiment.matches < 300 %}: far too few matches to tell yet{% endif %}. It replaces the official forecast only if it stays ahead over a full season.</p>
+</section>
+{% endif %}
 {% if calibration %}{{ calibration_section(calibration) }}{% endif %}
 
 <section class="detail-section">
@@ -65,9 +71,9 @@
 {% for w in weeks %}
 <section class="day">
   <h2>{{ w.label }}</h2>
-  <ul class="matches">
+  <details class="explain week-games"{% if loop.first %} open{% endif %}><summary>{{ w.matches|length }} match{{ "" if w.matches|length == 1 else "es" }}</summary><ul class="matches">
     {% for m in w.matches %}{{ finished_match(m) }}{% endfor %}
-  </ul>
+  </ul></details>
 </section>
 {% endfor %}
 {% else %}

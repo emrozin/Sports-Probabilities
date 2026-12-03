@@ -22,7 +22,7 @@ from zoneinfo import ZoneInfo
 
 import pandas as pd
 
-from epl import records
+from epl import availability, records
 from epl.import_fixtures import ensure_kickoff_column
 from epl.model import TRAINING_YEARS, fit_poisson, load_market, load_totals, load_with_championship, predict
 
@@ -50,6 +50,7 @@ def main(argv: list[str] | None = None, now: datetime | None = None) -> None:
     conn.executescript(Path("schema.sql").read_text())  # adds any tables an older database is missing
     ensure_kickoff_column(conn)
     restored = records.restore(conn)
+    records.restore(conn, availability.RECORD_PATH)       # the team-news experiment's own record
     recorded_ids = {row[0] for row in conn.execute(
         "SELECT DISTINCT game_id FROM predictions WHERE model_name = ? AND model_version = ?",
         (MODEL_NAME, MODEL_VERSION))}
@@ -91,6 +92,8 @@ def main(argv: list[str] | None = None, now: datetime | None = None) -> None:
     market = load_market(conn, closing=False).set_index("id")
     totals = load_totals(conn, closing=False).set_index("id")
 
+    from epl.team_news import latest
+    snapshot, _ = latest()                       # today's FPL team news, for the experimental version
     rows = []
     for m in to_predict:
         if m.home not in known or m.away not in known:
@@ -119,6 +122,25 @@ def main(argv: list[str] | None = None, now: datetime | None = None) -> None:
             (m.id, MODEL_NAME, MODEL_VERSION, float(p["exp_home"]), float(p["exp_away"])),
         )
 
+        # the experiment: the same forecast adjusted for regulars FPL rules out (epl/availability.py)
+        out_home, out_away = (len(availability.regulars_out(snapshot, t)) for t in (m.home, m.away))
+        news_home, news_away = availability.adjust(p["exp_home"], p["exp_away"], out_home, out_away)
+        for outcome, prob in availability.chances(news_home, news_away).items():
+            conn.execute(
+                """
+                INSERT INTO predictions (game_id, model_name, model_version, outcome, probability)
+                VALUES (?, ?, ?, ?, ?)
+                ON CONFLICT (game_id, model_name, model_version, outcome)
+                DO UPDATE SET probability = excluded.probability, created_at = datetime('now')
+                """, (m.id, availability.NEWS_NAME, availability.NEWS_VERSION, outcome, float(prob)))
+        conn.execute(
+            """
+            INSERT INTO prediction_goals (game_id, model_name, model_version, exp_home, exp_away)
+            VALUES (?, ?, ?, ?, ?)
+            ON CONFLICT (game_id, model_name, model_version)
+            DO UPDATE SET exp_home = excluded.exp_home, exp_away = excluded.exp_away, created_at = datetime('now')
+            """, (m.id, availability.NEWS_NAME, availability.NEWS_VERSION, float(news_home), float(news_away)))
+
         row = {
             "date": m.date,
             "kickoff": m.kickoff or "-",
@@ -142,6 +164,8 @@ def main(argv: list[str] | None = None, now: datetime | None = None) -> None:
     if recording:
         total = records.export(conn, MODEL_NAME, MODEL_VERSION)
         print(f"\nOfficial record updated: {records.RECORD_PATH} now holds {total} predictions.")
+        news = records.export(conn, availability.NEWS_NAME, availability.NEWS_VERSION, availability.RECORD_PATH)
+        print(f"Team-news experiment: {availability.RECORD_PATH} holds {news} predictions.")
     conn.close()
 
 

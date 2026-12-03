@@ -60,7 +60,7 @@
 {% for w in weeks %}
 <section class="day">
   <h2>{{ w.label }}</h2>
-  <ul class="matches">{% for g in w.games %}{{ game_row(g) }}{% endfor %}</ul>
+  <details class="explain week-games"{% if loop.first %} open{% endif %}><summary>{{ w.games|length }} game{{ "" if w.games|length == 1 else "s" }}</summary><ul class="matches">{% for g in w.games %}{{ game_row(g) }}{% endfor %}</ul></details>
 </section>
 {% endfor %}
 {% else %}
@@ -88,38 +88,38 @@
 
   {% if players.calibration %}
   <h3>Touchdowns: when the model gives a player a chance, does he score that often?</h3>
-  <table class="dev-table track-table">
+  <div class="table-wrap"><table class="dev-table track-table">
     <thead><tr><th scope="col">Chance of a touchdown</th><th scope="col" class="num">Players</th><th scope="col" class="num">Average forecast</th><th scope="col" class="num">Scored</th></tr></thead>
     <tbody>
       {% for c in players.calibration %}
       <tr><th scope="row">{{ c.range }}</th><td class="num">{{ c.players }}</td><td class="num">{{ c.predicted }}</td><td class="num">{{ c.actual }}</td></tr>
       {% endfor %}
     </tbody>
-  </table>
+  </table></div>
   {% endif %}
 
   {% if players.props %}
   <h3>Likeliest player props: how many hit?</h3>
   <p class="section-note">The ten likeliest props each day, as listed on the upcoming games page: {{ players.props.overall.hits }} of {{ players.props.overall.props }} hit ({{ players.props.overall.hit_rate }}), against the model's average chance of {{ players.props.overall.expected }}. If the chances are right, those two numbers should be close over time.</p>
-  <table class="dev-table track-table">
+  <div class="table-wrap"><table class="dev-table track-table">
     <thead><tr><th scope="col">Week</th><th scope="col" class="num">Props</th><th scope="col" class="num">Hit</th><th scope="col" class="num">Hit rate</th><th scope="col" class="num">Model's average chance</th></tr></thead>
     <tbody>
       {% for w in players.props.weeks %}
       <tr><th scope="row">{{ w.label }}</th><td class="num">{{ w.props }}</td><td class="num">{{ w.hits }}</td><td class="num">{{ w.hit_rate }}</td><td class="num">{{ w.expected }}</td></tr>
       {% endfor %}
     </tbody>
-  </table>
+  </table></div>
   {% endif %}
 
   <h3>Week by week</h3>
-  <table class="dev-table track-table">
+  <div class="table-wrap"><table class="dev-table track-table">
     <thead><tr><th scope="col">Week</th><th scope="col" class="num">Players</th><th scope="col" class="num">Receiving yards miss</th><th scope="col" class="num">vs season avg</th><th scope="col" class="num">Rushing yards miss</th><th scope="col" class="num">vs season avg</th></tr></thead>
     <tbody>
       {% for w in players.weeks %}
       <tr><th scope="row">{{ w.label }}</th><td class="num">{{ w.players }}</td><td class="num">{{ w.rec_model }}</td><td class="num muted">{{ w.rec_season }}</td><td class="num">{{ w.rush_model }}</td><td class="num muted">{{ w.rush_season }}</td></tr>
       {% endfor %}
     </tbody>
-  </table>
+  </table></div>
 
   {% if players.surprises %}
   <h3>Biggest surprises, {{ players.surprise_week }}</h3>

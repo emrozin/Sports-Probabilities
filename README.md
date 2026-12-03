@@ -32,7 +32,7 @@ Since October 2026, every prediction for an upcoming match is committed to [`rec
 
 | Source | Coverage | Contents |
 |---|---|---|
-| [football-data.co.uk](https://www.football-data.co.uk/) | 1993/94 onward | Results, half-time scores, match stats (from 2000/01), 1X2 / over-under / Asian handicap odds from 20+ bookmakers, pre-match and closing; upcoming fixtures |
+| [football-data.co.uk](https://www.football-data.co.uk/) | 1993/94 onward | Results, half-time scores, match stats (from 2000/01), 1X2 / over-under / Asian handicap odds from 20+ bookmakers, pre-match and closing; the next round's fixtures |
 | [Understat](https://understat.com/) | 2014/15 onward | Expected goals (xG) per team per match; results before football-data.co.uk posts them |
 | [Fantasy Premier League](https://fantasy.premierleague.com/) | 2016/17 onward | Player prices (via the [FPL Historical Dataset](https://github.com/vaastav/Fantasy-Premier-League)), current injuries and availability |
 | [transfermarkt-datasets](https://github.com/dcaribou/transfermarkt-datasets) | 2013/14 to June 2026 | Player market valuations, used in the squad-value experiments |
@@ -206,6 +206,8 @@ The model is better than Elo in all eight seasons. Tuning helped (0.5426 with fi
 
 **March Madness** (`cbb/tournament.py`, `/cbb/tournament/`). Each team's chance of reaching each round, worked out exactly from the bracket: every game's chance sums over the opponents who could be there, weighted by how likely each is to get there. For past tournaments the bracket is rebuilt from the games; this season's comes from `cbb/brackets/bracket_<season>.csv`, saved on Selection Sunday. On the 14 tournaments since 2010-11 (with ratings from the morning each started) the chances are well calibrated (teams given 60-70% to reach a round reached it 61% of the time, 70-90% 80%), the champion was the model's favorite 3 times and in its top four 8 times, and it gave the eventual champion 11% on average before the first game.
 
+**Conference tournaments** (`cbb/conference.py`, `/cbb/conference-tournaments/`). Each team's chance of winning its conference tournament, and with it the automatic NCAA bid. The rest of the regular season is played out 5,000 times with the model; conference record (then conference point margin) sets the seeds, and the tournament is played on neutral courts. Formats differ a lot (the Ivy League takes four teams, the SEC all sixteen with double byes for the top four), so each conference's bracket is learned from its own tournament last March: ESPN labels those games (as a "Tournament", "Championship" or "Playoffs", depending on the conference), they're rebuilt into a bracket, and each team is replaced by its seed. A conference with no tournament last season (the re-formed Pac-12) gets a standard bracket with byes for the top seeds. Held out, 2020-21 to 2025-26 (376 tournaments, odds made on 1 February and 1 March): log loss 1.53 for the champion, against 2.42 for an equal chance for every team; teams given 5-15% won 11% of the time, 15-30% 19%, 30-50% 42%, and the favorite won 44% (given 41%). A random rating shift per simulated season (as for the NBA and college football playoff odds) didn't help on the tuning seasons, so it's off. Odds are saved to `records/cbb_conference_odds.csv` on every update.
+
 ## Europe: the big leagues and the European cups
 
 **Data** (`ucl/import_espn.py`). ESPN's public scoreboard feed, which uses one id per club in every competition: the three European cups since 2013-14 and 19 domestic leagues (England, Spain, Germany, Italy, France, Portugal, the Netherlands, Belgium, Turkey, Scotland, Greece, Austria, Switzerland, Denmark, Norway, Sweden, Israel, Romania, Russia), about 80,000 games, plus DraftKings' three-way odds for upcoming games in the cups and the big leagues. The feed answers one day at a time; each league's season comes with its calendar of game days (with a fallback to every day when a season comes back short), and finished seasons are saved to `data/raw/espn_soccer/` and never asked for again.
@@ -305,7 +307,9 @@ NBA pages (under `/nba/`): upcoming games with the market's line and who's out, 
 
 **Are the chances honest?** Every sport's track record page has a calibration chart: games grouped by the chance the model gave its favorite (for the Premier League, every result's chance), against how often it happened, for the live predictions and the held-out backtest.
 
-**Team news** (Premier League match pages, `epl/team_news.py`): who's injured, suspended or doubtful from the latest Fantasy Premier League snapshot, regulars first. Not in the model yet: there's no history of pre-match team news to test it on, so the snapshots are being collected first.
+**Team news** (Premier League match pages, `epl/team_news.py`): who's injured, suspended or doubtful from the latest Fantasy Premier League snapshot, regulars first.
+
+**Team-news experiment** (`epl/tune_availability.py`, `epl/availability.py`). There's no free history of pre-match team news, so the past was approximated from FPL's minutes: a team's regulars are the players with 60% of its minutes over its previous six matches. On the held-out seasons, knowing exactly which regulars missed a match improved log loss from 0.9766 to 0.9736 (about a fifth of the gap to the market), almost all of it through defense: a team without its regulars concedes more. But what could be inferred before kickoff from minutes alone (regulars who'd missed the previous two matches) didn't help (0.9770), since long injuries leave the "regulars" window and the weekly refits already absorb them. Real team news sits between the two and can only be tested going forward, so a second forecast adjusted for the regulars FPL rules out (or gives 25% or less to play) is saved before every match to `records/epl_news_predictions.csv`. Match pages show it next to the official one, and the track record page compares the two. It replaces the official forecast only if it's still ahead after a full season.
 
 **How the line moved** (NBA, NFL and Premier League game pages): every update saves the market's chance (margin removed) and the model's for each game still to play, when either moved, plus ESPN's opening line (`line_history` table, `records/line_history.csv`). The chart shows whether the market moved toward the model before the game, the same idea as closing-line value.
 
@@ -326,7 +330,7 @@ Every sport's **track record** page charts the live record week by week: the typ
 
 NFL pages (under `/nfl/`): upcoming games with win chances, expected margin and total next to the market's moneyline, spread and total; results by week; standings by division; team pages with schedule and quarterbacks; game pages with expected starters, form and every earlier meeting; track record; backtest with calibration; team ratings; playoff odds.
 
-College football (`/cfb/`) and college basketball (`/cbb/`) pages: upcoming games, results, standings for every season filtered by conference, team ratings, team pages, track record and backtest; college football also has conference title odds and each team's quarterbacks.
+College football (`/cfb/`) and college basketball (`/cbb/`) pages: upcoming games, results, standings for every season filtered by conference, team ratings, team pages, track record and backtest; college football also has conference title odds and each team's quarterbacks; college basketball has conference tournament odds and March Madness.
 
 `build_site.py` can also render the whole site as static HTML for GitHub Pages.
 
@@ -335,9 +339,9 @@ College football (`/cfb/`) and college basketball (`/cbb/`) pages: upcoming game
 ## Automation and testing
 
 - **One command updates everything:** `update.py` runs the results, xG, backtest, fixtures, prediction and availability steps in order, stopping at the first failure.
-- **Automatic updates on the Mac:** `scheduled/install.sh` sets up a macOS launchd job that runs `update.py --record` every day at 10:07 and 17:37, and a quick late-news run (`update.py --record --late`: the NBA injury report, predictions, ESPN's lines and the bet log) at 18:37, before most tip-offs, since lines are slow to catch up with late scratches (each runs once on waking if the Mac was asleep), logging to `logs/update.log`; `scheduled/status.sh` shows how the last runs went. The update now takes too long for GitHub's free runners with the NBA backtest, so the scheduled GitHub run is switched off (its manual button still works) and the records are committed from the Mac.
+- **Automatic updates on the Mac:** `scheduled/install.sh` sets up a macOS launchd job that runs `update.py --record` every day at 10:07 and 17:37, and a quick late-news run (`update.py --record --late`: the NBA injury report, predictions, ESPN's lines and the bet log) at 18:37, before most tip-offs, since lines are slow to catch up with late scratches (each runs once on waking if the Mac was asleep), logging to `logs/update.log`; `scheduled/status.sh` shows how the last runs went. The update now takes too long for GitHub's free runners with the NBA backtest, so the scheduled GitHub run is switched off (its manual button still works) and the records are committed from the Mac: after every run, `scheduled/push_records.sh` commits whatever changed in `records/` (and nothing else) and pushes it, so the public track record stays current. It needs Git on the command line to have a saved GitHub login once (`brew install gh`, `gh auth login`, `gh auth setup-git`); `scheduled/status.sh` shows the last push.
 - **GitHub Actions** runs the test suite on every push, and used to run the update for every sport and commit new predictions to `records/` before kickoff. If one sport's data source fails, the others still update.
-- **291 pytest tests** cover the importers (including format quirks and source changes), the model (valid probabilities, recovering known team strengths from simulated leagues, no look-ahead in the backtest), the prediction record (nothing changes after kickoff), the simulator, the NFL importers, models and player projections (including that nothing uses the game being predicted), the college and NBA importers, models, player lineups and props, ESPN's feeds (read from saved samples), playoff and conference title simulations (including tiebreakers), the betting rule (stakes, settling, the bankroll simulation, the live log and line movement), back-to-backs and the "why" breakdowns, search, the page cache, preseason ratings, spreads and totals, the European cups and leagues (ESPN's feed, the Europe-wide ratings, two-legged ties and the season simulations), the sportsbook prop lines, and every sport's website. Tests use simulated leagues and temporary databases, never real data or the network.
+- **303 pytest tests** cover the importers (including format quirks and source changes), the model (valid probabilities, recovering known team strengths from simulated leagues, no look-ahead in the backtest), the prediction record (nothing changes after kickoff), the simulator, the NFL importers, models and player projections (including that nothing uses the game being predicted), the college and NBA importers, models, player lineups and props, ESPN's feeds (read from saved samples), playoff and conference title simulations (including tiebreakers), the betting rule (stakes, settling, the bankroll simulation, the live log and line movement), back-to-backs and the "why" breakdowns, search, the page cache, preseason ratings, spreads and totals, the European cups and leagues (ESPN's feed, the Europe-wide ratings, two-legged ties and the season simulations), the sportsbook prop lines, the Premier League fixtures from ESPN's schedule, and every sport's website. Tests use simulated leagues and temporary databases, never real data or the network.
 
 ## Project structure
 
@@ -364,6 +368,7 @@ epl/                    Premier League
   import_epl.py           football-data.co.uk results, stats and odds (cached, safe to re-run)
   import_understat.py     Understat xG; fills in results before football-data.co.uk posts them
   import_fixtures.py      Upcoming fixtures and pre-match odds
+  import_espn_fixtures.py The next three weeks of fixtures, from ESPN's schedule (football-data.co.uk only lists the next round)
   model.py                The model, backtest and scoring
   run_backtest.py         Saves walk-forward backtest predictions
   predict_upcoming.py     Predicts upcoming matches and records them before kickoff
@@ -448,6 +453,7 @@ cbb/                    Men's college basketball
   model.py, tune_model.py Points model (offense and defense ratings), a simple Elo benchmark, and the tuning
   preseason_test.py       Preseason ratings for the first weeks: tuning, then the held-out check
   tournament.py           March Madness: exact chances of reaching each round from the bracket, and the backtest
+  conference.py           Conference tournament odds, with each conference's format learned from last season
   brackets/               This season's NCAA bracket, saved on Selection Sunday (see its README)
   run_backtest.py         Saves walk-forward backtest predictions
   predict_upcoming.py     Predicts the next 8 days' games and records them before tip-off
@@ -474,9 +480,8 @@ pytest                        # run the tests
 ## Roadmap
 
 - Compare the NBA and college models with the market as ESPN's lines build up this season
-- Conference tournament and NCAA tournament odds for college basketball
 - Betting lines for the current college football season, to compare upcoming games with the market
-- Player availability: adjust for injured and suspended players, the largest remaining source of the gap to the market
+- Player availability: decide after a season of the team-news experiment whether it replaces the Premier League forecast (and try the same for the other soccer leagues)
 - Test the model-market blend with pre-match (not closing) odds, once they're collected
 - Use the fading squad-value adjustment for live predictions
 

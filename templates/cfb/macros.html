@@ -21,7 +21,7 @@
       <div class="side side-{{ side }} {{ state }}">
         <span class="chip" aria-hidden="true"></span>
         <span class="side-name">{% if side == 'home' %}<span class="at">{{ 'vs' if g.neutral else 'at' }}</span> {% endif %}{{ team_link(g[side], current_team) }}<span class="side-full">{{ g[side ~ '_conf'] or '' }}</span></span>
-        <span class="side-number">{% if g.finished %}{{ g[side ~ '_score'] }}{% elif g.model %}{{ g.model[side] }}<small>%</small>{% endif %}</span>
+        <span class="side-number">{% if g.finished %}{{ g[side ~ '_score'] }}{% elif g.model %}{{ g.model[side]|chance }}<small>%</small>{% endif %}</span>
       </div>
       {% endfor %}
     </div>
@@ -32,14 +32,14 @@
     </div>
     {% endif %}
     {% if g.finished %}
-      <p class="card-note">{% if g.model %}Model gave {{ g[g.result] }} <strong>{{ g.model_actual }}%</strong>{% if g.market_actual is not none %}, market {{ g.market_actual }}%{% endif %}{% if g.elo %}, Elo {{ g.elo[g.result] }}%{% endif %}.{% else %}No model prediction for this game.{% endif %}</p>
+      <p class="card-note">{% if g.model %}Model gave {{ g[g.result] }} <strong>{{ g.model_actual|chance }}%</strong>{% if g.market_actual is not none %}, market {{ g.market_actual|chance }}%{% endif %}{% if g.elo %}, Elo {{ g.elo[g.result]|chance }}%{% endif %}.{% else %}No model prediction for this game.{% endif %}</p>
     {% elif g.model %}
       <table class="card-lines">
         <thead><tr><td></td><th scope="col">Win</th><th scope="col">Spread</th><th scope="col">Total</th></tr></thead>
         <tbody>
-          <tr><th scope="row">Model</th><td>{{ g.model[fav] }}% {{ g[fav] }}</td><td>{{ g.model_line or '–' }}</td><td>{{ g.model_total or '–' }}</td></tr>
+          <tr><th scope="row">Model</th><td>{{ g.model[fav]|chance }}% {{ g[fav] }}</td><td>{{ g.model_line or '–' }}</td><td>{{ g.model_total or '–' }}</td></tr>
           <tr class="muted"><th scope="row">{{ 'Market' if g.market or g.market_line else 'Elo' }}</th>
-            <td>{% if g.market %}{{ g.market[fav] }}% {{ g[fav] }}{% elif g.elo %}{{ g.elo[fav] }}% {{ g[fav] }}{% else %}–{% endif %}</td>
+            <td>{% if g.market %}{{ g.market[fav]|chance }}% {{ g[fav] }}{% elif g.elo %}{{ g.elo[fav]|chance }}% {{ g[fav] }}{% else %}–{% endif %}</td>
             <td>{{ g.market_line or '–' }}</td><td>{{ g.market_total or '–' }}</td></tr>
         </tbody>
       </table>

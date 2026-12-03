@@ -40,12 +40,12 @@
       {% if expected %}
       <tr><th scope="row">Expected score</th><td>{{ g.away }} {{ expected.away }}, {{ g.home }} {{ expected.home }}</td><td class="muted">&ndash;</td>{% if finished %}<td>{{ g.away }} {{ away_score }}, {{ g.home }} {{ home_score }}</td>{% endif %}</tr>
       {% endif %}
-      <tr><th scope="row">Win chance</th><td>{{ g.away }} {{ g.model.away }}%, {{ g.home }} {{ g.model.home }}%</td><td>{% if g.market %}{{ g.away }} {{ g.market.away }}%, {{ g.home }} {{ g.market.home }}%{% else %}&ndash;{% endif %}</td>{% if finished %}<td>{{ {'home': g.home ~ ' won', 'away': g.away ~ ' won'}.get(g.result, 'Tie') }}</td>{% endif %}</tr>
+      <tr><th scope="row">Win chance</th><td>{{ g.away }} {{ g.model.away|chance }}%, {{ g.home }} {{ g.model.home|chance }}%</td><td>{% if g.market %}{{ g.away }} {{ g.market.away|chance }}%, {{ g.home }} {{ g.market.home|chance }}%{% else %}&ndash;{% endif %}</td>{% if finished %}<td>{{ {'home': g.home ~ ' won', 'away': g.away ~ ' won'}.get(g.result, 'Tie') }}</td>{% endif %}</tr>
       <tr><th scope="row">Spread</th><td>{{ g.model_line or '&ndash;'|safe }}</td><td>{{ g.market_line or '&ndash;'|safe }}</td>{% if finished %}<td>{{ g.actual_line }}</td>{% endif %}</tr>
       <tr><th scope="row">Total points</th><td>{{ g.model_total or '&ndash;'|safe }}</td><td>{{ g.market_total or '&ndash;'|safe }}</td>{% if finished %}<td>{{ g.actual_total }}</td>{% endif %}</tr>
     </tbody>
   </table>
-  <p class="note">The win chance comes from the expected margin: actual NFL margins typically land within about {{ margin_sd }} points of it either way. The market's spread and total are its {{ 'last lines before kickoff' if finished else 'current lines' }}.{% if finished and g.model_actual is defined %} The model gave the winner {{ g.model_actual }}%{% if g.market_actual is not none %}; the market gave it {{ g.market_actual }}%{% endif %}.{% endif %}</p>
+  <p class="note">The win chance comes from the expected margin: actual NFL margins typically land within about {{ margin_sd }} points of it either way. The market's spread and total are its {{ 'last lines before kickoff' if finished else 'current lines' }}.{% if finished and g.model_actual is defined %} The model gave the winner {{ g.model_actual|chance }}%{% if g.market_actual is not none %}; the market gave it {{ g.market_actual|chance }}%{% endif %}.{% endif %}</p>
 </section>
 {% else %}
 <section class="detail-section">

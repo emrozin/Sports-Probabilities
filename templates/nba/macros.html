@@ -21,8 +21,8 @@
       {% set state = ('winner' if g.result == side else 'loser') if g.finished else ('fav' if fav == side else 'dog') %}
       <div class="side side-{{ side }} {{ state }}">
         <span class="chip" aria-hidden="true"></span>
-        <span class="side-name">{% if side == 'home' %}<span class="at">{{ 'vs' if g.neutral else 'at' }}</span> {% endif %}{{ team_link(g[side], current_team) }}<span class="side-full">{{ g[side].rsplit(' ', 1)[0] if nba_nickname(g[side]) != g[side] else '' }}</span></span>
-        <span class="side-number">{% if g.finished %}{{ g[side ~ '_score'] }}{% elif g.model %}{{ g.model[side] }}<small>%</small>{% endif %}</span>
+        <span class="side-name">{% if side == 'home' %}<span class="at">{{ 'vs' if g.neutral else 'at' }}</span> {% endif %}{{ team_link(g[side], current_team) }}<span class="side-full">{{ g[side][:-(nba_nickname(g[side])|length)]|trim if nba_nickname(g[side]) != g[side] else '' }}</span></span>
+        <span class="side-number">{% if g.finished %}{{ g[side ~ '_score'] }}{% elif g.model %}{{ g.model[side]|chance }}<small>%</small>{% endif %}</span>
       </div>
       {% endfor %}
     </div>
@@ -33,13 +33,13 @@
     </div>
     {% endif %}
     {% if g.finished %}
-      <p class="card-note">{% if g.model %}Model gave the {{ nba_nickname(g[g.result]) }} <strong>{{ g.model_actual }}%</strong>{% if g.market_actual is defined %}, market {{ g.market_actual }}%{% endif %}.{% else %}No model prediction for this game.{% endif %}</p>
+      <p class="card-note">{% if g.model %}Model gave the {{ nba_nickname(g[g.result]) }} <strong>{{ g.model_actual|chance }}%</strong>{% if g.market_actual is defined %}, market {{ g.market_actual|chance }}%{% endif %}.{% else %}No model prediction for this game.{% endif %}</p>
     {% elif g.model %}
       <table class="card-lines">
         <thead><tr><td></td><th scope="col">Win</th><th scope="col">Spread</th><th scope="col">Total</th></tr></thead>
         <tbody>
-          <tr><th scope="row">Model</th><td>{{ g.model[fav] }}% {{ nba_nickname(g[fav]) }}</td><td>{{ g.model_line or '–' }}</td><td>{{ g.model_total or '–' }}</td></tr>
-          <tr class="muted"><th scope="row">Market</th><td>{% if g.market %}{{ g.market[fav] }}% {{ nba_nickname(g[fav]) }}{% else %}–{% endif %}</td><td>{{ g.market_line or '–' }}</td><td>{{ g.market_total or '–' }}</td></tr>
+          <tr><th scope="row">Model</th><td>{{ g.model[fav]|chance }}% {{ nba_nickname(g[fav]) }}</td><td>{{ g.model_line or '–' }}</td><td>{{ g.model_total or '–' }}</td></tr>
+          <tr class="muted"><th scope="row">Market</th><td>{% if g.market %}{{ g.market[fav]|chance }}% {{ nba_nickname(g[fav]) }}{% else %}–{% endif %}</td><td>{{ g.market_line or '–' }}</td><td>{{ g.market_total or '–' }}</td></tr>
         </tbody>
       </table>
       {% if g.out and (g.out.away or g.out.home) %}

@@ -58,7 +58,8 @@ def load_market(conn, closing=True):
     """1X2 probabilities per game: Pinnacle, else Betfair Exchange, margin removed.
 
     closing=True uses closing odds (for backtests); closing=False uses pre-match odds
-    (for upcoming games, whose closing odds don't exist yet).
+    (for upcoming games, whose closing odds don't exist yet). Pre-match, a match football-data.co.uk
+    hasn't listed yet falls back to DraftKings' latest price from ESPN (epl/import_espn_fixtures.py).
     """
     return pd.read_sql("""
         WITH closing AS (
@@ -67,15 +68,17 @@ def load_market(conn, closing=True):
                    MAX(CASE WHEN outcome = 'draw' THEN 1.0 / price END) AS d,
                    MAX(CASE WHEN outcome = 'away' THEN 1.0 / price END) AS a
             FROM odds
-            WHERE market = '1x2' AND is_closing = ?
-              AND bookmaker IN ('Pinnacle', 'Betfair Exchange')
+            WHERE market = '1x2'
+              AND ((bookmaker IN ('Pinnacle', 'Betfair Exchange') AND is_closing = ?)
+                   OR (? = 0 AND bookmaker = 'DraftKings' AND is_closing = 1))
             GROUP BY game_id, bookmaker
             HAVING COUNT(*) = 3
         ),
         ranked AS (
             SELECT *, ROW_NUMBER() OVER (
                           PARTITION BY game_id
-                          ORDER BY bookmaker = 'Pinnacle' DESC) AS rn
+                          ORDER BY CASE bookmaker WHEN 'Pinnacle' THEN 0
+                                                  WHEN 'Betfair Exchange' THEN 1 ELSE 2 END) AS rn
             FROM closing
         )
         SELECT game_id AS id, bookmaker AS benchmark,
@@ -84,7 +87,7 @@ def load_market(conn, closing=True):
                a / (h + d + a) AS mkt_away
         FROM ranked
         WHERE rn = 1
-    """, conn, params=(1 if closing else 0,))
+    """, conn, params=(1 if closing else 0, 1 if closing else 0))
 
 
 def load_totals(conn, closing=True, line=2.5):

@@ -29,7 +29,7 @@
       <span class="key-item"><span class="swatch seg-draw"></span>Draw</span>
       <span class="key-item"><span class="swatch seg-away"></span>{{ m.away }} win</span>
     </p>
-    {% if finished %}<p class="section-note">The model gave this result <strong>{{ m.model_actual }}%</strong>{% if m.market_actual is defined %}; the market gave it {{ m.market_actual }}%{% endif %}.</p>{% endif %}
+    {% if finished %}<p class="section-note">The model gave this result <strong>{{ m.model_actual|chance }}%</strong>{% if m.market_actual is defined %}; the market gave it {{ m.market_actual|chance }}%{% endif %}.</p>{% endif %}
     {% if tie %}<p class="section-note"><strong>{{ tie }}</strong> (both legs, extra time and penalties).</p>{% endif %}
     {% if final_chance is not none %}<p class="section-note"><strong>To lift the trophy: {{ m.home }} {{ final_chance }}%, {{ m.away }} {{ 100 - final_chance }}%</strong> (including extra time and penalties).</p>{% endif %}
   </div>

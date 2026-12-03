@@ -17,6 +17,9 @@ if [ -f logs/update.log ]; then
   echo "Last runs:"
   grep "===" logs/update.log | tail -n 6
   echo
+  echo "Last push to GitHub:"
+  grep "^Push:" logs/update.log | tail -n 1 | sed 's/^/  /'
+  echo
   echo "Steps that failed in the last run (if any):"
   awk '/update started/{block=""} {block=block"\n"$0} END{print block}' logs/update.log | grep -i "failed" || echo "  none"
 fi

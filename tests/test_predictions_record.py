@@ -120,11 +120,12 @@ def test_expected_goals_are_recorded_and_restored(project, fixtures):
     assert record[["exp_home_goals", "exp_away_goals"]].notna().all().all()
 
     conn = sqlite3.connect(fixtures)
-    before = conn.execute("SELECT exp_home, exp_away FROM prediction_goals ORDER BY game_id").fetchall()
+    official = "SELECT exp_home, exp_away FROM prediction_goals WHERE model_name = 'poisson_xg' ORDER BY game_id"
+    before = conn.execute(official).fetchall()
     conn.execute("DELETE FROM prediction_goals")
     conn.commit()
     records.restore(conn)
-    after = conn.execute("SELECT exp_home, exp_away FROM prediction_goals ORDER BY game_id").fetchall()
+    after = conn.execute(official).fetchall()
     assert after == before  # exactly
 
 

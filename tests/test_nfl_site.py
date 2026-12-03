@@ -193,7 +193,7 @@ def test_update_keeps_going_when_one_sport_fails(monkeypatch, capsys):
                    "nfl.predict_upcoming", "nfl.predict_players", "nfl.season",
                    "nba.import_nba", "nba.live", "nba.run_backtest", "nba.predict_upcoming", "nba.predict_players", "nba.prop_lines", "nba.season",
                    "cfb.import_cfb", "cfb.run_backtest", "cfb.predict_upcoming", "cfb.conference",
-                   "cbb.import_cbb", "cbb.run_backtest", "cbb.predict_upcoming",
+                   "cbb.import_cbb", "cbb.run_backtest", "cbb.predict_upcoming", "cbb.conference",
                    "ucl.import_espn", "ucl.import_understat", "ucl.squad_values", "ucl.run_backtest", "ucl.predict_upcoming", "ucl.season", "espn", "betting", "warm_cache"]
     assert "Premier League: Results, stats and odds" in capsys.readouterr().out
 

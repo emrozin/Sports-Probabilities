@@ -550,6 +550,67 @@ def game_page(request: Request, source_id: str):
         "h2h": college.head_to_head(games, g.away_team, g.home_team, g.date, url, "home_team", "away_team", stage=stage)})
 
 
+# ---------------------------------------------------------------- conference tournaments
+
+def conference_tournament_odds() -> dict | None:
+    """The latest conference tournament odds (cbb/conference.py), and those from about a week earlier."""
+    d = data()
+    if "conference_odds" not in d:
+        result = None
+        with connect() as conn:
+            if conn.execute("SELECT name FROM sqlite_master WHERE name = 'cbb_conference_odds'").fetchone():
+                odds = pd.read_sql("SELECT * FROM cbb_conference_odds", conn)
+                if not odds.empty:
+                    season = int(odds["season"].max())
+                    odds = odds[odds["season"] == season]
+                    dates = sorted(odds["as_of"].unique())
+                    week_ago = [x for x in dates if pd.Timestamp(x) <= pd.Timestamp(dates[-1]) - pd.Timedelta(days=6)]
+                    result = {"season": season, "as_of": dates[-1], "latest": odds[odds["as_of"] == dates[-1]],
+                              "before": odds[odds["as_of"] == week_ago[-1]].set_index("team") if week_ago else None,
+                              "before_as_of": week_ago[-1] if week_ago else None}
+        d["conference_odds"] = result
+    return d["conference_odds"]
+
+
+@router.get("/conference-tournaments/", response_class=HTMLResponse)
+def conference_tournaments_page(request: Request, conference: str | None = None):
+    from cbb.conference import SIMULATIONS
+    from web import odds_text
+    odds = conference_tournament_odds()
+    if odds is None:
+        return render(request, "conference_odds.html", {"active": "conference", "groups": [], "conferences": []})
+    latest = odds["latest"]
+    table = standings_table(odds["season"]).set_index("team")
+    confs = [c for c in POWER if c in set(latest["conference"])] + sorted(c for c in set(latest["conference"]) if c not in POWER)
+    if conference and conference not in confs:
+        raise HTTPException(status_code=404)
+    cell = lambda p: {"text": odds_text(p), "value": float(p)}
+    groups = []
+    for conf in confs:
+        if conference and conf != conference:
+            continue
+        rows = []
+        for r in latest[latest["conference"] == conf].sort_values(["champion", "top_seed", "wins"], ascending=False).itertuples():
+            record = table.loc[r.team] if r.team in table.index else None
+            change = None
+            if odds["before"] is not None and r.team in odds["before"].index:
+                delta = (r.champion - odds["before"].at[r.team, "champion"]) * 100
+                if round(delta) != 0:
+                    change = {"text": f"{delta:+.0f}".replace("-", "\u2212"), "dir": "up" if delta > 0 else "down"}
+            rows.append({"team": r.team, "url": team_url(r.team),
+                         "conf": f"{int(record.conf_won)}\u2013{int(record.conf_lost)}" if record is not None else "0\u20130",
+                         "proj": f"{r.wins:.1f}\u2013{r.games - r.wins:.1f}",
+                         "top_seed": cell(r.top_seed), "qualify": cell(r.qualify), "champion": cell(r.champion),
+                         "change": change})
+        groups.append({"label": conf, "rows": rows,
+                       "everyone_qualifies": all(x["qualify"]["value"] > 0.999 for x in rows)})
+    return render(request, "conference_odds.html", {
+        "active": "conference", "groups": groups, "conferences": confs, "conference": conference,
+        "base_url": f"{BASE}/cbb/conference-tournaments/", "season": season_label(odds["season"]),
+        "as_of": day_label(odds["as_of"]), "before_as_of": day_label(odds["before_as_of"]) if odds["before_as_of"] else None,
+        "simulations": f"{SIMULATIONS:,}"})
+
+
 # ---------------------------------------------------------------- March Madness
 
 @router.get("/tournament/", response_class=HTMLResponse)

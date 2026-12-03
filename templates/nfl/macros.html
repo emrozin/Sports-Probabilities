@@ -41,7 +41,7 @@
       <div class="side side-{{ side }} {{ state }}">
         <span class="chip" aria-hidden="true"></span>
         <span class="side-name">{% if side == 'home' %}<span class="at">at</span> {% endif %}{{ team_link(team, current_team) }}<span class="side-full">{{ nfl_nickname(team) }}</span></span>
-        <span class="side-number">{% if g.finished %}{{ g[side ~ '_score'] }}{% elif g.model %}{{ g.model[side] }}<small>%</small>{% endif %}</span>
+        <span class="side-number">{% if g.finished %}{{ g[side ~ '_score'] }}{% elif g.model %}{{ g.model[side]|chance }}<small>%</small>{% endif %}</span>
       </div>
       {% endfor %}
     </div>
@@ -53,7 +53,7 @@
     {% endif %}
     {% if g.finished %}
       <p class="card-note">
-        {% if g.model_actual is defined %}Model gave {{ g[g.result] }} <strong>{{ g.model_actual }}%</strong>{% if g.market_actual is not none %}, market {{ g.market_actual }}%{% endif %}.
+        {% if g.model_actual is defined %}Model gave {{ g[g.result] }} <strong>{{ g.model_actual|chance }}%</strong>{% if g.market_actual is not none %}, market {{ g.market_actual|chance }}%{% endif %}.
         {% elif g.result == 'tie' %}A tie: neither side won.{% else %}No model prediction for this game.{% endif %}
         {% if g.model_line %}Expected {{ g.model_line }}, total {{ g.model_total }}.{% endif %}
       </p>
@@ -61,8 +61,8 @@
       <table class="card-lines">
         <thead><tr><td></td><th scope="col">Win</th><th scope="col">Spread</th><th scope="col">Total</th></tr></thead>
         <tbody>
-          <tr><th scope="row">Model</th><td>{{ g.model[fav] }}% {{ g[fav] }}</td><td>{{ g.model_line or '–' }}</td><td>{{ g.model_total or '–' }}</td></tr>
-          <tr class="muted"><th scope="row">Market</th><td>{% if g.market %}{{ g.market[fav] }}% {{ g[fav] }}{% else %}–{% endif %}</td><td>{{ g.market_line or '–' }}</td><td>{{ g.market_total or '–' }}</td></tr>
+          <tr><th scope="row">Model</th><td>{{ g.model[fav]|chance }}% {{ g[fav] }}</td><td>{{ g.model_line or '–' }}</td><td>{{ g.model_total or '–' }}</td></tr>
+          <tr class="muted"><th scope="row">Market</th><td>{% if g.market %}{{ g.market[fav]|chance }}% {{ g[fav] }}{% else %}–{% endif %}</td><td>{{ g.market_line or '–' }}</td><td>{{ g.market_total or '–' }}</td></tr>
         </tbody>
       </table>
     {% else %}

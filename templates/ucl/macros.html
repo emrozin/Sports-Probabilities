@@ -18,7 +18,7 @@
       {% for side in ['home', 'draw', 'away'] %}
         {% if side == 'draw' %}
           {% if not finished and m.model %}
-          <div class="side side-draw"><span class="chip" aria-hidden="true"></span><span class="side-name">Draw</span><span class="side-number">{{ m.model.draw }}<small>%</small></span></div>
+          <div class="side side-draw"><span class="chip" aria-hidden="true"></span><span class="side-name">Draw</span><span class="side-number">{{ m.model.draw|chance }}<small>%</small></span></div>
           {% endif %}
         {% else %}
           {% set other = 'away' if side == 'home' else 'home' %}
@@ -27,7 +27,7 @@
           <div class="side side-{{ side }} {{ state }}">
             <span class="chip" aria-hidden="true"></span>
             <span class="side-name">{{ team_link(m[side], current_team) }}</span>
-            <span class="side-number">{% if finished %}{{ m[side ~ '_score'] }}{% elif m.model %}{{ m.model[side] }}<small>%</small>{% endif %}</span>
+            <span class="side-number">{% if finished %}{{ m[side ~ '_score'] }}{% elif m.model %}{{ m.model[side]|chance }}<small>%</small>{% endif %}</span>
           </div>
         {% endif %}
       {% endfor %}
@@ -41,15 +41,15 @@
     {% if finished %}
       <p class="card-note">
         {% if m.pens %}{{ m.pens }}. {% endif %}
-        {% if m.model %}Model gave this result <strong>{{ m.model_actual }}%</strong>{% if m.market_actual is defined and m.market_actual is not none %}, market {{ m.market_actual }}%{% endif %}.{% if m.pens %} (After 90 minutes it was a draw.){% endif %}
+        {% if m.model %}Model gave this result <strong>{{ m.model_actual|chance }}%</strong>{% if m.market_actual is defined and m.market_actual is not none %}, market {{ m.market_actual|chance }}%{% endif %}.{% if m.pens %} (After 90 minutes it was a draw.){% endif %}
         {% else %}No model prediction for this game.{% endif %}
       </p>
     {% elif m.model %}
       <table class="card-lines">
         <thead><tr><td></td><th scope="col">Home</th><th scope="col">Draw</th><th scope="col">Away</th><th scope="col">Over 2.5</th></tr></thead>
         <tbody>
-          <tr><th scope="row">Model</th><td>{{ m.model.home }}%</td><td>{{ m.model.draw }}%</td><td>{{ m.model.away }}%</td><td>{{ m.over ~ '%' if m.over is not none else '–' }}</td></tr>
-          <tr class="muted"><th scope="row">Market</th>{% if m.market %}<td>{{ m.market.home }}%</td><td>{{ m.market.draw }}%</td><td>{{ m.market.away }}%</td>{% else %}<td colspan="3">No odds yet</td>{% endif %}<td>–</td></tr>
+          <tr><th scope="row">Model</th><td>{{ m.model.home|chance }}%</td><td>{{ m.model.draw|chance }}%</td><td>{{ m.model.away|chance }}%</td><td>{{ m.over ~ '%' if m.over is not none else '–' }}</td></tr>
+          <tr class="muted"><th scope="row">Market</th>{% if m.market %}<td>{{ m.market.home|chance }}%</td><td>{{ m.market.draw|chance }}%</td><td>{{ m.market.away|chance }}%</td>{% else %}<td colspan="3">No odds yet</td>{% endif %}<td>–</td></tr>
         </tbody>
       </table>
       {% if m.top_scores %}<p class="card-note">Likeliest scores: {% for sc in m.top_scores %}<strong>{{ sc.score }}</strong> {{ sc.pct }}%{% if not loop.last %}, {% endif %}{% endfor %}{% if m.tie %}<br>{{ m.tie }}{% endif %}</p>{% endif %}

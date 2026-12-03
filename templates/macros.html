@@ -39,7 +39,7 @@
       {% for side in ['home', 'draw', 'away'] %}
         {% if side == 'draw' %}
           {% if not finished and m.model %}
-          <div class="side side-draw"><span class="chip" aria-hidden="true"></span><span class="side-name">Draw</span><span class="side-number">{{ m.model.draw }}<small>%</small></span></div>
+          <div class="side side-draw"><span class="chip" aria-hidden="true"></span><span class="side-name">Draw</span><span class="side-number">{{ m.model.draw|chance }}<small>%</small></span></div>
           {% endif %}
         {% else %}
           {% set other = 'away' if side == 'home' else 'home' %}
@@ -48,7 +48,7 @@
           <div class="side side-{{ side }} {{ state }}">
             <span class="chip" aria-hidden="true"></span>
             <span class="side-name">{{ team_link(m[side], current_team) }}</span>
-            <span class="side-number">{% if finished %}{{ m[side ~ '_score'] }}{% elif m.model %}{{ m.model[side] }}<small>%</small>{% endif %}</span>
+            <span class="side-number">{% if finished %}{{ m[side ~ '_score'] }}{% elif m.model %}{{ m.model[side]|chance }}<small>%</small>{% endif %}</span>
           </div>
         {% endif %}
       {% endfor %}
@@ -61,7 +61,7 @@
     {% endif %}
     {% if finished %}
       <p class="card-note">
-        {% if m.model %}Model gave this result <strong>{{ m.model_actual }}%</strong>{% if m.market_actual is not none %}, market {{ m.market_actual }}%{% endif %}.
+        {% if m.model %}Model gave this result <strong>{{ m.model_actual|chance }}%</strong>{% if m.market_actual is not none %}, market {{ m.market_actual|chance }}%{% endif %}.
         {% else %}No model prediction for this match (a team had no recent Premier League matches to rate it on).{% endif %}
         {% if m.over is not none %}<br>Over 2.5 goals: model <strong>{{ m.over }}%</strong>{% if m.market_over is not none %}, market {{ m.market_over }}%{% endif %}; {{ m.total_goals }} goal{{ '' if m.total_goals == 1 else 's' }} scored.{% endif %}
         {% if m.exact_pct %}Chance of a {{ m.score }} score: {{ m.exact_pct }}%.{% endif %}
@@ -70,9 +70,9 @@
       <table class="card-lines">
         <thead><tr><td></td><th scope="col">Home</th><th scope="col">Draw</th><th scope="col">Away</th><th scope="col">Over 2.5</th></tr></thead>
         <tbody>
-          <tr><th scope="row">Model</th><td>{{ m.model.home }}%</td><td>{{ m.model.draw }}%</td><td>{{ m.model.away }}%</td><td>{{ m.over ~ '%' if m.over is not none else '–' }}</td></tr>
-          <tr class="muted"><th scope="row">Market</th>{% if m.market %}<td>{{ m.market.home }}%</td><td>{{ m.market.draw }}%</td><td>{{ m.market.away }}%</td>{% else %}<td colspan="3">No odds yet</td>{% endif %}<td>{{ m.market_over ~ '%' if m.market_over is not none else '–' }}</td></tr>
-          {% if m.blend %}<tr class="blend-row"><th scope="row" title="Model and market combined, weighted as tested on past seasons">Blend</th><td>{{ m.blend.home }}%</td><td>{{ m.blend.draw }}%</td><td>{{ m.blend.away }}%</td><td></td></tr>{% endif %}
+          <tr><th scope="row">Model</th><td>{{ m.model.home|chance }}%</td><td>{{ m.model.draw|chance }}%</td><td>{{ m.model.away|chance }}%</td><td>{{ m.over ~ '%' if m.over is not none else '–' }}</td></tr>
+          <tr class="muted"><th scope="row">Market</th>{% if m.market %}<td>{{ m.market.home|chance }}%</td><td>{{ m.market.draw|chance }}%</td><td>{{ m.market.away|chance }}%</td>{% else %}<td colspan="3">No odds yet</td>{% endif %}<td>{{ m.market_over ~ '%' if m.market_over is not none else '–' }}</td></tr>
+          {% if m.blend %}<tr class="blend-row"><th scope="row" title="Model and market combined, weighted as tested on past seasons">Blend</th><td>{{ m.blend.home|chance }}%</td><td>{{ m.blend.draw|chance }}%</td><td>{{ m.blend.away|chance }}%</td><td></td></tr>{% endif %}
         </tbody>
       </table>
       {% if m.top_scores %}<p class="card-note">Likeliest scores: {% for sc in m.top_scores %}<strong>{{ sc.score }}</strong> {{ sc.pct }}%{% if not loop.last %}, {% endif %}{% endfor %}</p>{% endif %}

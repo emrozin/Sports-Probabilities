@@ -469,7 +469,7 @@ def playoff_history(team: str) -> dict | None:
     chart = line_chart(points, step=25, minimum=50)
     for tick in chart["ticks"]:
         tick["label"] = f"{tick['value'] + 50:.0f}%"
-    return {"chart": chart, "season": odds["season"], "now": odds_text(own.iloc[-1]["playoffs"])}
+    return {"chart": chart, "season": odds["season"], "now": odds_text(own.iloc[-1]["playoffs"]) if own.iloc[-1]["playoffs"] > 0 else "0%"}
 
 
 @router.get("/standings/", response_class=HTMLResponse)
