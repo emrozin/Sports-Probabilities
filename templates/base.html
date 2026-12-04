@@ -26,6 +26,9 @@
       {% if sport in ('today', 'betting') %}
       <a href="{{ base }}/" {% if active == 'today' %}aria-current="page"{% endif %}>Today</a>
       <a href="{{ base }}/matchup/" {% if active == 'matchup' %}aria-current="page"{% endif %}>Matchup</a>
+      <a href="{{ base }}/whatif/" {% if active == 'whatif' %}aria-current="page"{% endif %}>What if?</a>
+      <a href="{{ base }}/parlay/" {% if active == 'parlay' %}aria-current="page"{% endif %}>Parlay</a>
+      <a href="{{ base }}/pickem/" {% if active == 'pickem' %}aria-current="page"{% endif %}>Beat the model</a>
       <a href="{{ base }}/scoreboard/" {% if active == 'scoreboard' %}aria-current="page"{% endif %}>Scoreboard</a>
       <a href="{{ base }}/betting/" {% if active == 'betting' %}aria-current="page"{% endif %}>Betting</a>
       <a href="{{ base }}/methodology/" {% if active == 'methodology' %}aria-current="page"{% endif %}>How it works</a>

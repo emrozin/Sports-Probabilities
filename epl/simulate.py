@@ -28,10 +28,12 @@ def remaining_fixtures(season_games: pd.DataFrame) -> list[tuple[str, str]]:
 
 
 def simulate_season(table: pd.DataFrame, fixtures: list[tuple[str, str]], expected_goals,
-                    simulations: int = SIMULATIONS, seed: int = SEED) -> dict:
+                    simulations: int = SIMULATIONS, seed: int = SEED, forced: dict | None = None) -> dict:
     """
     table: current standings with columns team, points, gf, ga (one row per team).
     expected_goals(home, away) -> (exp_home, exp_away) from the model.
+    forced: {(home, away): "home", "draw" or "away"} for the what-if page: those matches end that way
+    in every simulation (the simulated score is nudged to it: a home win needs one more home goal).
 
     Returns each team's probability of every finishing position, expected points,
     and the matrix of positions (simulations x teams) for any further summaries.
@@ -49,6 +51,15 @@ def simulate_season(table: pd.DataFrame, fixtures: list[tuple[str, str]], expect
         lam = np.array([expected_goals(h, a) for h, a in fixtures])          # (fixtures, 2)
         home_goals = rng.poisson(lam[:, 0], size=(simulations, len(fixtures)))
         away_goals = rng.poisson(lam[:, 1], size=(simulations, len(fixtures)))
+        for k, fixture in enumerate(fixtures):
+            result = (forced or {}).get(fixture)
+            h, a = home_goals[:, k], away_goals[:, k]
+            if result == "home":
+                home_goals[:, k] = np.maximum(h, a + 1)
+            elif result == "away":
+                away_goals[:, k] = np.maximum(a, h + 1)
+            elif result == "draw":
+                away_goals[:, k] = home_goals[:, k]
         home_idx = np.array([index[h] for h, _ in fixtures])
         away_idx = np.array([index[a] for _, a in fixtures])
         home_pts = np.where(home_goals > away_goals, 3, np.where(home_goals == away_goals, 1, 0))

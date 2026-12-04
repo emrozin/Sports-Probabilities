@@ -1,0 +1,80 @@
+{% extends "base.html" %}
+{% block title %}What if? | Sports probabilities{% endblock %}
+
+{% macro pct_cell(c) %}<td class="num odds-cell" style="--strength: {{ c.value }}">{{ c.text }}{% if c.change %} <span class="whatif-change change-{{ c.dir }}">{{ c.change }}</span>{% endif %}</td>{% endmacro %}
+
+{% block content %}
+<div class="intro">
+  <h1>What if?</h1>
+  <p class="lede">Pick the results of upcoming games and watch every team's season odds move.</p>
+  <details class="explain">
+    <summary>How this works</summary>
+    <p>The rest of the season is played out {{ '{:,}'.format(4000) }} times with the model, the same simulation as the playoff and table odds pages, except that the games you pick always go your way. Every game you leave on "Model" is simulated as usual. The small green and red numbers are the change, in percentage points, from the odds with no picks; both use the same random draws, so the change comes from your picks rather than from chance.</p>
+  </details>
+</div>
+
+<nav class="filter-chips" aria-label="Competition">
+  {% for key, name in sport_choices.items() %}<a href="{{ base }}/whatif/?sport={{ key }}" {% if key == sport_key %}aria-current="page"{% endif %}>{{ name }}</a>{% endfor %}
+</nav>
+
+{% if not page %}
+<section class="empty"><h2>Nothing to simulate</h2><p>Either the season is over, or this sport's data hasn't been imported on this computer.</p></section>
+{% else %}
+<form class="whatif" method="get" action="{{ base }}/whatif/">
+  <input type="hidden" name="sport" value="{{ sport_key }}">
+  <div class="whatif-layout">
+    <section class="whatif-games">
+      <div class="whatif-head">
+        <h2>Pick results</h2>
+        {% if page.picked %}<a class="whatif-reset" href="{{ base }}/whatif/?sport={{ sport_key }}">Clear {{ page.picked }} pick{{ '' if page.picked == 1 else 's' }}</a>{% endif %}
+      </div>
+      {% for w in page.weeks %}
+      <details class="whatif-week" {% if loop.index <= page.first_open or w.games|selectattr('pick')|list %}open{% endif %}>
+        <summary>{{ w.label }}</summary>
+        <ul>
+          {% for g in w.games %}
+          <li class="whatif-game">
+            <fieldset>
+              <legend class="visually-hidden">{{ g.away }} at {{ g.home }}</legend>
+              {% for value, text in g.choices %}
+              <label class="whatif-choice {{ 'is-model' if not value }}"><input type="radio" name="g{{ g.id }}" value="{{ value }}" {% if g.pick == value %}checked{% endif %}><span>{{ text }}</span></label>
+              {% endfor %}
+            </fieldset>
+          </li>
+          {% endfor %}
+        </ul>
+      </details>
+      {% endfor %}
+      <noscript><button type="submit" class="button">Update odds</button></noscript>
+    </section>
+
+    <section class="whatif-odds" aria-live="polite">
+      <h2>{{ page.season }} odds{% if page.picked %} with your picks{% endif %}</h2>
+      <div class="table-wrap">
+        <table class="league odds-table">
+          <thead><tr><th scope="col">Team</th><th scope="col" class="num">{{ 'Pts' if page.points else 'Wins' }}</th>{% for c in page.columns %}<th scope="col" class="num">{{ c }}</th>{% endfor %}</tr></thead>
+          <tbody>
+            {% for r in page.rows %}
+            <tr><th scope="row">{{ r.team }}</th><td class="num muted">{{ r.wins }}</td>{% for c in r.cells %}{{ pct_cell(c) }}{% endfor %}</tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+</form>
+<script>
+(function () {
+  var form = document.querySelector('form.whatif');
+  if (!form) return;
+  form.addEventListener('change', function () {
+    // send only the games that have a pick, so the address stays short and shareable
+    Array.prototype.forEach.call(form.querySelectorAll('input[type=radio]:checked'), function (r) { r.disabled = !r.value; });
+    Array.prototype.forEach.call(form.querySelectorAll('input[type=radio]:not(:checked)'), function (r) { r.disabled = true; });
+    document.body.classList.add('is-loading');
+    form.submit();
+  });
+})();
+</script>
+{% endif %}
+{% endblock %}

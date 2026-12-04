@@ -1,0 +1,88 @@
+{% extends "base.html" %}
+{% block title %}Parlay calculator | Sports probabilities{% endblock %}
+
+{% block content %}
+<div class="intro">
+  <h1>Parlay calculator</h1>
+  <p class="lede">Pick a side in several games: the chance every one of them wins, from the model and from the betting market.</p>
+  <details class="explain">
+    <summary>How this works</summary>
+    <p>A parlay only pays if every leg wins, so its chance is the chances of the legs multiplied together. The <strong>model</strong> and the <strong>market</strong> (the betting odds with the bookmaker's margin removed) each give a chance; the <strong>fair odds</strong> are the payout that would make the bet break even at the model's chance.</p>
+    <p>A sportsbook pays the offered prices multiplied together, and those already include its margin, so the margin compounds with every leg: a 4-leg parlay usually gives up three or four times what a single bet does. That's why parlays are the bookmakers' favorite product. This is a statistics project, not betting advice.</p>
+  </details>
+</div>
+
+<div class="whatif-layout parlay-layout">
+  <form class="parlay whatif-games" method="get" action="{{ base }}/parlay/">
+    <div class="whatif-head">
+      <h2>Games in the next {{ days_ahead }} days</h2>
+      {% if legs %}<a class="whatif-reset" href="{{ base }}/parlay/">Clear {{ legs|length }} leg{{ '' if legs|length == 1 else 's' }}</a>{% endif %}
+    </div>
+    {% for d in days %}
+    <details class="whatif-week" {% if loop.index <= 2 or d.games|selectattr('pick')|list %}open{% endif %}>
+      <summary>{{ d.label }}</summary>
+      <ul>
+        {% for g in d.games %}
+        <li class="whatif-game">
+          <fieldset>
+            <legend class="visually-hidden">{{ g.matchup }}</legend>
+            {% for c in g.choices %}
+            <label class="whatif-choice"><input type="checkbox" name="l{{ g.id }}" value="{{ c.value }}" {% if g.pick == c.value %}checked{% endif %}><span>{{ c.name }} <small>{{ c.p }}</small></span></label>
+            {% endfor %}
+          </fieldset>
+        </li>
+        {% endfor %}
+      </ul>
+    </details>
+    {% else %}
+    <p class="note">No upcoming games with forecasts in the next {{ days_ahead }} days.</p>
+    {% endfor %}
+    <noscript><button type="submit" class="button">Update</button></noscript>
+  </form>
+
+  <section class="parlay-result" aria-live="polite">
+    {% if result %}
+    <h2>Your {{ result.legs }}-leg parlay</h2>
+    <div class="summary parlay-summary">
+      <div class="tile"><span class="big">{{ '%.1f'|format(result.model * 100) if result.model >= 0.01 else '%.2f'|format(result.model * 100) }}%</span><span class="label">chance, the model</span></div>
+      {% if result.market is defined %}<div class="tile"><span class="big">{{ '%.1f'|format(result.market * 100) if result.market >= 0.01 else '%.2f'|format(result.market * 100) }}%</span><span class="label">chance, the market</span></div>{% endif %}
+      <div class="tile"><span class="big">{{ result.fair }}</span><span class="label">fair odds (model)</span></div>
+      {% if result.payout is defined %}<div class="tile"><span class="big">{{ result.payout_american }}</span><span class="label">a sportsbook pays</span></div>{% endif %}
+    </div>
+    {% if result.payout is defined %}
+    <p class="section-note">At the sportsbook's price, $10 returns ${{ '%.2f'|format(10 * result.payout) }} if every leg wins. By the model's chances that's an expected <strong class="{{ 'up' if result.ev > 0 else 'down' }}">{{ '%+.0f'|format(result.ev * 100) }}%</strong> per bet; the bookmaker's margin on this parlay is about {{ '%.0f'|format(result.margin * 100) }}%.{% if result.ev > 0 %} When the model likes a bet more than the market does, the market has usually been the one that's right: on every sport with past prices, betting the model's edges lost money (see <a href="{{ base }}/betting/">Betting</a>).{% endif %}</p>
+    {% else %}
+    <p class="section-note">Some legs have no sportsbook price saved yet, so there's no payout to compare.</p>
+    {% endif %}
+    <table class="dev-table parlay-legs">
+      <thead><tr><th scope="col">Leg</th><th scope="col" class="num">Model</th><th scope="col" class="num">Market</th><th scope="col" class="num">Price</th></tr></thead>
+      <tbody>
+        {% for l in legs %}
+        <tr><th scope="row">{{ l.name }}<span class="muted small block">{{ l.game }} · {{ l.sport }}</span></th>
+          <td class="num">{{ '%.0f'|format(l.p * 100) }}%</td>
+          <td class="num">{{ '%.0f'|format(l.market * 100) ~ '%' if l.market == l.market and l.market is not none else '–' }}</td>
+          <td class="num">{{ american(l.price) if l.price == l.price and l.price is not none else '–' }}</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+    {% else %}
+    <h2>Pick some legs</h2>
+    <p class="section-note">Tick one side in each game you want in the parlay. The chance under each name is the model's.</p>
+    {% endif %}
+  </section>
+</div>
+<script>
+(function () {
+  var form = document.querySelector('form.parlay');
+  if (!form) return;
+  form.addEventListener('change', function (e) {
+    var t = e.target;
+    if (t.checked) {          // one side per game
+      Array.prototype.forEach.call(form.querySelectorAll('input[name="' + t.name + '"]'), function (o) { if (o !== t) o.checked = false; });
+    }
+    document.body.classList.add('is-loading');
+    form.submit();
+  });
+})();
+</script>
+{% endblock %}

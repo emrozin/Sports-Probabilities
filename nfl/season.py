@@ -112,6 +112,7 @@ def setup(games: pd.DataFrame, season: int, as_of: str) -> dict:
                   (known["home_score"] - known["away_score"]).to_numpy(dtype=float)),
         "remaining": (remaining["home"].map(index).to_numpy(dtype=int), remaining["away"].map(index).to_numpy(dtype=int),
                       np.array([margin(g) for g in remaining.itertuples()], dtype=float)),
+        "remaining_ids": remaining["id"].to_numpy() if "id" in remaining else np.arange(len(remaining)),
         "strength": strength, "home_adv": float(model["home_adv"]),
         "playoff_teams": 7 if season >= FOURTEEN_TEAMS_FROM else 6,
     }
@@ -119,9 +120,21 @@ def setup(games: pd.DataFrame, season: int, as_of: str) -> dict:
 
 # ---------------------------------------------------------------- simulating
 
-def simulate(s: dict, n: int = SIMULATIONS, rating_sd: float = RATING_SD, seed: int = 0) -> pd.DataFrame:
+def force(margins: np.ndarray, game_ids, forced: dict | None) -> np.ndarray:
+    """Simulated home margins (simulations x games) with the what-if page's picks applied: a picked
+    game keeps its simulated size of margin (at least a point) with the picked winner's sign."""
+    for k, game_id in enumerate(game_ids):
+        side = (forced or {}).get(game_id)
+        if side:
+            margins[:, k] = side * np.maximum(np.abs(margins[:, k]), 1.0)
+    return margins
+
+
+def simulate(s: dict, n: int = SIMULATIONS, rating_sd: float = RATING_SD, seed: int = 0,
+             forced: dict | None = None) -> pd.DataFrame:
     """Play out the rest of the season n times. One row per team: average wins and the chance of
-    each outcome in OUTCOMES."""
+    each outcome in OUTCOMES. forced: {game id: 1 (home wins) or -1 (away wins)} for the what-if
+    page: those games go that way in every simulation (by their simulated margin, at least a point)."""
     rng = np.random.default_rng(seed)
     teams, T = s["teams"], len(s["teams"])
     shift = rng.normal(0, rating_sd, (n, T))          # how good each team "really" is, per simulation
@@ -129,8 +142,8 @@ def simulate(s: dict, n: int = SIMULATIONS, rating_sd: float = RATING_SD, seed: 
     # regular season: known results plus simulated ones
     kh, ka, km = s["known"]
     rh, ra, rm = s["remaining"]
-    margins = np.concatenate([np.broadcast_to(km, (n, len(km))),
-                              rm + shift[:, rh] - shift[:, ra] + rng.normal(0, MARGIN_SD, (n, len(rm)))], axis=1)
+    simulated = force(rm + shift[:, rh] - shift[:, ra] + rng.normal(0, MARGIN_SD, (n, len(rm))), s.get("remaining_ids", []), forced)
+    margins = np.concatenate([np.broadcast_to(km, (n, len(km))), simulated], axis=1)
     home, away = np.concatenate([kh, rh]), np.concatenate([ka, ra])
     result = np.where(margins > 0, 1.0, np.where(margins < 0, 0.0, 0.5))   # home team's share of a win
 

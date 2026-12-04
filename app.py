@@ -1006,3 +1006,9 @@ from scoreboard import router as scoreboard_router  # noqa: E402
 app.include_router(scoreboard_router)
 from matchup import router as matchup_router  # noqa: E402
 app.include_router(matchup_router)
+from whatif import router as whatif_router  # noqa: E402
+app.include_router(whatif_router)
+from parlay import router as parlay_router  # noqa: E402
+app.include_router(parlay_router)
+from pickem import router as pickem_router  # noqa: E402
+app.include_router(pickem_router)

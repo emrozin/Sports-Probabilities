@@ -1,0 +1,112 @@
+{% extends "base.html" %}
+{% block title %}Beat the model | Sports probabilities{% endblock %}
+
+{% block content %}
+<div class="intro">
+  <h1>Beat the model</h1>
+  <p class="lede">Pick winners before the games start. Once they're played, see whether you out-picked the model.</p>
+  <details class="explain">
+    <summary>How this works</summary>
+    <p>Tap a team to pick it (tap again to undo). Your picks are saved in this browser only: nothing is sent anywhere, and there are no accounts. Games disappear from the list when they start, so every pick is made before kickoff.</p>
+    <p>The model's pick is the outcome it gave the best chance. Only games you picked count, for both of you, so you're compared on exactly the same games. In soccer a draw is a pick like any other. Results from the last {{ results_days }} days are scored; older picks keep the score they had.</p>
+  </details>
+</div>
+
+<section class="pickem-score" id="pickem-score" aria-live="polite">
+  <div class="tile"><span class="big" id="score-you">–</span><span class="label">you</span></div>
+  <div class="tile"><span class="big" id="score-model">–</span><span class="label">the model, same games</span></div>
+  <div class="tile"><span class="big" id="score-pending">0</span><span class="label">picks still to play</span></div>
+</section>
+<p class="section-note" id="pickem-verdict"></p>
+
+<div class="whatif-layout parlay-layout">
+  <section class="pickem whatif-games">
+    <div class="whatif-head"><h2>Upcoming games</h2></div>
+    {% for d in days %}
+    <details class="whatif-week" {% if loop.index <= 3 %}open{% endif %}>
+      <summary>{{ d.label }}</summary>
+      <ul>
+        {% for g in d.games %}
+        <li class="whatif-game" data-game="{{ g.id }}" data-matchup="{{ g.matchup }}" data-sport="{{ g.sport }}" data-date="{{ g.date }}">
+          <fieldset>
+            <legend class="visually-hidden">{{ g.matchup }}</legend>
+            {% for c in g.choices %}
+            <label class="whatif-choice"><input type="checkbox" value="{{ c.code }}" data-name="{{ c.name }}"><span>{{ c.name }}</span></label>
+            {% endfor %}
+          </fieldset>
+        </li>
+        {% endfor %}
+      </ul>
+    </details>
+    {% else %}
+    <p class="note">No upcoming games with forecasts in the next few days.</p>
+    {% endfor %}
+  </section>
+
+  <section class="pickem-history">
+    <h2>Your picks</h2>
+    <table class="dev-table parlay-legs">
+      <thead><tr><th scope="col">Pick</th><th scope="col" class="num">You</th><th scope="col" class="num">Model</th></tr></thead>
+      <tbody id="pickem-rows"><tr><td colspan="3" class="muted">No picks yet.</td></tr></tbody>
+    </table>
+    <p class="note"><button type="button" class="link-button" id="pickem-clear">Clear all my picks</button></p>
+  </section>
+</div>
+
+<script id="pickem-results" type="application/json">{{ results_json|safe }}</script>
+<script>
+(function () {
+  var KEY = 'sp-pickem-v1';
+  var results = JSON.parse(document.getElementById('pickem-results').textContent || '{}');
+  function load() { try { return JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) { return {}; } }
+  function save(p) { try { localStorage.setItem(KEY, JSON.stringify(p)); } catch (e) {} }
+  var picks = load();
+
+  // a pick's grade, once the game has a result here; kept after the result drops out of the window
+  function grade(id, p) {
+    var r = results[id];
+    if (r) { p.r = r[0]; p.m = r[1]; }
+    return p.r ? { you: p.o === p.r, model: p.m === p.r } : null;
+  }
+
+  function render() {
+    var you = 0, model = 0, graded = 0, pending = 0, rows = [];
+    Object.keys(picks).sort(function (a, b) { return (picks[b].d || '').localeCompare(picks[a].d || ''); }).forEach(function (id) {
+      var p = picks[id], g = grade(id, p);
+      if (g) { graded++; you += g.you ? 1 : 0; model += g.model ? 1 : 0; } else { pending++; }
+      rows.push('<tr><th scope="row">' + esc(p.n) + '<span class="muted small block">' + esc(p.g) + ' · ' + esc(p.s) + '</span></th>' +
+        '<td class="num">' + (g ? (g.you ? '<span class="up">✓</span>' : '<span class="down">✗</span>') : '<span class="muted">to play</span>') + '</td>' +
+        '<td class="num">' + (g ? (g.model ? '<span class="up">✓</span>' : '<span class="down">✗</span>') : '') + '</td></tr>');
+    });
+    save(picks);
+    document.getElementById('pickem-rows').innerHTML = rows.length ? rows.join('') : '<tr><td colspan="3" class="muted">No picks yet.</td></tr>';
+    document.getElementById('score-you').textContent = graded ? you + '–' + (graded - you) : '–';
+    document.getElementById('score-model').textContent = graded ? model + '–' + (graded - model) : '–';
+    document.getElementById('score-pending').textContent = pending;
+    var v = document.getElementById('pickem-verdict');
+    v.textContent = !graded ? '' : you > model ? 'You\'re ahead of the model by ' + (you - model) + '.' :
+      you < model ? 'The model is ahead by ' + (model - you) + '.' : 'You and the model are level.';
+    Array.prototype.forEach.call(document.querySelectorAll('.pickem [data-game]'), function (li) {
+      var p = picks[li.getAttribute('data-game')];
+      Array.prototype.forEach.call(li.querySelectorAll('input'), function (i) { i.checked = !!p && p.o === i.value; });
+    });
+  }
+  function esc(s) { var d = document.createElement('div'); d.textContent = s || ''; return d.innerHTML; }
+
+  document.querySelectorAll('.pickem [data-game] input').forEach(function (input) {
+    input.addEventListener('change', function () {
+      var li = input.closest('[data-game]'), id = li.getAttribute('data-game');
+      if (input.checked) {
+        picks[id] = { o: input.value, n: input.getAttribute('data-name'), g: li.getAttribute('data-matchup'),
+                      s: li.getAttribute('data-sport'), d: li.getAttribute('data-date') };
+      } else { delete picks[id]; }
+      render();
+    });
+  });
+  document.getElementById('pickem-clear').addEventListener('click', function () {
+    if (Object.keys(picks).length && window.confirm('Clear all your picks and your record?')) { picks = {}; render(); }
+  });
+  render();
+})();
+</script>
+{% endblock %}
