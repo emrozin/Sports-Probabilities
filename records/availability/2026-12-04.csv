@@ -152,7 +152,7 @@ player_id,name,team,position,status,chance_this_round,chance_next_round,news,new
 639,José María Andrés Baixauli,Brighton,MID,available,100.0,100.0,,2026-11-14T15:00:05.235535Z,720,9,0.57,0.47,5.5
 605,Malick Yalcouyé,Brighton,MID,injured,0.0,0.0,Unspecified injury - Unknown return date,2026-11-23T14:30:06.034940Z,322,3,1.46,0.62,4.3
 126,Matt O'Riley,Brighton,MID,injured,0.0,0.0,Ankle injury - Unknown return date,2026-11-27T16:00:05.751888Z,10,0,0.28,0.01,5.4
-121,Mitoma Kaoru,Brighton,MID,injured,0.0,0.0,Hamstring injury - Expected back 5 Dec,2026-07-24T18:30:10.661894Z,0,0,0.00,0.00,5.9
+121,Mitoma Kaoru,Brighton,MID,injured,0.0,0.0,Hamstring injury - Unknown return date,2026-07-24T18:30:10.661894Z,0,0,0.00,0.00,5.9
 134,Nehemiah Oriola,Brighton,MID,available,,,,,0,0,0.00,0.00,4.3
 124,Pascal Groß,Brighton,MID,available,,,,,1150,13,3.62,3.16,6.4
 133,Tom Watson,Brighton,MID,unavailable,0.0,0.0,Has joined Leicester City on loan for the rest of the season,2026-08-03T14:05:44.459483Z,0,0,0.00,0.00,5.0
@@ -333,7 +333,7 @@ player_id,name,team,position,status,chance_this_round,chance_next_round,news,new
 585,Lucas Herrington,Hull City,DEF,available,,,,,443,4,0.02,0.06,3.9
 556,Matt Targett,Hull City,DEF,injured,0.0,0.0,Ankle injury - Unknown return date,2026-09-17T14:00:26.419938Z,5,0,0.00,0.00,3.9
 283,Matty Jacob,Hull City,DEF,unavailable,0.0,0.0,Has joined Newport County on loan until January,2026-08-02T09:00:11.038361Z,0,0,0.00,0.00,4.0
-586,Nobel Mendy,Hull City,DEF,available,100.0,100.0,,2026-11-16T19:00:05.574151Z,789,10,0.70,0.01,4.1
+586,Nobel Mendy,Hull City,DEF,doubtful,100.0,75.0,Head injury - 75% chance of playing,2026-12-04T18:30:06.286524Z,789,10,0.70,0.01,4.1
 285,Paddy McNair,Hull City,DEF,available,100.0,100.0,,2026-09-09T13:30:08.327907Z,26,0,0.00,0.00,3.9
 282,Ryan Giles,Hull City,DEF,doubtful,,75.0,Thigh injury - 75% chance of playing,2026-12-03T20:00:06.178533Z,779,8,0.02,0.52,4.0
 279,Semi Ajayi,Hull City,DEF,available,100.0,100.0,,2026-08-22T17:30:07.668197Z,1121,13,0.90,0.05,4.2
@@ -360,7 +360,7 @@ player_id,name,team,position,status,chance_this_round,chance_next_round,news,new
 288,Kieran Dowell,Hull City,MID,available,,,,,0,0,0.00,0.00,4.3
 287,Liam Millar,Hull City,MID,unavailable,0.0,0.0,Has joined Birmingham on loan for the rest of the season,2026-09-02T15:36:41.038103Z,50,0,0.58,0.00,5.0
 589,Lucas Gourna-Douath,Hull City,MID,available,100.0,100.0,,2026-10-16T13:00:08.314070Z,369,3,0.14,0.28,4.9
-289,Matt Crooks,Hull City,MID,available,100.0,100.0,,2026-10-31T18:00:09.584315Z,528,7,0.18,0.16,4.3
+289,Matt Crooks,Hull City,MID,doubtful,100.0,75.0,Head injury - 75% chance of playing,2026-12-04T18:30:05.945586Z,528,7,0.18,0.16,4.3
 286,Mohamed Belloumi,Hull City,MID,available,100.0,100.0,,2026-11-10T19:00:09.431074Z,933,11,2.64,1.50,5.2
 617,Mohamed-Ali Cho,Hull City,MID,available,100.0,100.0,,2026-10-16T17:30:09.623338Z,251,2,1.02,0.91,5.0
 290,Regan Slater,Hull City,MID,available,,,,,1120,13,0.55,1.07,4.5
@@ -547,7 +547,7 @@ player_id,name,team,position,status,chance_this_round,chance_next_round,news,new
 663,Miodrag Pivas,Newcastle,DEF,available,,,,,0,0,0.00,0.00,4.0
 447,Sven Botman,Newcastle,DEF,available,,,,,631,7,0.21,0.22,5.0
 450,Tino Livramento,Newcastle,DEF,available,100.0,100.0,,2026-09-19T14:00:09.046677Z,162,1,0.00,0.01,4.8
-634,Matias Fernandez-Pardo,Newcastle,FWD,injured,0.0,0.0,Foot injury - Unknown return date,2026-11-29T14:30:06.094566Z,318,4,0.62,0.25,5.8
+634,Matias Fernandez-Pardo,Newcastle,FWD,doubtful,0.0,75.0,Foot injury - 75% chance of playing,2026-11-29T14:30:06.094566Z,318,4,0.62,0.25,5.8
 463,Nick Woltemade,Newcastle,FWD,unavailable,0.0,0.0,Has joined Juventus on loan for the rest of the season,2026-09-02T16:07:16.549304Z,19,0,0.02,0.01,5.9
 466,Sean Neave,Newcastle,FWD,unavailable,0.0,0.0,Has joined Wolves on loan for the rest of the season,2026-09-04T12:37:43.515176Z,0,0,0.00,0.00,4.5
 664,Vakhtang Salia,Newcastle,FWD,available,,,,,0,0,0.00,0.00,4.5
@@ -564,7 +564,7 @@ player_id,name,team,position,status,chance_this_round,chance_next_round,news,new
 457,Jacob Murphy,Newcastle,MID,available,,,,,521,6,0.34,1.12,5.9
 456,Jacob Ramsey,Newcastle,MID,available,100.0,100.0,,2026-11-02T22:00:09.813234Z,289,2,0.34,0.26,4.8
 460,Joe Willock,Newcastle,MID,available,,,,,782,10,2.49,0.43,5.0
-458,Joelinton Cássio Apolinário de Lira,Newcastle,MID,injured,0.0,0.0,Unspecified injury - Unknown return date,2026-11-05T16:57:40.468946Z,278,3,0.16,0.11,5.4
+458,Joelinton Cássio Apolinário de Lira,Newcastle,MID,doubtful,0.0,50.0,Unspecified injury - 50% chance of playing,2026-11-05T16:57:40.468946Z,278,3,0.16,0.11,5.4
 666,Kyran Thompson,Newcastle,MID,available,,,,,0,0,0.00,0.00,4.5
 459,Lewis Miley,Newcastle,MID,available,100.0,100.0,,2026-10-27T16:00:07.981816Z,843,10,0.11,0.53,5.5
 659,Mason Miley,Newcastle,MID,available,,,,,0,0,0.00,0.00,4.5
