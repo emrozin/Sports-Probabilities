@@ -1,0 +1,94 @@
+{% extends "base.html" %}
+{% block title %}Matchup calculator | Sports probabilities{% endblock %}
+
+{% block content %}
+<div class="intro">
+  <h1>Matchup calculator</h1>
+  <p class="lede">Any two teams, at either ground or a neutral one: the model's chances as they stand today.</p>
+  <details class="explain">
+    <summary>How this works</summary>
+    <p>Each sport uses the same model as its game pages, with today's ratings: the NFL and college football with each team's current starting quarterback, the NBA with each team's expected lineup after today's injury report. <strong>European clubs</strong> uses the Europe-wide model, which rates every club in the big five leagues on one scale, so it can pit, say, a Premier League club against a Bundesliga one, as in a Champions League tie (for two clubs from the same league it gives the chances that league's pages show). A neutral venue removes the home advantage (soccer splits it evenly between the two sides).</p>
+    <p>These are the model's chances, not a forecast for a game that's scheduled: a real game also brings injuries, rest and lineups on the day.</p>
+  </details>
+</div>
+
+<form class="matchup-form" method="get" action="{{ base }}/matchup/">
+  <label class="matchup-field">Sport
+    <select name="sport" data-reset>
+      {% for key, name in sport_choices.items() %}<option value="{{ key }}" {% if key == sport_key %}selected{% endif %}>{{ name }}</option>{% endfor %}
+    </select>
+  </label>
+  {% if options %}
+  <label class="matchup-field">Team
+    <select name="a">
+      {% for value, name in options %}<option value="{{ value }}" {% if value == a %}selected{% endif %}>{{ name }}{% if countries.get(value) %} ({{ countries[value] }}){% endif %}</option>{% endfor %}
+    </select>
+  </label>
+  <button type="button" class="matchup-swap" aria-label="Swap the two teams" title="Swap the two teams">&#8644;</button>
+  <label class="matchup-field">Opponent
+    <select name="b">
+      {% for value, name in options %}<option value="{{ value }}" {% if value == b %}selected{% endif %}>{{ name }}{% if countries.get(value) %} ({{ countries[value] }}){% endif %}</option>{% endfor %}
+    </select>
+  </label>
+  <label class="matchup-field">Venue
+    <select name="venue">
+      {% for key, text in venue_labels.items() %}<option value="{{ key }}" {% if key == venue %}selected{% endif %}>{{ text }}</option>{% endfor %}
+    </select>
+  </label>
+  {% endif %}
+  <noscript><button type="submit" class="button">Show</button></noscript>
+</form>
+
+{% if error %}
+<section class="empty"><p>{{ error }}</p></section>
+{% elif result %}
+<section class="detail-section matchup-result" aria-live="polite">
+  <div class="matchup-chances {{ 'three' if soccer else 'two' }}">
+    <div class="matchup-side"><span class="matchup-name">{{ a_name }}</span><span class="matchup-pct">{{ pct(result.a) }}<small>%</small></span><span class="muted small">win</span></div>
+    {% if soccer %}<div class="matchup-side draw"><span class="matchup-name">Draw</span><span class="matchup-pct">{{ pct(result.draw) }}<small>%</small></span><span class="muted small">&nbsp;</span></div>{% endif %}
+    <div class="matchup-side"><span class="matchup-name">{{ b_name }}</span><span class="matchup-pct">{{ pct(result.b) }}<small>%</small></span><span class="muted small">win</span></div>
+  </div>
+  <div class="matchup-bar" role="img" aria-label="{{ a_name }} {{ pct(result.a) }}%{% if soccer %}, draw {{ pct(result.draw) }}%{% endif %}, {{ b_name }} {{ pct(result.b) }}%">
+    <span class="seg seg-a" style="width: {{ result.a * 100 }}%"></span>{% if soccer %}<span class="seg seg-draw" style="width: {{ result.draw * 100 }}%"></span>{% endif %}<span class="seg seg-b" style="width: {{ result.b * 100 }}%"></span>
+  </div>
+
+  <table class="dev-table matchup-table">
+    <tbody>
+      {% if soccer %}
+      <tr><th scope="row">Expected goals</th><td class="num">{{ '%.2f'|format(result.a_goals) }} &ndash; {{ '%.2f'|format(result.b_goals) }}</td></tr>
+      <tr><th scope="row">Likeliest scores</th><td class="num">{% for s in result.scores[:3] %}{{ s.a }}&ndash;{{ s.b }} <span class="muted">{{ pct(s.p) }}%</span>{% if not loop.last %}, {% endif %}{% endfor %}</td></tr>
+      <tr><th scope="row">Over 2.5 goals</th><td class="num">{{ pct(result.over) }}%</td></tr>
+      <tr><th scope="row">Both teams score</th><td class="num">{{ pct(result.both_score) }}%</td></tr>
+      {% else %}
+      <tr><th scope="row">Expected score</th><td class="num">{{ '%.0f'|format(result.a_points) }} &ndash; {{ '%.0f'|format(result.b_points) }}</td></tr>
+      <tr><th scope="row">Spread</th><td class="num">{% if result.margin|abs < 0.5 %}Even{% elif result.margin > 0 %}{{ a_name }} by {{ '%.1f'|format(result.margin) }}{% else %}{{ b_name }} by {{ '%.1f'|format(-result.margin) }}{% endif %}</td></tr>
+      <tr><th scope="row">Total points</th><td class="num">{{ '%.1f'|format(result.total) }}</td></tr>
+      {% endif %}
+    </tbody>
+  </table>
+  {% for note in result.notes or [] %}<p class="section-note">{{ note }}</p>{% endfor %}
+</section>
+{% elif not options %}
+<section class="empty"><h2>No teams yet</h2><p>This sport's data hasn't been imported on this computer.</p></section>
+{% endif %}
+
+<script>
+(function () {
+  var form = document.querySelector('.matchup-form');
+  if (!form) return;
+  form.addEventListener('change', function (e) {
+    if (e.target.hasAttribute('data-reset')) {          // a new sport: start from its first two teams
+      ['a', 'b', 'venue'].forEach(function (n) { var el = form.elements[n]; if (el) el.disabled = true; });
+    }
+    form.submit();
+  });
+  var swap = form.querySelector('.matchup-swap');
+  if (swap) swap.addEventListener('click', function () {
+    var a = form.elements.a, b = form.elements.b, v = form.elements.venue;
+    var t = a.value; a.value = b.value; b.value = t;
+    if (v && v.value !== 'neutral') v.value = v.value === 'a' ? 'b' : 'a';   // the same ground after the swap
+    form.submit();
+  });
+})();
+</script>
+{% endblock %}

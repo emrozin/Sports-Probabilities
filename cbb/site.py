@@ -533,8 +533,11 @@ def game_page(request: Request, source_id: str):
     model = current_model() if not finished else None
     if model is not None and pd.notna(getattr(g, "model_home", np.nan)):
         early = g.date[5:] >= "07-01" and g.date[5:] < "12-15"
+        from cbb import players
+        with connect() as conn:
+            missing_row = players.why_row(g.home_team, g.away_team, players.saved(conn, int(g.season) + 1))
         reasons = college.points_why(model, g.home, g.away, g.home_team, g.away_team, bool(g.neutral_site),
-                                     float(g.model_home), getattr(g, "market_home", None),
+                                     float(g.model_home), getattr(g, "market_home", None), extra=[missing_row] if missing_row else None,
                                      note=("Early in the season the ratings lean on each team's preseason rating: last "
                                            "season's, pulled toward its conference's average, more for teams that lost "
                                            "more of last season's minutes.") if early else None)

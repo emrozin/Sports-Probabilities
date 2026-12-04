@@ -54,7 +54,7 @@ def head_to_head(games: pd.DataFrame, a: str, b: str, before: str, url, home: st
 
 
 def points_why(model: dict, rated_home: str, rated_away: str, home: str, away: str, neutral: bool, home_win: float,
-               market_home=None, qb: dict | None = None, note: str | None = None) -> dict | None:
+               market_home=None, qb: dict | None = None, note: str | None = None, extra: list | None = None) -> dict | None:
     """'Why the model picks ...' for the offense/defense points model: offense, defense, home edge,
     and (college football) quarterbacks. rated_*: the names the model rates; home/away: shown.
     qb: {"value": points of home margin from the two quarterbacks, "note": ...}."""
@@ -66,6 +66,7 @@ def points_why(model: dict, rated_home: str, rated_away: str, home: str, away: s
              "note": "Points allowed, against the offenses faced"}]
     if qb is not None:
         rows.append({"label": "Quarterbacks", "value": qb["value"], "note": qb.get("note", "")})
+    rows += extra or []
     rows.append({"label": "Home field" if qb is not None else "Home court", "value": 0.0 if neutral else float(model["home_adv"]),
                  "note": "Neutral site" if neutral else ""})
     return why(rows, home, away, home_win, market_home, [note] if note else None)

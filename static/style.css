@@ -1242,3 +1242,32 @@ tr.is-mine th[scope="row"]::before { content: "★ "; color: var(--accent); }
 .dev-table.scoreboard td.up { color: var(--good, #1a7f37); }
 .dev-table.scoreboard td.down { color: var(--bad, #b3261e); }
 @media (max-width: 640px) { .scoreboard .wide-only { display: none; } }
+
+/* the matchup calculator */
+.matchup-form { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 0.75rem 1rem; margin-bottom: 2rem; }
+.matchup-field { display: flex; flex-direction: column; gap: 0.3rem; font-size: 0.85rem; color: var(--muted); font-weight: 600; }
+.matchup-field select { font: inherit; font-size: 1rem; font-weight: 500; color: var(--ink); background: var(--surface, #fff);
+  border: 1px solid var(--line); border-radius: 8px; padding: 0.45rem 0.6rem; min-width: 12rem; max-width: 100%; }
+.matchup-swap { font-size: 1.2rem; line-height: 1; padding: 0.5rem 0.7rem; border: 1px solid var(--line); border-radius: 8px;
+  background: var(--surface, #fff); color: var(--ink); cursor: pointer; }
+.matchup-swap:hover { border-color: var(--accent); color: var(--accent); }
+.matchup-result { max-width: 40rem; }
+.matchup-chances { display: grid; gap: 1rem; margin-bottom: 0.75rem; }
+.matchup-chances.two { grid-template-columns: 1fr 1fr; }
+.matchup-chances.three { grid-template-columns: 1fr auto 1fr; }
+.matchup-side { display: flex; flex-direction: column; }
+.matchup-side:last-child { text-align: right; align-items: flex-end; }
+.matchup-side.draw { text-align: center; align-items: center; }
+.matchup-name { font-weight: 700; font-size: 1.05rem; }
+.matchup-pct { font-family: var(--font-display); font-size: 3rem; font-weight: 700; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.matchup-pct small { font-size: 0.5em; font-weight: 600; }
+.matchup-bar { display: flex; height: 14px; border-radius: 7px; overflow: hidden; gap: 2px; margin-bottom: 1.5rem; }
+.matchup-bar .seg-a { background: var(--accent); }
+.matchup-bar .seg-draw { background: color-mix(in srgb, var(--muted) 45%, transparent); }
+.matchup-bar .seg-b { background: color-mix(in srgb, var(--ink) 75%, transparent); }
+.matchup-table { max-width: 40rem; width: 100%; }
+.matchup-table tr:nth-last-child(2) th, .matchup-table tr:nth-last-child(2) td { font-weight: inherit; }
+@media (max-width: 640px) {
+  .matchup-field, .matchup-field select { width: 100%; min-width: 0; }
+  .matchup-pct { font-size: 2.3rem; }
+}

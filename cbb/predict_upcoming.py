@@ -12,13 +12,13 @@ import sqlite3
 import sys
 from datetime import datetime, timedelta
 
-from cbb import records
-from cbb.model import NON_D1, current_fit, load_games, predict
+from cbb import players, records
+from cbb.model import MARGIN_SD, NON_D1, current_fit, load_games, predict
 from db import DB_PATH, SCHEMA_PATH
 from nfl.predict_upcoming import EASTERN, has_started
 
 MODEL_NAME = "cbb_points"
-MODEL_VERSION = "v3"     # v3: preseason ratings until mid-December
+MODEL_VERSION = "v4"     # v3: preseason ratings until mid-December; v4: regulars who missed their last game (cbb/players.py)
 DAYS_AHEAD = 8
 
 
@@ -48,8 +48,13 @@ def main(argv: list[str] | None = None, now: datetime | None = None) -> None:
         conn.close()
         return
     model = current_fit(games, today.isoformat(), int(to_predict[0].season))
+    missing = players.by_name(conn, players.current_box(int(to_predict[0].season) + 1))
+    if missing:
+        out = sum(1 for v in missing.values() if v[0] > 0)
+        print(f"Missing regulars (didn't play their team's last game): {out} teams affected.")
     for g in to_predict:
         p = predict(model, g.home, g.away, bool(g.neutral_site))
+        p = players.adjust(p, missing.get(g.home_team, (0.0, []))[0], missing.get(g.away_team, (0.0, []))[0], MARGIN_SD)
         for outcome, prob in (("home", p["home_win"]), ("away", 1 - p["home_win"])):
             conn.execute("""INSERT INTO predictions (game_id, model_name, model_version, outcome, probability)
                             VALUES (?, ?, ?, ?, ?)

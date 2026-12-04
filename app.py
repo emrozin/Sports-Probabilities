@@ -1004,3 +1004,5 @@ def home(request: Request):
 app.include_router(overview_router)
 from scoreboard import router as scoreboard_router  # noqa: E402
 app.include_router(scoreboard_router)
+from matchup import router as matchup_router  # noqa: E402
+app.include_router(matchup_router)
