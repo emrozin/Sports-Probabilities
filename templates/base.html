@@ -7,12 +7,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <title>{% block title %}{{ sport_name }} {{ 'game' if sport == 'nfl' else 'match' }} probabilities{% endblock %}</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap">
-  <link rel="stylesheet" href="{{ base }}/static/style.css">
+  <link rel="stylesheet" href="{{ base }}/static/style.css?v={{ asset_v }}">
+  <script type="speculationrules">{"prefetch": [{"where": {"href_matches": "{{ base }}/*"}, "eagerness": "moderate"}]}</script>
 </head>
-<body class="sport-{{ sport }}{% block body_class %}{% endblock %}">
+{% set league_code = (soccer_code if (sport == 'europe' and soccer_code is defined) else 'epl' if sport == 'epl' else sport)|lower %}
+<body class="sport-{{ sport }} league-{{ league_code }}{% block body_class %}{% endblock %}">
   <header class="site-header">
     <div class="site-brand">
       <a class="site-title" href="{{ base }}{{ {'nfl': '/nfl/', 'nba': '/nba/', 'cfb': '/cfb/', 'cbb': '/cbb/', 'europe': cup.url if cup is defined else '/champions-league/', 'today': '/', 'betting': '/'}.get(sport, '/premier-league/') }}">{{ sport_name }} probabilities</a>
@@ -113,6 +112,6 @@
     <p><a href="{{ base }}/methodology/">How the models work and how they're tested</a> &middot; <a href="https://github.com/emrozin/Sports-Probabilities">Code on GitHub</a></p>
     {% if data_updated() %}<p class="updated">Data updated {{ data_updated() }}.</p>{% endif %}
   </footer>
-  <script src="{{ base }}/static/site.js" defer></script>
+  <script src="{{ base }}/static/site.js?v={{ asset_v }}" defer></script>
 </body>
 </html>

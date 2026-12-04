@@ -49,6 +49,15 @@ def finished_recently() -> dict:
     return cached(f"pickem results {now_eastern().strftime('%Y-%m-%d %H')}", make)
 
 
+def choice(row, name: str) -> dict:
+    """One side of a game: the model's chance, the market's (margin removed) and the price offered."""
+    from parlay import american
+    market, price = row.get("market"), row.get("price")
+    return {"code": CODE[row["outcome"]], "name": name, "model": f"{row['p'] * 100:.0f}%",
+            "market": None if pd.isna(market) else f"{float(market) * 100:.0f}%",
+            "odds": None if pd.isna(price) else american(float(price))}
+
+
 @router.get("/pickem/", response_class=HTMLResponse)
 def pickem_page(request: Request):
     from parlay import slate
@@ -68,7 +77,7 @@ def pickem_page(request: Request):
                 first = g.iloc[0]
                 order = [o for o in ("away", "draw", "home") if o in set(g["outcome"])]
                 items.append({"id": int(gid), "matchup": f"{first['away']} at {first['home']}", "sport": sport, "date": d,
-                              "choices": [{"code": CODE[o], "name": "Draw" if o == "draw" else first[o]} for o in order]})
+                              "choices": [choice(g[g["outcome"] == o].iloc[0], "Draw" if o == "draw" else first[o]) for o in order]})
             days.append({"label": f"{day_label(d)} · {sport}", "games": items})
     return templates.TemplateResponse(request, "pickem.html", {
         "active": "pickem", "sport": "today", "days": days, "results_json": json.dumps(results, separators=(",", ":")),

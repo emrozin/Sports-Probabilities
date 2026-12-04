@@ -16,7 +16,7 @@
   <form class="parlay whatif-games" method="get" action="{{ base }}/parlay/">
     <div class="whatif-head">
       <h2>Games in the next {{ days_ahead }} days</h2>
-      {% if legs %}<a class="whatif-reset" href="{{ base }}/parlay/">Clear {{ legs|length }} leg{{ '' if legs|length == 1 else 's' }}</a>{% endif %}
+      <a class="whatif-reset" href="{{ base }}/parlay/" {% if not legs %}hidden{% endif %}>Clear {{ legs|length }} leg{{ '' if legs|length == 1 else 's' }}</a>
     </div>
     {% for d in days %}
     <details class="whatif-week" {% if loop.index <= 2 or d.games|selectattr('pick')|list %}open{% endif %}>
@@ -27,7 +27,7 @@
           <fieldset>
             <legend class="visually-hidden">{{ g.matchup }}</legend>
             {% for c in g.choices %}
-            <label class="whatif-choice"><input type="checkbox" name="l{{ g.id }}" value="{{ c.value }}" {% if g.pick == c.value %}checked{% endif %}><span>{{ c.name }} <small>{{ c.p }}</small></span></label>
+            <label class="whatif-choice"><input type="checkbox" name="l{{ g.id }}" value="{{ c.value }}" data-name="{{ c.name }}" data-game="{{ c.game }}" data-sport="{{ c.sport }}" data-p="{{ '%.6f'|format(c.raw) }}" data-market="{{ c.market }}" data-price="{{ c.price }}" {% if g.pick == c.value %}checked{% endif %}><span>{{ c.name }} <small>{{ c.p }}</small></span></label>
             {% endfor %}
           </fieldset>
         </li>
@@ -73,15 +73,62 @@
 </div>
 <script>
 (function () {
-  var form = document.querySelector('form.parlay');
-  if (!form) return;
+  // Everything here is multiplication, so the page works it out itself: no trip to the server.
+  var form = document.querySelector('form.parlay'), out = document.querySelector('.parlay-result');
+  if (!form || !out) return;
+  var bettingUrl = {{ (base ~ '/betting/')|tojson }};
+  function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function american(d) { return d > 1 ? (d >= 2 ? '+' + Math.round((d - 1) * 100) : String(Math.round(-100 / (d - 1)))) : '–'; }
+  function pct(p) { return (p * 100).toFixed(p >= 0.01 ? 1 : 2) + '%'; }
+  function tile(big, label) { return '<div class="tile"><span class="big">' + big + '</span><span class="label">' + label + '</span></div>'; }
+  function render() {
+    var legs = Array.prototype.map.call(form.querySelectorAll('input[type=checkbox]:checked'), function (i) {
+      return { name: i.dataset.name, game: i.dataset.game, sport: i.dataset.sport, p: +i.dataset.p,
+               market: i.dataset.market === '' ? null : +i.dataset.market, price: i.dataset.price === '' ? null : +i.dataset.price };
+    });
+    var reset = form.querySelector('.whatif-reset');
+    reset.hidden = !legs.length;
+    reset.textContent = 'Clear ' + legs.length + ' leg' + (legs.length === 1 ? '' : 's');
+    var params = Array.prototype.map.call(form.querySelectorAll('input[type=checkbox]:checked'), function (i) { return i.name + '=' + i.value; });
+    history.replaceState(null, '', form.getAttribute('action') + (params.length ? '?' + params.join('&') : ''));
+    if (!legs.length) {
+      out.innerHTML = '<h2>Pick some legs</h2><p class="section-note">Tick one side in each game you want in the parlay. The chance under each name is the model\'s.</p>';
+      return;
+    }
+    var p = 1, market = 1, payout = 1, priced = true;
+    legs.forEach(function (l) { p *= l.p; if (l.price === null || l.market === null) priced = false; else { market *= l.market; payout *= l.price; } });
+    var html = '<h2>Your ' + legs.length + '-leg parlay</h2><div class="summary parlay-summary">' + tile(pct(p), 'chance, the model');
+    if (priced) html += tile(pct(market), 'chance, the market');
+    html += tile(american(1 / p), 'fair odds (model)');
+    if (priced) html += tile(american(payout), 'a sportsbook pays');
+    html += '</div>';
+    if (priced) {
+      var ev = p * payout - 1, margin = 1 - payout * market;
+      html += '<p class="section-note">At the sportsbook\'s price, $10 returns $' + (10 * payout).toFixed(2) + ' if every leg wins. By the model\'s chances that\'s an expected <strong class="' + (ev > 0 ? 'up' : 'down') + '">' +
+        (ev >= 0 ? '+' : '') + Math.round(ev * 100) + '%</strong> per bet; the bookmaker\'s margin on this parlay is about ' + Math.round(margin * 100) + '%.' +
+        (ev > 0 ? ' When the model likes a bet more than the market does, the market has usually been the one that\'s right: on every sport with past prices, betting the model\'s edges lost money (see <a href="' + bettingUrl + '">Betting</a>).' : '') + '</p>';
+    } else {
+      html += '<p class="section-note">Some legs have no sportsbook price saved yet, so there\'s no payout to compare.</p>';
+    }
+    html += '<table class="dev-table parlay-legs"><thead><tr><th scope="col">Leg</th><th scope="col" class="num">Model</th><th scope="col" class="num">Market</th><th scope="col" class="num">Price</th></tr></thead><tbody>';
+    legs.forEach(function (l) {
+      html += '<tr><th scope="row">' + esc(l.name) + '<span class="muted small block">' + esc(l.game) + ' · ' + esc(l.sport) + '</span></th><td class="num">' + Math.round(l.p * 100) + '%</td><td class="num">' +
+        (l.market === null ? '–' : Math.round(l.market * 100) + '%') + '</td><td class="num">' + (l.price === null ? '–' : american(l.price)) + '</td></tr>';
+    });
+    out.innerHTML = html + '</tbody></table>';
+  }
   form.addEventListener('change', function (e) {
     var t = e.target;
     if (t.checked) {          // one side per game
       Array.prototype.forEach.call(form.querySelectorAll('input[name="' + t.name + '"]'), function (o) { if (o !== t) o.checked = false; });
     }
-    document.body.classList.add('is-loading');
-    form.submit();
+    render();
+  });
+  form.addEventListener('click', function (e) {
+    if (!e.target.closest('.whatif-reset')) return;
+    e.preventDefault();
+    Array.prototype.forEach.call(form.querySelectorAll('input[type=checkbox]'), function (i) { i.checked = false; });
+    render();
   });
 })();
 </script>

@@ -65,15 +65,48 @@
 </form>
 <script>
 (function () {
+  // Picks update the odds in place: the page asks the server for the new odds in the background and
+  // swaps in just the table, so the list of games (scroll position, open weeks) never reloads.
   var form = document.querySelector('form.whatif');
-  if (!form) return;
-  form.addEventListener('change', function () {
-    // send only the games that have a pick, so the address stays short and shareable
-    Array.prototype.forEach.call(form.querySelectorAll('input[type=radio]:checked'), function (r) { r.disabled = !r.value; });
-    Array.prototype.forEach.call(form.querySelectorAll('input[type=radio]:not(:checked)'), function (r) { r.disabled = true; });
+  if (!form || !window.fetch || !window.DOMParser) {
+    if (form) form.addEventListener('change', function () { form.submit(); });
+    return;
+  }
+  var seen = {}, latest = null;
+  function query() {
+    var parts = ['sport=' + encodeURIComponent(form.elements.sport.value)];
+    Array.prototype.forEach.call(form.querySelectorAll('input[type=radio]:checked'), function (r) {
+      if (r.value) parts.push(r.name + '=' + r.value);       // only picked games, so the address stays short
+    });
+    return form.getAttribute('action') + '?' + parts.join('&');
+  }
+  function swap(html, url) {
+    var doc = new DOMParser().parseFromString(html, 'text/html');
+    var odds = doc.querySelector('.whatif-odds'), head = doc.querySelector('.whatif-head');
+    if (odds) document.querySelector('.whatif-odds').replaceWith(odds);
+    if (head) document.querySelector('.whatif-head').replaceWith(head);
+    history.replaceState(null, '', url);
+    document.body.classList.remove('is-loading');
+  }
+  function update() {
+    var url = query();
+    latest = url;
+    if (seen[url]) return swap(seen[url], url);
     document.body.classList.add('is-loading');
-    form.submit();
+    fetch(url, { headers: { 'X-Requested-With': 'fetch' } })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+      .then(function (html) { seen[url] = html; if (url === latest) swap(html, url); })
+      .catch(function () { window.location = url; });   // fall back to a normal page load
+  }
+  form.addEventListener('change', update);
+  form.addEventListener('click', function (e) {      // "Clear picks" resets the radios in place too
+    var a = e.target.closest('.whatif-reset');
+    if (!a) return;
+    e.preventDefault();
+    Array.prototype.forEach.call(form.querySelectorAll('input[type=radio]'), function (r) { r.checked = !r.value; });
+    update();
   });
+  seen[query()] = document.documentElement.outerHTML;
 })();
 </script>
 {% endif %}

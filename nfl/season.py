@@ -30,6 +30,7 @@ Usage:
     python -m nfl.season --test       # how well these odds did on past seasons (tuning and held-out)
 """
 
+import math
 import sqlite3
 import sys
 from collections import Counter
@@ -38,7 +39,6 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
-from scipy.stats import norm
 
 from db import DB_PATH, SCHEMA_PATH
 from nfl.elo import load_nfl_games
@@ -128,6 +128,9 @@ def force(margins: np.ndarray, game_ids, forced: dict | None) -> np.ndarray:
         if side:
             margins[:, k] = side * np.maximum(np.abs(margins[:, k]), 1.0)
     return margins
+
+
+SQRT2 = math.sqrt(2.0)
 
 
 def simulate(s: dict, n: int = SIMULATIONS, rating_sd: float = RATING_SD, seed: int = 0,
@@ -221,7 +224,7 @@ def simulate(s: dict, n: int = SIMULATIONS, rating_sd: float = RATING_SD, seed: 
         def play(a: int, b: int, neutral: bool = False) -> int:
             """a hosts b; returns the winner."""
             m = s["strength"][a] + shift[i, a] - s["strength"][b] - shift[i, b] + (0 if neutral else s["home_adv"])
-            return a if next(draw) < norm.cdf(m / MARGIN_SD) else b
+            return a if next(draw) < 0.5 * (1.0 + math.erf(m / (MARGIN_SD * SQRT2))) else b   # normal cdf, without scipy's per-call overhead
 
         champs = {}
         for conf, seeds in playoff_field.items():

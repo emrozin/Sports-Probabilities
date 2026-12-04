@@ -99,7 +99,11 @@ def parlay_page(request: Request):
                 for o in order:
                     row = g[g["outcome"] == o].iloc[0]
                     name = "Draw" if o == "draw" else first[o]
-                    choices.append({"value": o, "name": name, "p": f"{row['p'] * 100:.0f}%"})
+                    market, price = row.get("market"), row.get("price")
+                    choices.append({"value": o, "name": name, "p": f"{row['p'] * 100:.0f}%", "raw": float(row["p"]),
+                                    "market": "" if pd.isna(market) else f"{float(market):.6f}",
+                                    "price": "" if pd.isna(price) else f"{float(price):.6f}",
+                                    "game": f"{first['away']} at {first['home']}", "sport": sport})
                     if picks.get(int(gid)) == o:
                         legs.append({"name": name, "game": f"{first['away']} at {first['home']}", "sport": sport,
                                      "p": float(row["p"]), "market": row.get("market"), "price": row.get("price"), "outcome": o})

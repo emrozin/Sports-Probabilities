@@ -9,6 +9,7 @@ build_site.py renders every page to static HTML for GitHub Pages. For that, link
 a path prefix (the repository name), which comes from the SITE_BASE environment variable.
 """
 
+import os
 import sqlite3
 from contextlib import closing
 from datetime import date
@@ -1012,3 +1013,30 @@ from parlay import router as parlay_router  # noqa: E402
 app.include_router(parlay_router)
 from pickem import router as pickem_router  # noqa: E402
 app.include_router(pickem_router)
+
+
+# ---------------------------------------------------------------- warm up after starting
+# Each sport's first page builds its forecasts (up to several seconds). Do that in the background as
+# soon as the server starts, so switching sports is quick from the first click. Skipped under tests.
+WARM_PAGES = ["/", "/nfl/", "/nba/", "/premier-league/", "/la-liga/", "/bundesliga/", "/serie-a/", "/ligue-1/",
+              "/champions-league/", "/europa-league/", "/conference-league/", "/cfb/", "/cbb/", "/betting/",
+              "/scoreboard/", "/parlay/", "/pickem/", "/whatif/?sport=nfl", "/whatif/?sport=premier-league"]
+
+
+@app.on_event("startup")
+def warm_pages() -> None:
+    import sys
+    import threading
+    if "pytest" in sys.modules or os.environ.get("SKIP_WARM"):
+        return
+
+    def run():
+        from fastapi.testclient import TestClient
+        client = TestClient(app)
+        for path in WARM_PAGES:
+            try:
+                client.get(path)
+            except Exception:             # a sport without data on this computer: skip it
+                pass
+    threading.Thread(target=run, name="warm-pages", daemon=True).start()
+

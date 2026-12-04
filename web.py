@@ -16,6 +16,7 @@ BASE = os.environ.get("SITE_BASE", "").rstrip("/")  # "" locally, the repository
 
 templates = Jinja2Templates(directory=ROOT / "templates")
 templates.env.globals["base"] = BASE
+templates.env.globals["asset_v"] = str(int(max((ROOT / "static" / f).stat().st_mtime for f in ("style.css", "site.js"))))
 
 
 def chance(value):

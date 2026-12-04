@@ -7,7 +7,7 @@
   <p class="lede">Pick winners before the games start. Once they're played, see whether you out-picked the model.</p>
   <details class="explain">
     <summary>How this works</summary>
-    <p>Tap a team to pick it (tap again to undo). Your picks are saved in this browser only: nothing is sent anywhere, and there are no accounts. Games disappear from the list when they start, so every pick is made before kickoff.</p>
+    <p>Tap a team to pick it (tap again to undo). Under each name: the model's chance, the betting market's chance (the odds with the bookmaker's margin removed) and the American odds a sportsbook offers. Your picks are saved in this browser only: nothing is sent anywhere, and there are no accounts. Games disappear from the list when they start, so every pick is made before kickoff.</p>
     <p>The model's pick is the outcome it gave the best chance. Only games you picked count, for both of you, so you're compared on exactly the same games. In soccer a draw is a pick like any other. Results from the last {{ results_days }} days are scored; older picks keep the score they had.</p>
   </details>
 </div>
@@ -31,7 +31,7 @@
           <fieldset>
             <legend class="visually-hidden">{{ g.matchup }}</legend>
             {% for c in g.choices %}
-            <label class="whatif-choice"><input type="checkbox" value="{{ c.code }}" data-name="{{ c.name }}"><span>{{ c.name }}</span></label>
+            <label class="whatif-choice pickem-choice"><input type="checkbox" value="{{ c.code }}" data-name="{{ c.name }}"><span>{{ c.name }}<small class="pickem-odds"><abbr title="the model's chance">Model</abbr> {{ c.model }}{% if c.market %} · <abbr title="the betting market's chance, margin removed">Mkt</abbr> {{ c.market }}{% endif %}{% if c.odds %} · {{ c.odds }}{% endif %}</small></span></label>
             {% endfor %}
           </fieldset>
         </li>
