@@ -235,7 +235,7 @@ player_id,name,team,position,status,chance_this_round,chance_next_round,news,new
 655,Yann Gboho,Coventry City,MID,available,,,,,360,5,0.54,0.25,5.5
 588,Anan Khalaili,Crystal Palace,DEF,available,100.0,100.0,,2026-10-04T22:00:08.963040Z,876,9,1.28,1.04,5.0
 153,Axel Disasi,Crystal Palace,DEF,available,100.0,100.0,,2026-11-29T16:30:05.229660Z,679,8,0.60,0.15,4.4
-643,Ben Chilwell,Crystal Palace,DEF,available,100.0,100.0,,2026-10-15T20:30:08.876514Z,145,1,0.27,0.04,4.3
+643,Ben Chilwell,Crystal Palace,DEF,doubtful,100.0,75.0,Illness - 75% chance of playing,2026-12-10T18:30:06.374420Z,145,1,0.27,0.04,4.3
 205,Borna Sosa,Crystal Palace,DEF,unavailable,0.0,0.0,Has joined FC Cologne on loan for the rest of the season,2026-09-02T16:03:25.710518Z,0,0,0.00,0.00,4.5
 206,Chadi Riad Dnanou,Crystal Palace,DEF,injured,0.0,0.0,Knee injury - Unknown return date,2026-08-22T18:00:07.352049Z,72,1,0.00,0.01,4.3
 202,Chris Richards,Crystal Palace,DEF,available,,,,,1260,14,0.26,0.13,4.9
@@ -243,8 +243,8 @@ player_id,name,team,position,status,chance_this_round,chance_next_round,news,new
 203,Jaydee Canvot,Crystal Palace,DEF,available,,,,,917,10,0.05,0.17,4.7
 207,Oscar Mingueza,Crystal Palace,DEF,available,100.0,100.0,,2026-11-21T17:30:05.672662Z,321,4,0.00,0.13,4.2
 220,Rio Cardines,Crystal Palace,DEF,unavailable,0.0,0.0,Has joined Bristol City on loan for the rest of the season,2026-08-12T14:08:46.501813Z,0,0,0.00,0.00,4.5
-577,Takehiro Tomiyasu,Crystal Palace,DEF,doubtful,50.0,50.0,Calf injury - 50% chance of playing,2026-09-21T13:30:09.030724Z,189,2,0.00,0.03,4.3
-204,Tyrick Mitchell,Crystal Palace,DEF,doubtful,75.0,75.0,Unspecified injury - 75% chance of playing,2026-12-03T17:00:06.221627Z,1098,13,0.79,1.08,4.3
+577,Takehiro Tomiyasu,Crystal Palace,DEF,available,50.0,100.0,,2026-09-21T13:30:09.030724Z,189,2,0.00,0.03,4.3
+204,Tyrick Mitchell,Crystal Palace,DEF,doubtful,75.0,75.0,Knee injury - 75% chance of playing,2026-12-03T17:00:06.221627Z,1098,13,0.79,1.08,4.3
 225,Christantus Uche,Crystal Palace,FWD,unavailable,0.0,0.0,has returned to Getafe CF,2026-07-23T12:18:56.275922Z,0,0,0.00,0.00,5.0
 224,Eddie Nketiah,Crystal Palace,FWD,available,100.0,100.0,,2026-09-12T14:00:09.427136Z,316,3,2.15,0.63,5.3
 223,Jean-Philippe Mateta,Crystal Palace,FWD,available,100.0,100.0,,2026-10-31T18:00:09.547671Z,309,5,3.19,0.05,6.3
@@ -353,10 +353,10 @@ player_id,name,team,position,status,chance_this_round,chance_next_round,news,new
 297,Darko Gyabi,Hull City,MID,doubtful,75.0,75.0,Thigh injury - 75% chance of playing,2026-08-04T18:30:11.027155Z,0,0,0.00,0.00,4.4
 296,David Akintola,Hull City,MID,unavailable,0.0,0.0,Has joined Omonoia FC permanently,2026-09-11T14:42:38.120231Z,0,0,0.00,0.00,5.0
 291,Eliot Matazo,Hull City,MID,injured,0.0,0.0,Knee injury - Unknown return date,2026-07-23T12:01:23.532635Z,0,0,0.00,0.00,4.5
-576,Elliot Stroud,Hull City,MID,doubtful,25.0,25.0,Calf injury - 25% chance of playing,2026-12-03T16:30:05.584185Z,700,10,0.18,0.32,4.9
+576,Elliot Stroud,Hull City,MID,injured,25.0,0.0,Calf injury - Unknown return date,2026-12-03T16:30:05.584185Z,700,10,0.18,0.32,4.9
 563,Hidemasa Morita,Hull City,MID,injured,0.0,0.0,Groin injury - Unknown return date,2026-11-05T18:30:08.257672Z,106,1,0.00,0.01,4.9
 574,Jens Hjertø-Dahl,Hull City,MID,available,,,,,56,0,0.13,0.01,4.7
-340,Joe Gelhardt,Hull City,MID,injured,0.0,0.0,Thigh injury - Expected back 14 Dec,2026-11-23T12:00:05.467109Z,128,1,1.24,0.08,5.0
+340,Joe Gelhardt,Hull City,MID,doubtful,0.0,50.0,Thigh injury - 50% chance of playing,2026-11-23T12:00:05.467109Z,128,1,1.24,0.08,5.0
 288,Kieran Dowell,Hull City,MID,available,,,,,0,0,0.00,0.00,4.3
 287,Liam Millar,Hull City,MID,unavailable,0.0,0.0,Has joined Birmingham on loan for the rest of the season,2026-09-02T15:36:41.038103Z,50,0,0.58,0.00,5.0
 589,Lucas Gourna-Douath,Hull City,MID,available,100.0,100.0,,2026-10-16T13:00:08.314070Z,432,4,0.20,0.30,4.9
@@ -547,7 +547,7 @@ player_id,name,team,position,status,chance_this_round,chance_next_round,news,new
 445,Malick Thiaw,Newcastle,DEF,available,,,,,1075,12,0.60,1.00,4.9
 663,Miodrag Pivas,Newcastle,DEF,available,,,,,0,0,0.00,0.00,4.0
 447,Sven Botman,Newcastle,DEF,available,,,,,631,7,0.21,0.22,5.0
-450,Tino Livramento,Newcastle,DEF,doubtful,100.0,75.0,Hamstring injury - 75% chance of playing,2026-12-06T14:30:06.617747Z,183,2,0.02,0.01,4.8
+450,Tino Livramento,Newcastle,DEF,injured,100.0,0.0,Hamstring injury - Unknown return date,2026-12-06T14:30:06.617747Z,183,2,0.02,0.01,4.8
 634,Matias Fernandez-Pardo,Newcastle,FWD,available,75.0,100.0,,2026-11-29T14:30:06.094566Z,328,4,0.62,0.26,5.8
 463,Nick Woltemade,Newcastle,FWD,unavailable,0.0,0.0,Has joined Juventus on loan for the rest of the season,2026-09-02T16:07:16.549304Z,19,0,0.02,0.01,5.9
 466,Sean Neave,Newcastle,FWD,unavailable,0.0,0.0,Has joined Wolves on loan for the rest of the season,2026-09-04T12:37:43.515176Z,0,0,0.00,0.00,4.5
@@ -634,7 +634,7 @@ player_id,name,team,position,status,chance_this_round,chance_next_round,news,new
 601,Luca Williams-Barnett,Spurs,MID,available,,,,,269,3,1.13,0.54,4.4
 520,Lucas Bergvall,Spurs,MID,available,100.0,100.0,,2026-11-27T15:30:06.712878Z,233,2,0.18,0.31,5.3
 525,Mateus Fernandes,Spurs,MID,available,,,,,694,8,0.38,1.04,5.6
-514,Mathys Tel,Spurs,MID,injured,0.0,0.0,Ankle injury - Unknown return date,2026-11-07T18:30:09.104275Z,477,6,0.66,0.53,5.6
+514,Mathys Tel,Spurs,MID,available,0.0,100.0,,2026-11-07T18:30:09.104275Z,477,6,0.66,0.53,5.6
 523,Mikey Moore,Spurs,MID,unavailable,0.0,0.0,Has joined FC Köln on loan for the rest of the season,2026-09-04T12:39:48.098158Z,89,1,0.40,0.02,5.0
 512,Mohammed Kudus,Spurs,MID,available,100.0,100.0,,2026-07-23T12:01:23.848657Z,832,8,1.53,1.25,6.5
 578,Mykhailo Mudryk,Spurs,MID,injured,0.0,0.0,Ankle injury - Unknown return date,2026-09-11T18:00:09.154412Z,16,0,0.00,0.00,5.2
@@ -673,7 +673,7 @@ player_id,name,team,position,status,chance_this_round,chance_next_round,news,new
 613,Jules Ahoka,Sunderland,MID,available,,,,,471,4,0.38,0.24,4.4
 646,Malick Fofana,Sunderland,MID,available,,,,,145,0,0.42,0.03,5.3
 551,Nilson Angulo,Sunderland,MID,available,,,,,591,8,0.79,0.33,4.9
-545,Noah Sadiki,Sunderland,MID,available,,,,,1195,14,0.59,0.53,4.8
+545,Noah Sadiki,Sunderland,MID,doubtful,,75.0,Unspecified injury - 75% chance of playing,2026-12-10T21:30:06.667726Z,1195,14,0.59,0.53,4.8
 547,Romaine Mundle,Sunderland,MID,injured,0.0,0.0,Knee injury - Unknown return date,2026-09-09T14:00:08.462705Z,1,0,0.17,0.00,4.8
 546,Simon Adingra,Sunderland,MID,unavailable,0.0,0.0,Has joined Ajax on loan for the rest of the season,2026-08-20T14:00:08.416985Z,0,0,0.00,0.00,4.9
 675,Tom Proctor,Sunderland,MID,available,,,,,0,0,0.00,0.00,4.5
