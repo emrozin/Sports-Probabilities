@@ -94,23 +94,23 @@ player_id,name,team,position,status,chance_this_round,chance_next_round,news,new
 67,Rayan Vitor Simplício Rocha,Bournemouth,MID,available,,,,,1179,14,3.44,1.22,6.3
 75,Ryan Christie,Bournemouth,MID,available,100.0,100.0,,2026-07-24T17:30:10.035483Z,588,7,1.07,0.98,5.0
 73,Tyler Adams,Bournemouth,MID,available,100.0,100.0,,2026-08-15T16:30:07.029928Z,1037,12,0.18,0.21,5.0
-90,Aaron Hickey,Brentford,DEF,injured,0.0,0.0,Hamstring injury - Expected back 12 Dec,2026-11-17T11:00:05.107723Z,350,3,0.08,0.08,4.4
+90,Aaron Hickey,Brentford,DEF,injured,0.0,0.0,Hamstring injury - Expected back 19 Dec,2026-11-17T11:00:05.107723Z,350,3,0.08,0.08,4.4
 660,Benjamin Fredrick,Brentford,DEF,available,,,,,0,0,0.00,0.00,4.0
 620,El Hadji Malick Diouf,Brentford,DEF,available,,,,,238,1,0.11,0.25,4.4
 93,Jannik Schuster,Brentford,DEF,injured,100.0,0.0,Knock - Unknown return date,2026-12-11T15:00:06.153300Z,298,3,0.10,0.54,4.3
 92,Kim Ji-soo,Brentford,DEF,available,,,,,0,0,0.00,0.00,4.4
 87,Kristoffer Ajer,Brentford,DEF,available,,,,,1260,14,1.25,0.40,4.6
 88,Michael Kayode,Brentford,DEF,available,,,,,1101,13,1.00,1.28,4.5
-84,Nathan Collins,Brentford,DEF,injured,0.0,0.0,Knee injury - Expected back 12 Dec,2026-11-16T19:00:05.204970Z,241,3,0.51,0.05,5.4
+84,Nathan Collins,Brentford,DEF,injured,0.0,0.0,Knee injury - Expected back 19 Dec,2026-11-16T19:00:05.204970Z,241,3,0.51,0.05,5.4
 89,Rico Henry,Brentford,DEF,injured,0.0,0.0,Hip injury - Unknown return date,2026-10-27T16:30:09.444144Z,2,0,0.00,0.00,4.3
 85,Sepp van den Berg,Brentford,DEF,available,100.0,100.0,,2026-08-15T15:30:06.416627Z,678,8,0.22,0.23,4.9
-108,Callum Wilson,Brentford,FWD,injured,0.0,0.0,Ankle injury - Expected back 12 Dec,2026-11-28T16:30:05.448452Z,199,2,0.81,0.29,5.3
+108,Callum Wilson,Brentford,FWD,injured,0.0,0.0,Ankle injury - Expected back 19 Dec,2026-11-28T16:30:05.448452Z,199,2,0.81,0.29,5.3
 106,Igor Thiago Nascimento Rodrigues,Brentford,FWD,available,100.0,100.0,,2026-11-08T14:30:09.097484Z,914,11,5.39,1.27,7.7
-107,Kaye Furo,Brentford,FWD,doubtful,0.0,25.0,Unspecified injury - 25% chance of playing,2026-09-14T14:00:09.985723Z,0,0,0.00,0.00,4.4
+107,Kaye Furo,Brentford,FWD,doubtful,0.0,25.0,Foot injury - 25% chance of playing,2026-09-14T14:00:09.985723Z,0,0,0.00,0.00,4.4
 82,Caoimhín Kelleher,Brentford,GK,available,,,,,1260,14,0.00,0.05,5.0
 661,Ellery Balcombe,Brentford,GK,available,,,,,0,0,0.00,0.00,4.0
 83,Hákon Rafn Valdimarsson,Brentford,GK,available,,,,,0,0,0.00,0.00,4.4
-99,Antoni Milambo,Brentford,MID,injured,0.0,0.0,Lack of match fitness - Expected back 12 Dec,2026-07-23T12:01:23.384798Z,0,0,0.00,0.00,5.0
+99,Antoni Milambo,Brentford,MID,injured,0.0,0.0,Lack of match fitness - Expected back 19 Dec,2026-07-23T12:01:23.384798Z,0,0,0.00,0.00,5.0
 95,Dango Ouattara,Brentford,MID,available,,,,,771,10,2.15,1.35,6.2
 100,Fábio Freitas Gouveia Carvalho,Brentford,MID,available,100.0,100.0,,2026-10-30T14:30:09.456391Z,22,0,1.18,0.21,5.0
 657,Gustavo Nunes Fernandes Gomes,Brentford,MID,available,,,,,0,0,0.00,0.00,4.5
@@ -128,7 +128,7 @@ player_id,name,team,position,status,chance_this_round,chance_next_round,news,new
 118,Igor Julio dos Santos de Paulo,Brighton,DEF,unavailable,0.0,0.0,Has joined Burnley permanently,2026-09-02T15:38:15.529699Z,0,0,0.00,0.00,4.5
 614,Jaouen Hadjam,Brighton,DEF,available,100.0,100.0,,2026-11-14T15:00:05.225678Z,79,0,0.15,0.05,4.5
 119,João Pedro Loureiro da Costa,Brighton,DEF,available,100.0,100.0,,2026-11-22T16:00:06.170652Z,622,5,0.65,0.71,4.5
-116,Lewis Dunk,Brighton,DEF,injured,0.0,0.0,Unspecified injury - Unknown return date,2026-11-29T14:30:05.705898Z,839,9,0.05,0.21,4.5
+116,Lewis Dunk,Brighton,DEF,injured,0.0,0.0,Hip injury - Unknown return date,2026-11-29T14:30:05.705898Z,839,9,0.05,0.21,4.5
 504,Luka Vušković,Brighton,DEF,available,100.0,100.0,,2026-11-29T15:30:06.190202Z,1200,14,1.58,0.42,5.4
 130,Mats Wieffer,Brighton,DEF,available,100.0,100.0,,2026-11-29T18:30:05.336382Z,259,2,0.23,0.22,4.8
 115,Maxim De Cuyper,Brighton,DEF,available,,,,,1138,14,3.26,2.74,5.7
@@ -150,7 +150,7 @@ player_id,name,team,position,status,chance_this_round,chance_next_round,news,new
 600,Ibrahim Osman,Brighton,MID,available,,,,,53,0,0.05,0.12,4.9
 123,Jack Hinshelwood,Brighton,MID,available,100.0,100.0,,2026-08-27T19:30:07.780933Z,270,2,2.65,0.09,5.8
 639,José María Andrés Baixauli,Brighton,MID,suspended,100.0,0.0,Suspended until 20 Dec,2026-12-05T19:30:06.458669Z,810,10,0.63,0.49,5.5
-605,Malick Yalcouyé,Brighton,MID,injured,0.0,0.0,Unspecified injury - Unknown return date,2026-11-23T14:30:06.034940Z,322,3,1.46,0.62,4.3
+605,Malick Yalcouyé,Brighton,MID,injured,0.0,0.0,Knee injury - Unknown return date,2026-11-23T14:30:06.034940Z,322,3,1.46,0.62,4.3
 126,Matt O'Riley,Brighton,MID,doubtful,0.0,75.0,Ankle injury - 75% chance of playing,2026-11-27T16:00:05.751888Z,10,0,0.28,0.01,5.4
 121,Mitoma Kaoru,Brighton,MID,injured,0.0,0.0,Hamstring injury - Unknown return date,2026-07-24T18:30:10.661894Z,0,0,0.00,0.00,5.9
 134,Nehemiah Oriola,Brighton,MID,available,,,,,0,0,0.00,0.00,4.3
@@ -196,7 +196,7 @@ player_id,name,team,position,status,chance_this_round,chance_next_round,news,new
 156,Pedro Lomba Neto,Chelsea,MID,available,,,,,1026,12,2.00,2.11,6.5
 161,Roméo Lavia,Chelsea,MID,available,,,,,802,10,0.96,0.24,5.0
 568,Valentín Barco,Chelsea,MID,available,,,,,131,1,0.58,0.23,5.3
-182,Aurèle Amenda,Coventry City,DEF,injured,0.0,0.0,Calf injury - Unknown return date,2026-09-17T07:30:09.329041Z,360,4,0.02,0.39,3.8
+182,Aurèle Amenda,Coventry City,DEF,doubtful,0.0,75.0,Calf injury - 75% chance of playing,2026-09-17T07:30:09.329041Z,360,4,0.02,0.39,3.8
 173,Bobby Thomas,Coventry City,DEF,available,100.0,100.0,,2026-10-24T17:00:09.115906Z,1036,12,0.63,0.81,4.0
 91,Ethan Pinnock,Coventry City,DEF,available,,,,,1092,12,0.35,0.24,4.5
 178,Jake Bidwell,Coventry City,DEF,available,,,,,0,0,0.00,0.00,4.0
@@ -313,7 +313,7 @@ player_id,name,team,position,status,chance_this_round,chance_next_round,news,new
 674,Dino Kaiser,Fulham,GK,available,,,,,0,0,0.00,0.00,4.0
 261,Alex Iwobi,Fulham,MID,available,,,,,1058,13,1.69,3.17,5.4
 570,César Palacios,Fulham,MID,available,,,,,382,4,1.06,0.15,5.2
-262,Emile Smith Rowe,Fulham,MID,injured,0.0,0.0,Hip injury - Expected back 12 Dec,2026-11-20T11:30:05.541395Z,41,0,0.06,0.02,5.2
+262,Emile Smith Rowe,Fulham,MID,injured,0.0,0.0,Hip injury - Unknown return date,2026-11-20T11:30:05.541395Z,41,0,0.06,0.02,5.2
 270,Harrison Reed,Fulham,MID,available,,,,,0,0,0.00,0.00,4.3
 635,Hugo Larsson,Fulham,MID,injured,100.0,0.0,Muscular injury - Expected back 26 Dec,2026-12-06T15:00:05.894880Z,203,2,0.73,0.32,5.0
 268,Josh King,Fulham,MID,injured,100.0,0.0,Ankle injury - Expected back 16 Jan,2026-12-06T17:00:06.555944Z,1063,13,2.38,1.39,5.2
@@ -667,7 +667,7 @@ player_id,name,team,position,status,chance_this_round,chance_next_round,news,new
 549,Chemsdine Talbi,Sunderland,MID,available,,,,,462,5,0.54,0.49,5.2
 548,Chris Rigg,Sunderland,MID,available,,,,,430,5,0.42,0.25,4.7
 550,Djiamgone Jocelin Ta Bi,Sunderland,MID,available,,,,,25,0,0.00,0.03,4.9
-542,Enzo Le Fée,Sunderland,MID,injured,0.0,0.0,Knee injury - Expected back 13 Dec,2026-11-29T17:00:06.022267Z,1021,12,3.99,1.95,5.6
+542,Enzo Le Fée,Sunderland,MID,injured,0.0,0.0,Knee injury - Unknown return date,2026-11-29T17:00:06.022267Z,1021,12,3.99,1.95,5.6
 544,Granit Xhaka,Sunderland,MID,injured,0.0,0.0,Calf injury - Unknown return date,2026-11-08T14:30:09.504002Z,813,10,0.15,1.82,5.2
 543,Habib Diarra,Sunderland,MID,doubtful,50.0,75.0,Muscular injury - 75% chance of playing,2026-11-01T08:30:09.264068Z,70,0,0.03,0.16,5.3
 613,Jules Ahoka,Sunderland,MID,available,,,,,471,4,0.38,0.24,4.4
