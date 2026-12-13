@@ -1,99 +1,99 @@
 player_id,name,team,position,status,chance_this_round,chance_next_round,news,news_added,minutes,starts,expected_goals,expected_assists,price
-10,Benjamin White,Arsenal,DEF,available,100.0,100.0,,2026-09-20T19:30:08.247780Z,639,9,0.18,1.33,5.2
+10,Benjamin White,Arsenal,DEF,available,100.0,100.0,,2026-09-20T19:30:08.247780Z,682,9,0.18,1.35,5.2
 11,Cristhian Mosquera,Arsenal,DEF,available,100.0,100.0,,2026-09-04T14:00:08.080310Z,168,2,0.00,0.01,5.0
 31,Ezri Konsa Ngoyo,Arsenal,DEF,available,100.0,100.0,,2026-11-05T20:30:09.025008Z,1001,11,0.64,0.07,4.7
-4,Gabriel dos Santos Magalhães,Arsenal,DEF,available,,,,,1307,15,2.07,0.36,8.3
+4,Gabriel dos Santos Magalhães,Arsenal,DEF,available,,,,,1350,15,2.07,0.36,8.3
 5,Jurriën Timber,Arsenal,DEF,available,100.0,100.0,,2026-07-23T12:01:23.272929Z,634,6,0.67,0.73,6.5
-9,Piero Hincapié,Arsenal,DEF,available,100.0,100.0,,2026-10-12T15:00:07.550884Z,231,1,0.02,0.11,5.2
-8,Riccardo Calafiori,Arsenal,DEF,available,100.0,100.0,,2026-10-24T18:30:08.735545Z,1009,13,1.26,1.09,5.6
-6,William Saliba,Arsenal,DEF,available,100.0,100.0,,2026-07-23T12:01:23.289376Z,137,2,0.26,0.00,5.9
+9,Piero Hincapié,Arsenal,DEF,available,100.0,100.0,,2026-10-12T15:00:07.550884Z,250,1,0.02,0.11,5.2
+8,Riccardo Calafiori,Arsenal,DEF,available,100.0,100.0,,2026-10-24T18:30:08.735545Z,1032,13,1.26,1.12,5.6
+6,William Saliba,Arsenal,DEF,available,100.0,100.0,,2026-07-23T12:01:23.289376Z,180,2,0.26,0.00,5.9
 27,Gabriel Fernando de Jesus,Arsenal,FWD,unavailable,0.0,0.0,Has joined FC Barcelona permanently,2026-09-02T16:00:28.475184Z,0,0,0.00,0.00,5.9
-26,Kai Havertz,Arsenal,FWD,available,100.0,100.0,,2026-09-24T22:00:09.120308Z,1023,13,4.24,0.83,7.4
-25,Viktor Gyökeres,Arsenal,FWD,available,,,,,326,2,1.39,1.14,6.9
-1,David Raya Martín,Arsenal,GK,available,100.0,100.0,,2026-11-21T19:00:05.753960Z,1286,15,0.00,0.01,6.2
+26,Kai Havertz,Arsenal,FWD,available,100.0,100.0,,2026-09-24T22:00:09.120308Z,1057,13,4.31,0.84,7.4
+25,Viktor Gyökeres,Arsenal,FWD,available,,,,,334,2,2.02,1.14,6.9
+1,David Raya Martín,Arsenal,GK,available,100.0,100.0,,2026-11-21T19:00:05.753960Z,1329,15,0.00,0.01,6.2
 3,Illan Meslier,Arsenal,GK,available,,,,,0,0,0.00,0.00,4.9
 2,Kepa Arrizabalaga Revuelta,Arsenal,GK,available,,,,,20,0,0.00,0.00,4.9
-452,Bruno Guimarães Rodriguez Moura,Arsenal,MID,available,100.0,100.0,,2026-09-04T14:00:08.328779Z,732,9,1.15,0.69,6.7
+452,Bruno Guimarães Rodriguez Moura,Arsenal,MID,available,100.0,100.0,,2026-09-04T14:00:08.328779Z,774,9,1.50,0.74,6.7
 12,Bukayo Saka,Arsenal,MID,injured,0.0,0.0,Thigh injury - Expected back 27 Dec,2026-10-21T20:30:09.540957Z,596,7,3.63,1.20,9.4
-557,Christos Tzolis,Arsenal,MID,available,100.0,100.0,,2026-10-02T15:00:11.091226Z,648,9,1.09,1.43,6.0
-13,Declan Rice,Arsenal,MID,available,100.0,100.0,,2026-11-29T16:30:05.064448Z,1078,13,0.61,2.73,7.4
-14,Eberechi Eze,Arsenal,MID,available,,,,,511,5,1.64,0.61,6.2
+557,Christos Tzolis,Arsenal,MID,available,100.0,100.0,,2026-10-02T15:00:11.091226Z,682,9,1.07,1.65,6.0
+13,Declan Rice,Arsenal,MID,available,100.0,100.0,,2026-11-29T16:30:05.064448Z,1121,13,0.61,3.23,7.4
+14,Eberechi Eze,Arsenal,MID,available,,,,,519,5,1.65,0.65,6.2
 22,Ethan Nwaneri,Arsenal,MID,unavailable,0.0,0.0,Has joined Borussia Dortmund on loan for the rest of the season,2026-09-02T16:01:07.058827Z,0,0,0.00,0.00,5.4
 23,Fábio Ferreira Vieira,Arsenal,MID,unavailable,0.0,0.0,Has joined Hamburger SV permanently,2026-09-02T16:00:28.446370Z,0,0,0.00,0.00,5.5
 18,Gabriel Martinelli Silva,Arsenal,MID,unavailable,0.0,0.0,Has joined Al Hilal permanently,2026-09-04T12:34:46.738449Z,0,0,0.00,0.00,6.3
-15,Martin Ødegaard,Arsenal,MID,available,,,,,1168,15,2.65,3.59,6.6
+15,Martin Ødegaard,Arsenal,MID,available,,,,,1211,15,3.71,3.65,6.6
 19,Martín Zubimendi Ibáñez,Arsenal,MID,doubtful,75.0,75.0,Hamstring injury - 75% chance of playing,2026-11-16T19:00:05.154377Z,100,0,0.21,0.05,5.2
-20,Max Dowman,Arsenal,MID,available,100.0,100.0,,2026-10-27T22:30:09.534466Z,49,0,0.00,0.11,5.2
+20,Max Dowman,Arsenal,MID,available,100.0,100.0,,2026-10-27T22:30:09.534466Z,67,0,0.00,0.13,5.2
 17,Mikel Merino Zazón,Arsenal,MID,available,,,,,366,3,1.50,0.68,5.6
-7,Myles Lewis-Skelly,Arsenal,MID,available,,,,,500,6,0.22,0.68,5.2
-16,Noni Madueke,Arsenal,MID,available,100.0,100.0,,2026-10-28T00:00:08.492716Z,791,9,1.68,2.10,6.2
+7,Myles Lewis-Skelly,Arsenal,MID,available,,,,,501,6,0.22,0.68,5.2
+16,Noni Madueke,Arsenal,MID,available,100.0,100.0,,2026-10-28T00:00:08.492716Z,815,9,1.69,2.12,6.2
 24,Reiss Nelson,Arsenal,MID,unavailable,0.0,0.0,has departed the club as a free agent.,2026-08-29T00:33:08.556767Z,0,0,0.00,0.00,5.5
 611,Aaron Wan-Bissaka,Aston Villa,DEF,available,100.0,100.0,,2026-10-17T19:30:10.120990Z,363,4,0.00,0.14,4.5
 38,Andrés García,Aston Villa,DEF,unavailable,0.0,0.0,Has joined Getafe on loan for the rest of the season,2026-10-21T13:24:48.628998Z,0,0,0.00,0.00,4.0
-36,Ian Maatsen,Aston Villa,DEF,available,100.0,100.0,,2026-09-12T18:00:08.729468Z,965,11,0.54,0.80,4.4
+36,Ian Maatsen,Aston Villa,DEF,available,100.0,100.0,,2026-09-12T18:00:08.729468Z,1055,12,0.56,0.82,4.4
 39,Kosta Nedeljkovic,Aston Villa,DEF,unavailable,0.0,0.0,Has joined Rangers on loan for the rest of the season,2026-08-19T13:56:46.385411Z,0,0,0.00,0.00,4.0
 30,Lucas Digne,Aston Villa,DEF,unavailable,0.0,0.0,Has joined Paris Saint-Germain permanently,2026-08-10T14:03:30.089007Z,0,0,0.00,0.00,4.5
 596,Matteo Ruggeri,Aston Villa,DEF,available,100.0,100.0,,2026-10-10T18:00:10.750593Z,158,2,0.03,0.02,4.3
-32,Matty Cash,Aston Villa,DEF,available,100.0,100.0,,2026-11-15T10:30:05.648897Z,813,9,0.21,0.74,4.3
+32,Matty Cash,Aston Villa,DEF,available,100.0,100.0,,2026-11-15T10:30:05.648897Z,846,9,0.21,0.75,4.3
 672,Modou Kéba Cissé,Aston Villa,DEF,available,,,,,0,0,0.00,0.00,4.5
-34,Pau Torres,Aston Villa,DEF,available,100.0,100.0,,2026-09-12T18:00:08.712707Z,830,10,1.21,0.58,4.4
-630,Taylor Harwood-Bellis,Aston Villa,DEF,available,,,,,382,4,0.19,0.21,4.5
+34,Pau Torres,Aston Villa,DEF,available,100.0,100.0,,2026-09-12T18:00:08.712707Z,845,10,1.21,0.58,4.4
+630,Taylor Harwood-Bellis,Aston Villa,DEF,available,,,,,472,5,0.23,0.35,4.5
 606,Triston Rowe,Aston Villa,DEF,available,,,,,0,0,0.00,0.00,4.0
-33,Tyrone Mings,Aston Villa,DEF,available,100.0,100.0,,2026-12-06T10:00:05.141137Z,441,4,0.20,0.03,4.4
-37,Victor Lindelöf,Aston Villa,DEF,available,100.0,100.0,,2026-11-21T14:30:05.829063Z,1170,13,0.60,0.24,4.5
+33,Tyrone Mings,Aston Villa,DEF,available,100.0,100.0,,2026-12-06T10:00:05.141137Z,515,5,0.20,0.03,4.4
+37,Victor Lindelöf,Aston Villa,DEF,doubtful,100.0,75.0,Hamstring injury - 75% chance of playing,2026-12-13T18:00:05.153898Z,1226,14,0.60,0.25,4.5
 582,Brian Madjo,Aston Villa,FWD,available,100.0,100.0,,2026-08-15T16:00:07.974271Z,82,0,1.16,0.00,5.3
-166,Nicolas Jackson,Aston Villa,FWD,available,,,,,1008,13,4.22,1.19,7.1
+166,Nicolas Jackson,Aston Villa,FWD,available,,,,,1098,14,6.48,1.22,7.1
 55,Ollie Watkins,Aston Villa,FWD,unavailable,0.0,0.0,Has joined Al Hilal permanently,2026-09-01T13:15:16.698799Z,0,0,0.00,0.00,7.8
 56,Tammy Abraham,Aston Villa,FWD,available,100.0,100.0,,2026-08-15T16:00:07.558543Z,71,0,0.00,0.00,5.5
 667,James Wright,Aston Villa,GK,available,,,,,0,0,0.00,0.00,4.0
 29,Marco Bizot,Aston Villa,GK,available,100.0,100.0,,2026-09-17T07:30:09.058151Z,90,1,0.00,0.00,4.5
-597,Zion Suzuki,Aston Villa,GK,available,,,,,1170,13,0.00,0.01,5.1
-160,Alejandro Garnacho Ferreyra,Aston Villa,MID,available,,,,,34,0,0.09,0.05,5.6
-52,Alysson Edward Franco da Rocha dos Santos,Aston Villa,MID,available,100.0,100.0,,2026-09-19T11:30:09.355376Z,576,7,1.20,0.21,5.0
+597,Zion Suzuki,Aston Villa,GK,available,,,,,1260,14,0.00,0.01,5.1
+160,Alejandro Garnacho Ferreyra,Aston Villa,MID,not eligible,,0.0,Ineligible to face parent club - Expected back 21 Dec,2026-12-13T19:00:06.022981Z,34,0,0.09,0.05,5.6
+52,Alysson Edward Franco da Rocha dos Santos,Aston Villa,MID,available,100.0,100.0,,2026-09-19T11:30:09.355376Z,591,7,1.68,0.21,5.0
 48,Amadou Onana,Aston Villa,MID,injured,0.0,0.0,Knee injury - Unknown return date,2026-07-23T12:01:23.352497Z,0,0,0.00,0.00,4.9
-47,Boubacar Kamara,Aston Villa,MID,available,100.0,100.0,,2026-07-23T12:01:23.337269Z,1106,13,0.45,0.44,5.0
+47,Boubacar Kamara,Aston Villa,MID,available,100.0,100.0,,2026-07-23T12:01:23.337269Z,1196,14,0.47,0.45,5.0
 50,Bradley Burrowes,Aston Villa,MID,available,,,,,0,0,0.00,0.00,4.3
-41,Emiliano Buendía Stati,Aston Villa,MID,available,,,,,777,9,2.15,1.17,5.7
+41,Emiliano Buendía Stati,Aston Villa,MID,available,,,,,811,9,2.15,1.79,5.7
 51,George Hemmings,Aston Villa,MID,available,100.0,100.0,,2026-10-10T18:00:10.386738Z,316,4,0.07,0.18,4.2
-631,Ibrahim Mbaye,Aston Villa,MID,available,,,,,246,0,0.51,0.77,6.0
-54,Joao Gomes,Aston Villa,MID,available,100.0,100.0,,2026-09-16T19:30:08.742410Z,611,8,0.54,0.40,5.5
-53,Johan Manzambi,Aston Villa,MID,available,100.0,100.0,,2026-11-12T13:00:05.872260Z,739,10,2.40,1.34,6.3
-45,John McGinn,Aston Villa,MID,available,,,,,1064,12,3.46,1.61,5.4
+631,Ibrahim Mbaye,Aston Villa,MID,available,,,,,320,1,0.51,0.78,6.0
+54,Joao Gomes,Aston Villa,MID,available,100.0,100.0,,2026-09-16T19:30:08.742410Z,694,8,0.77,0.41,5.5
+53,Johan Manzambi,Aston Villa,MID,available,100.0,100.0,,2026-11-12T13:00:05.872260Z,794,11,2.71,1.99,6.3
+45,John McGinn,Aston Villa,MID,available,,,,,1154,13,3.47,2.37,5.4
 35,Lamare Bogarde,Aston Villa,MID,available,,,,,16,0,0.00,0.00,4.8
 44,Leon Bailey,Aston Villa,MID,unavailable,0.0,0.0,Has joined Olympiakos permanently,2026-09-04T12:35:14.472260Z,0,0,0.00,0.00,5.4
-618,Leon Goretzka,Aston Villa,MID,available,100.0,100.0,,2026-09-09T09:30:08.229436Z,298,3,0.84,0.26,5.9
+618,Leon Goretzka,Aston Villa,MID,doubtful,100.0,75.0,Unspecified injury - 75% chance of playing,2026-12-13T17:00:05.801147Z,304,4,0.84,0.26,5.9
 607,Luka Lynch,Aston Villa,MID,unavailable,0.0,0.0,Has joined Oxford United on loan until January,2026-09-04T12:35:39.820426Z,0,0,0.00,0.00,4.5
 46,Ross Barkley,Aston Villa,MID,available,100.0,100.0,,2026-10-16T17:30:09.276181Z,425,4,0.66,0.23,4.8
 49,Samuel Iling-Junior,Aston Villa,MID,unavailable,0.0,0.0,Has joined Bolton Wanderers on loan for the rest of the season,2026-08-17T13:52:28.532616Z,0,0,0.00,0.00,5.0
-64,Adam Smith,Bournemouth,DEF,available,,,,,1216,15,0.63,0.52,4.5
-61,Adrien Truffert,Bournemouth,DEF,available,,,,,1300,15,0.19,1.30,5.4
-566,António João Pereira de Albuquerque Tavares da Silva,Bournemouth,DEF,available,,,,,1307,15,1.89,0.70,5.2
+64,Adam Smith,Bournemouth,DEF,available,,,,,1232,15,0.63,0.52,4.5
+61,Adrien Truffert,Bournemouth,DEF,available,,,,,1343,15,0.22,1.30,5.4
+566,António João Pereira de Albuquerque Tavares da Silva,Bournemouth,DEF,available,,,,,1350,15,1.88,0.71,5.2
 62,Bafodé Diakité,Bournemouth,DEF,available,,,,,33,0,0.00,0.00,4.9
-60,James Hill,Bournemouth,DEF,available,,,,,1307,15,1.03,1.08,5.8
+60,James Hill,Bournemouth,DEF,available,,,,,1350,15,1.02,1.08,5.8
 573,Juanlu Sánchez,Bournemouth,DEF,injured,0.0,0.0,Ankle injury - Unknown return date,2026-11-05T21:30:08.441541Z,18,0,0.00,0.00,4.3
 66,Julio Soler Barreto,Bournemouth,DEF,available,100.0,100.0,,2026-08-15T16:30:07.021055Z,6,0,0.00,0.00,4.0
 65,Julián Araujo Zúñiga,Bournemouth,DEF,injured,0.0,0.0,Thigh injury - Unknown return date,2026-08-09T08:00:05.645826Z,0,0,0.00,0.00,4.4
 63,Veljko Milosavljevic,Bournemouth,DEF,available,100.0,100.0,,2026-08-06T10:00:10.456051Z,0,0,0.00,0.00,4.9
 608,Daniel Jebbison,Bournemouth,FWD,available,,,,,31,0,0.10,0.00,4.9
 80,Enes Ünal,Bournemouth,FWD,unavailable,0.0,0.0,Has joined Getafe permanently,2026-08-14T14:14:21.881112Z,0,0,0.00,0.00,5.5
-79,Francisco Evanilson de Lima Barbosa,Bournemouth,FWD,available,,,,,1226,15,6.09,1.38,6.7
+79,Francisco Evanilson de Lima Barbosa,Bournemouth,FWD,available,,,,,1250,15,6.07,1.38,6.7
 81,Álvaro Rodríguez,Bournemouth,FWD,available,100.0,100.0,,2026-08-15T16:30:07.054142Z,74,0,0.64,0.05,6.0
 58,Fraser Forster,Bournemouth,GK,available,,,,,0,0,0.00,0.00,3.9
 615,Michele Di Gregorio,Bournemouth,GK,available,,,,,0,0,0.00,0.00,4.5
 59,Will Dennis,Bournemouth,GK,unavailable,0.0,0.0,Has joined MK Dons permanently,2026-08-27T14:53:48.692835Z,0,0,0.00,0.00,4.0
-57,Đorđe Petrović,Bournemouth,GK,available,,,,,1307,15,0.00,0.00,4.5
-69,Alex Scott,Bournemouth,MID,available,100.0,100.0,,2026-10-05T09:30:09.910752Z,673,8,1.27,1.39,5.9
+57,Đorđe Petrović,Bournemouth,GK,available,,,,,1350,15,0.00,0.00,4.5
+69,Alex Scott,Bournemouth,MID,available,100.0,100.0,,2026-10-05T09:30:09.910752Z,716,8,1.32,1.41,5.9
 76,Alex Tóth,Bournemouth,MID,injured,0.0,0.0,Hamstring injury - Unknown return date,2026-10-23T11:30:09.133819Z,17,0,0.00,0.00,4.8
-77,Amine Adli,Bournemouth,MID,available,100.0,100.0,,2026-08-15T16:00:07.590566Z,102,1,0.74,0.46,4.8
-72,Ben Gannon-Doak,Bournemouth,MID,available,100.0,100.0,,2026-11-27T15:30:06.231137Z,97,0,0.12,0.30,4.7
-74,David Brooks,Bournemouth,MID,available,100.0,100.0,,2026-08-15T16:30:07.037929Z,144,1,0.17,0.27,4.9
-78,Junior Kroupi,Bournemouth,MID,available,100.0,100.0,,2026-11-26T21:00:05.979236Z,215,2,1.53,0.38,7.3
-70,Justin Kluivert,Bournemouth,MID,available,100.0,100.0,,2026-11-29T16:30:05.093527Z,753,10,2.95,1.45,5.9
+77,Amine Adli,Bournemouth,MID,available,100.0,100.0,,2026-08-15T16:00:07.590566Z,120,1,0.78,0.48,4.8
+72,Ben Gannon-Doak,Bournemouth,MID,available,100.0,100.0,,2026-11-27T15:30:06.231137Z,105,0,0.12,0.30,4.7
+74,David Brooks,Bournemouth,MID,available,100.0,100.0,,2026-08-15T16:30:07.037929Z,162,1,0.32,0.27,4.9
+78,Junior Kroupi,Bournemouth,MID,available,100.0,100.0,,2026-11-26T21:00:05.979236Z,241,2,1.59,0.43,7.3
+70,Justin Kluivert,Bournemouth,MID,available,100.0,100.0,,2026-11-29T16:30:05.093527Z,769,10,2.92,1.40,5.9
 71,Lewis Cook,Bournemouth,MID,available,,,,,425,4,0.08,0.38,4.8
-68,Marcus Tavernier,Bournemouth,MID,available,,,,,1170,14,4.82,2.93,6.9
-67,Rayan Vitor Simplício Rocha,Bournemouth,MID,available,,,,,1226,15,3.52,1.23,6.3
-75,Ryan Christie,Bournemouth,MID,available,100.0,100.0,,2026-07-24T17:30:10.035483Z,588,7,1.07,0.98,5.0
-73,Tyler Adams,Bournemouth,MID,available,100.0,100.0,,2026-08-15T16:30:07.029928Z,1084,13,0.18,0.59,5.0
+68,Marcus Tavernier,Bournemouth,MID,available,,,,,1194,14,4.82,2.85,6.9
+67,Rayan Vitor Simplício Rocha,Bournemouth,MID,available,,,,,1260,15,3.61,1.24,6.3
+75,Ryan Christie,Bournemouth,MID,available,100.0,100.0,,2026-07-24T17:30:10.035483Z,614,7,1.18,0.99,5.0
+73,Tyler Adams,Bournemouth,MID,available,100.0,100.0,,2026-08-15T16:30:07.029928Z,1127,13,0.18,0.60,5.0
 90,Aaron Hickey,Brentford,DEF,injured,0.0,0.0,Hamstring injury - Expected back 19 Dec,2026-11-17T11:00:05.107723Z,350,3,0.08,0.08,4.4
 660,Benjamin Fredrick,Brentford,DEF,available,,,,,0,0,0.00,0.00,4.0
 620,El Hadji Malick Diouf,Brentford,DEF,available,,,,,252,1,0.11,0.25,4.4
@@ -124,40 +124,40 @@ player_id,name,team,position,status,chance_this_round,chance_next_round,news,new
 98,Vitaly Janelt,Brentford,MID,available,100.0,100.0,,2026-10-17T16:30:09.272910Z,1240,14,0.61,0.91,5.0
 102,Yehor Yarmoliuk,Brentford,MID,doubtful,100.0,75.0,Concussion - 75% chance of playing,2026-12-12T17:30:05.296008Z,545,6,0.19,0.93,4.6
 117,Diego Coppola,Brighton,DEF,available,,,,,0,0,0.00,0.00,4.5
-113,Ferdi Kadıoğlu,Brighton,DEF,available,100.0,100.0,,2026-10-25T17:30:09.883815Z,795,11,0.23,0.49,4.3
+113,Ferdi Kadıoğlu,Brighton,DEF,available,100.0,100.0,,2026-10-25T17:30:09.883815Z,829,11,0.23,0.50,4.3
 118,Igor Julio dos Santos de Paulo,Brighton,DEF,unavailable,0.0,0.0,Has joined Burnley permanently,2026-09-02T15:38:15.529699Z,0,0,0.00,0.00,4.5
-614,Jaouen Hadjam,Brighton,DEF,available,100.0,100.0,,2026-11-14T15:00:05.225678Z,79,0,0.15,0.05,4.5
-119,João Pedro Loureiro da Costa,Brighton,DEF,available,100.0,100.0,,2026-11-22T16:00:06.170652Z,622,5,0.65,0.71,4.5
+614,Jaouen Hadjam,Brighton,DEF,available,100.0,100.0,,2026-11-14T15:00:05.225678Z,88,0,0.15,0.05,4.5
+119,João Pedro Loureiro da Costa,Brighton,DEF,available,100.0,100.0,,2026-11-22T16:00:06.170652Z,632,5,0.65,0.71,4.5
 116,Lewis Dunk,Brighton,DEF,injured,0.0,0.0,Hip injury - Unknown return date,2026-11-29T14:30:05.705898Z,839,9,0.05,0.21,4.5
-504,Luka Vušković,Brighton,DEF,available,100.0,100.0,,2026-11-29T15:30:06.190202Z,1245,15,1.58,0.43,5.5
-130,Mats Wieffer,Brighton,DEF,available,100.0,100.0,,2026-11-29T18:30:05.336382Z,304,3,0.25,0.23,4.8
-115,Maxim De Cuyper,Brighton,DEF,available,,,,,1183,15,3.35,2.80,5.7
-120,Michael Svoboda,Brighton,DEF,available,,,,,95,1,0.01,0.03,5.0
-114,Olivier Boscagli,Brighton,DEF,available,100.0,100.0,,2026-11-29T15:30:05.876023Z,938,13,0.17,1.45,4.5
-328,Pascal Struijk,Brighton,DEF,available,100.0,100.0,,2026-10-16T17:30:09.428175Z,425,5,0.64,0.14,4.9
-138,Charalampos Kostoulas,Brighton,FWD,available,,,,,888,11,3.51,0.26,5.4
+504,Luka Vušković,Brighton,DEF,available,100.0,100.0,,2026-11-29T15:30:06.190202Z,1290,15,1.58,0.43,5.5
+130,Mats Wieffer,Brighton,DEF,available,100.0,100.0,,2026-11-29T18:30:05.336382Z,349,3,0.25,0.23,4.8
+115,Maxim De Cuyper,Brighton,DEF,available,,,,,1228,15,3.49,2.87,5.7
+120,Michael Svoboda,Brighton,DEF,available,,,,,96,1,0.01,0.03,5.0
+114,Olivier Boscagli,Brighton,DEF,available,100.0,100.0,,2026-11-29T15:30:05.876023Z,973,13,0.17,1.54,4.5
+328,Pascal Struijk,Brighton,DEF,available,100.0,100.0,,2026-10-16T17:30:09.428175Z,470,5,0.64,0.14,4.9
+138,Charalampos Kostoulas,Brighton,FWD,available,,,,,915,11,3.58,0.28,5.4
 139,Evan Ferguson,Brighton,FWD,injured,0.0,0.0,Ankle injury - Unknown return date,2026-07-23T12:01:23.448357Z,0,0,0.00,0.00,4.9
-125,Georginio Rutter,Brighton,FWD,available,100.0,100.0,,2026-08-26T16:00:07.608056Z,415,4,1.18,1.04,5.2
+125,Georginio Rutter,Brighton,FWD,available,100.0,100.0,,2026-08-26T16:00:07.608056Z,432,4,1.18,1.04,5.2
 594,Promise David,Brighton,FWD,available,,,,,23,0,0.42,0.00,5.9
 137,Stefanos Tzimas,Brighton,FWD,doubtful,50.0,50.0,Lack of match fitness - 50% chance of playing,2026-07-23T12:01:23.432796Z,0,0,0.00,0.00,5.4
-109,Bart Verbruggen,Brighton,GK,available,,,,,1305,15,0.00,0.23,4.9
+109,Bart Verbruggen,Brighton,GK,available,,,,,1350,15,0.00,0.23,4.9
 111,Jason Steele,Brighton,GK,available,,,,,0,0,0.00,0.00,3.8
 624,Amario Cozier-Duberry,Brighton,MID,unavailable,0.0,0.0,Has joined Middlesbrough on loan for the rest of the season,2026-09-02T15:38:15.552951Z,0,0,0.00,0.00,5.0
-127,Diego Gómez Amarilla,Brighton,MID,available,,,,,1220,15,2.82,2.00,5.0
+127,Diego Gómez Amarilla,Brighton,MID,available,,,,,1265,15,2.87,2.12,5.0
 128,Facundo Buonanotte,Brighton,MID,unavailable,0.0,0.0,Has joined Elche on loan for the rest of the season,2026-08-10T14:03:07.561436Z,0,0,0.00,0.00,5.0
 652,Femi Azeez,Brighton,MID,available,100.0,100.0,,2026-09-04T11:30:08.661589Z,11,0,0.00,0.00,5.5
 132,Harry Howell,Brighton,MID,unavailable,0.0,0.0,Has joined Leicester City on loan for the rest of the season,2026-08-17T13:53:19.019938Z,0,0,0.00,0.00,4.5
 600,Ibrahim Osman,Brighton,MID,available,,,,,53,0,0.05,0.12,4.9
-123,Jack Hinshelwood,Brighton,MID,available,100.0,100.0,,2026-08-27T19:30:07.780933Z,315,3,3.12,0.13,5.8
-639,José María Andrés Baixauli,Brighton,MID,suspended,0.0,0.0,Suspended until 20 Dec,2026-12-05T19:30:06.458669Z,810,10,0.63,0.49,5.5
+123,Jack Hinshelwood,Brighton,MID,available,100.0,100.0,,2026-08-27T19:30:07.780933Z,342,3,3.28,0.30,5.8
+639,José María Andrés Baixauli,Brighton,MID,available,0.0,100.0,,2026-12-05T19:30:06.458669Z,810,10,0.63,0.49,5.5
 605,Malick Yalcouyé,Brighton,MID,injured,0.0,0.0,Knee injury - Unknown return date,2026-11-23T14:30:06.034940Z,322,3,1.46,0.62,4.3
 126,Matt O'Riley,Brighton,MID,available,75.0,100.0,,2026-11-27T16:00:05.751888Z,10,0,0.28,0.01,5.4
 121,Mitoma Kaoru,Brighton,MID,injured,0.0,0.0,Hamstring injury - Unknown return date,2026-07-24T18:30:10.661894Z,0,0,0.00,0.00,5.9
 134,Nehemiah Oriola,Brighton,MID,available,,,,,0,0,0.00,0.00,4.3
-124,Pascal Groß,Brighton,MID,available,,,,,1285,15,4.42,3.60,6.3
+124,Pascal Groß,Brighton,MID,available,,,,,1330,15,4.51,3.64,6.3
 133,Tom Watson,Brighton,MID,unavailable,0.0,0.0,Has joined Leicester City on loan for the rest of the season,2026-08-03T14:05:44.459483Z,0,0,0.00,0.00,5.0
 122,Yankuba Minteh,Brighton,MID,available,100.0,100.0,,2026-08-14T18:00:06.418033Z,76,0,0.14,0.03,5.8
-129,Yasin Ayari,Brighton,MID,available,100.0,100.0,,2026-08-30T18:00:07.935334Z,997,12,2.87,0.75,5.4
+129,Yasin Ayari,Brighton,MID,available,100.0,100.0,,2026-08-30T18:00:07.935334Z,1014,12,2.87,0.75,5.4
 658,Younes Ibrahim,Brighton,MID,available,,,,,0,0,0.00,0.00,4.5
 135,Zadok Yohanna,Brighton,MID,injured,0.0,0.0,Unspecified injury - Unknown return date,2026-09-10T13:00:08.617941Z,12,0,0.00,0.03,4.7
 561,Aaron Anselmino,Chelsea,DEF,injured,0.0,0.0,Thigh injury - Unknown return date,2026-12-01T14:30:05.580941Z,0,0,0.00,0.00,4.5
@@ -196,70 +196,70 @@ player_id,name,team,position,status,chance_this_round,chance_next_round,news,new
 156,Pedro Lomba Neto,Chelsea,MID,available,,,,,1116,13,2.03,2.59,6.5
 161,Roméo Lavia,Chelsea,MID,available,,,,,892,11,0.96,0.26,5.0
 568,Valentín Barco,Chelsea,MID,available,,,,,131,1,0.58,0.23,5.3
-182,Aurèle Amenda,Coventry City,DEF,doubtful,75.0,75.0,Calf injury - 75% chance of playing,2026-09-17T07:30:09.329041Z,360,4,0.02,0.39,3.8
-173,Bobby Thomas,Coventry City,DEF,available,100.0,100.0,,2026-10-24T17:00:09.115906Z,1036,12,0.63,0.81,3.9
-91,Ethan Pinnock,Coventry City,DEF,available,,,,,1092,12,0.35,0.24,4.5
+182,Aurèle Amenda,Coventry City,DEF,available,75.0,100.0,,2026-09-17T07:30:09.329041Z,360,4,0.02,0.39,3.8
+173,Bobby Thomas,Coventry City,DEF,available,100.0,100.0,,2026-10-24T17:00:09.115906Z,1126,13,0.63,0.82,3.9
+91,Ethan Pinnock,Coventry City,DEF,available,,,,,1182,13,0.44,0.24,4.5
 178,Jake Bidwell,Coventry City,DEF,available,,,,,0,0,0.00,0.00,4.0
-176,Jay Dasilva,Coventry City,DEF,available,,,,,1029,11,0.53,0.78,4.0
+176,Jay Dasilva,Coventry City,DEF,available,,,,,1093,12,0.53,0.79,4.0
 179,Joel Latibeaudiere,Coventry City,DEF,available,,,,,1,0,0.00,0.00,3.9
 177,Kaine Kesler-Hayden,Coventry City,DEF,available,100.0,100.0,,2026-08-27T14:56:28.704361Z,3,0,0.00,0.00,3.9
 174,Liam Kitching,Coventry City,DEF,unavailable,0.0,0.0,Has joined Sheffield United on loan for the rest of the season,2026-09-02T16:21:03.612394Z,0,0,0.00,0.00,4.0
 180,Luke Woolfenden,Coventry City,DEF,injured,0.0,0.0,Knee injury - Unknown return date,2026-08-27T14:56:28.718566Z,0,0,0.00,0.00,3.9
 181,Miguel Brau,Coventry City,DEF,unavailable,0.0,0.0,Has joined Academico de Viseu on loan for the rest of the season,2026-08-29T00:35:59.980316Z,0,0,0.00,0.00,4.0
-175,Milan van Ewijk,Coventry City,DEF,available,100.0,100.0,,2026-09-19T16:00:09.486751Z,1142,13,0.03,0.62,3.8
-656,Stephen Mfuni,Coventry City,DEF,available,,,,,667,7,0.61,0.42,4.0
-194,Brandon Thomas-Asante,Coventry City,FWD,available,,,,,709,7,2.91,0.13,5.0
+175,Milan van Ewijk,Coventry City,DEF,available,100.0,100.0,,2026-09-19T16:00:09.486751Z,1232,14,0.04,0.64,3.8
+656,Stephen Mfuni,Coventry City,DEF,available,,,,,757,8,0.61,0.42,4.0
+194,Brandon Thomas-Asante,Coventry City,FWD,available,,,,,781,8,3.20,0.13,5.0
 195,Ellis Simms,Coventry City,FWD,available,,,,,143,1,0.40,0.01,4.7
 193,Haji Wright,Coventry City,FWD,injured,0.0,0.0,Lack of match fitness - Unknown return date,2026-08-14T22:00:07.214508Z,0,0,0.00,0.00,5.3
 196,Jahnoah Markelo,Coventry City,FWD,unavailable,0.0,0.0,Has joined Shabab Al-Ahli Dubai permanently,2026-08-17T13:53:55.791223Z,0,0,0.00,0.00,5.0
 197,Norman Bassette,Coventry City,FWD,unavailable,0.0,0.0,Has joined KVC Westerlo on loan for the rest of the season,2026-07-28T12:58:50.001768Z,0,0,0.00,0.00,4.5
-599,Sidiki Cherif,Coventry City,FWD,available,,,,,372,4,0.57,0.02,5.0
+599,Sidiki Cherif,Coventry City,FWD,available,,,,,389,4,0.57,0.02,5.0
 492,Taiwo Awoniyi,Coventry City,FWD,injured,0.0,0.0,Ankle injury - Unknown return date,2026-11-21T16:30:05.778377Z,487,6,2.90,0.05,5.4
 172,Ben Wilson,Coventry City,GK,available,,,,,0,0,0.00,0.00,4.4
-110,Carl Rushworth,Coventry City,GK,available,,,,,1260,14,0.00,0.03,4.4
+110,Carl Rushworth,Coventry City,GK,available,,,,,1350,15,0.00,0.03,4.4
 623,Dan Bentley,Coventry City,GK,available,,,,,0,0,0.00,0.00,3.9
 171,Oliver Dovin,Coventry City,GK,unavailable,0.0,0.0,not included in squad.,2026-09-02T15:44:14.839336Z,0,0,0.00,0.00,4.0
-575,Caleb Yirenkyi,Coventry City,MID,doubtful,75.0,75.0,Unspecified injury - 75% chance of playing,2026-11-19T19:00:05.972580Z,647,8,0.15,0.20,4.7
-186,Ephron Mason-Clark,Coventry City,MID,available,100.0,100.0,,2026-11-19T19:00:05.701445Z,367,5,0.55,0.44,5.2
+575,Caleb Yirenkyi,Coventry City,MID,available,75.0,100.0,,2026-11-19T19:00:05.972580Z,664,8,0.15,0.20,4.7
+186,Ephron Mason-Clark,Coventry City,MID,available,100.0,100.0,,2026-11-19T19:00:05.701445Z,392,5,0.57,0.44,5.2
 104,Frank Onyeka,Coventry City,MID,available,100.0,100.0,,2026-11-05T09:00:09.236330Z,473,5,0.14,0.24,4.8
 189,George Shepherd,Coventry City,MID,available,,,,,0,0,0.00,0.00,4.3
-584,Gustavo Hamer,Coventry City,MID,available,,,,,180,1,0.10,0.46,5.2
-183,Jack Rudoni,Coventry City,MID,available,100.0,100.0,,2026-07-23T12:01:23.481435Z,1062,13,3.34,2.18,5.1
+584,Gustavo Hamer,Coventry City,MID,available,,,,,270,2,0.17,0.53,5.2
+183,Jack Rudoni,Coventry City,MID,available,100.0,100.0,,2026-07-23T12:01:23.481435Z,1152,14,3.51,2.21,5.1
 187,Josh Eccles,Coventry City,MID,injured,0.0,0.0,Ankle injury - Unknown return date,2026-09-10T18:30:08.877110Z,0,0,0.00,0.00,4.7
 192,Kai Andrews,Coventry City,MID,unavailable,0.0,0.0,Has joined Oxford United on loan for the rest of the season,2026-08-29T00:35:59.998520Z,0,0,0.00,0.00,4.5
 190,Loum Tchaouna,Coventry City,MID,available,,,,,215,2,0.39,0.18,5.2
 184,Matt Grimes,Coventry City,MID,available,,,,,958,11,0.17,0.46,4.7
 191,Raphael Borges Rodrigues,Coventry City,MID,unavailable,0.0,0.0,Has joined Burton Albion on loan for the rest of the season,2026-09-02T15:44:14.868001Z,0,0,0.00,0.00,4.5
-185,Tatsuhiro Sakamoto,Coventry City,MID,available,,,,,731,8,0.81,0.64,4.8
-188,Victor Torp,Coventry City,MID,available,,,,,476,5,0.40,0.66,5.2
-655,Yann Gboho,Coventry City,MID,available,,,,,360,5,0.54,0.25,5.5
-588,Anan Khalaili,Crystal Palace,DEF,available,100.0,100.0,,2026-10-04T22:00:08.963040Z,876,9,1.28,1.04,4.9
-153,Axel Disasi,Crystal Palace,DEF,available,100.0,100.0,,2026-11-29T16:30:05.229660Z,679,8,0.60,0.15,4.4
-643,Ben Chilwell,Crystal Palace,DEF,doubtful,75.0,75.0,Illness - 75% chance of playing,2026-12-10T18:30:06.374420Z,145,1,0.27,0.04,4.3
+185,Tatsuhiro Sakamoto,Coventry City,MID,available,,,,,803,9,0.91,0.73,4.8
+188,Victor Torp,Coventry City,MID,available,,,,,548,6,0.65,0.87,5.2
+655,Yann Gboho,Coventry City,MID,available,,,,,377,5,0.54,0.25,5.5
+588,Anan Khalaili,Crystal Palace,DEF,available,100.0,100.0,,2026-10-04T22:00:08.963040Z,894,9,1.28,1.04,4.9
+153,Axel Disasi,Crystal Palace,DEF,available,100.0,100.0,,2026-11-29T16:30:05.229660Z,769,9,0.60,0.15,4.4
+643,Ben Chilwell,Crystal Palace,DEF,available,75.0,100.0,,2026-12-10T18:30:06.374420Z,235,2,0.27,0.11,4.3
 205,Borna Sosa,Crystal Palace,DEF,unavailable,0.0,0.0,Has joined FC Cologne on loan for the rest of the season,2026-09-02T16:03:25.710518Z,0,0,0.00,0.00,4.5
 206,Chadi Riad Dnanou,Crystal Palace,DEF,injured,0.0,0.0,Knee injury - Unknown return date,2026-08-22T18:00:07.352049Z,72,1,0.00,0.01,4.3
-202,Chris Richards,Crystal Palace,DEF,available,,,,,1260,14,0.26,0.13,4.8
+202,Chris Richards,Crystal Palace,DEF,available,,,,,1350,15,0.26,0.13,4.8
 633,Honest Ahanor,Crystal Palace,DEF,available,,,,,160,2,0.00,0.01,4.5
-203,Jaydee Canvot,Crystal Palace,DEF,available,,,,,917,10,0.05,0.17,4.7
-207,Oscar Mingueza,Crystal Palace,DEF,available,100.0,100.0,,2026-11-21T17:30:05.672662Z,321,4,0.00,0.13,4.2
+203,Jaydee Canvot,Crystal Palace,DEF,available,,,,,1007,11,0.05,0.17,4.7
+207,Oscar Mingueza,Crystal Palace,DEF,doubtful,100.0,75.0,Unspecified injury - 75% chance of playing,2026-12-13T21:00:06.471328Z,392,5,0.07,0.14,4.2
 220,Rio Cardines,Crystal Palace,DEF,unavailable,0.0,0.0,Has joined Bristol City on loan for the rest of the season,2026-08-12T14:08:46.501813Z,0,0,0.00,0.00,4.5
 577,Takehiro Tomiyasu,Crystal Palace,DEF,available,100.0,100.0,,2026-09-21T13:30:09.030724Z,189,2,0.00,0.03,4.3
 204,Tyrick Mitchell,Crystal Palace,DEF,doubtful,75.0,75.0,Knee injury - 75% chance of playing,2026-12-03T17:00:06.221627Z,1098,13,0.79,1.08,4.3
 225,Christantus Uche,Crystal Palace,FWD,unavailable,0.0,0.0,has returned to Getafe CF,2026-07-23T12:18:56.275922Z,0,0,0.00,0.00,5.0
 224,Eddie Nketiah,Crystal Palace,FWD,available,100.0,100.0,,2026-09-12T14:00:09.427136Z,316,3,2.15,0.63,5.3
-223,Jean-Philippe Mateta,Crystal Palace,FWD,available,100.0,100.0,,2026-10-31T18:00:09.547671Z,309,5,3.19,0.05,6.4
+223,Jean-Philippe Mateta,Crystal Palace,FWD,available,100.0,100.0,,2026-10-31T18:00:09.547671Z,399,6,4.88,0.05,6.4
 222,Jørgen Strand Larsen,Crystal Palace,FWD,available,100.0,100.0,,2026-11-11T13:00:09.556609Z,712,8,2.60,0.57,5.9
-198,Dean Henderson,Crystal Palace,GK,available,100.0,100.0,,2026-09-12T14:00:09.378740Z,810,9,0.00,0.00,4.9
+198,Dean Henderson,Crystal Palace,GK,available,100.0,100.0,,2026-09-12T14:00:09.378740Z,900,10,0.00,0.00,4.9
 555,Remi Matthews,Crystal Palace,GK,available,,,,,0,0,0.00,0.00,3.9
 199,Walter Benítez,Crystal Palace,GK,available,,,,,450,5,0.00,0.00,4.4
-210,Adam Wharton,Crystal Palace,MID,available,100.0,100.0,,2026-07-23T12:01:23.498963Z,1240,14,0.58,1.53,5.3
+210,Adam Wharton,Crystal Palace,MID,available,100.0,100.0,,2026-07-23T12:01:23.498963Z,1330,15,0.58,1.54,5.3
 218,Cheick Doucouré,Crystal Palace,MID,available,,,,,0,0,0.00,0.00,4.7
-214,Daichi Kamada,Crystal Palace,MID,available,,,,,1218,14,1.39,0.92,5.0
-647,Darío Osorio,Crystal Palace,MID,available,,,,,158,1,0.33,0.34,5.4
-241,Dwight McNeil,Crystal Palace,MID,available,,,,,536,6,0.71,0.56,5.2
+214,Daichi Kamada,Crystal Palace,MID,available,,,,,1308,15,1.39,0.93,5.0
+647,Darío Osorio,Crystal Palace,MID,available,,,,,234,2,0.33,1.06,5.4
+241,Dwight McNeil,Crystal Palace,MID,available,,,,,540,6,0.71,0.56,5.2
 42,Evann Guessand,Crystal Palace,MID,available,100.0,100.0,,2026-12-03T00:00:06.046204Z,146,1,0.14,0.27,5.3
 208,Ismaïla Sarr,Crystal Palace,MID,injured,0.0,0.0,Groin injury - Expected back 13 Dec,2026-10-27T10:30:09.385934Z,15,0,0.00,0.01,6.2
-213,Jefferson Lerma Solís,Crystal Palace,MID,available,,,,,405,4,1.02,0.06,4.8
+213,Jefferson Lerma Solís,Crystal Palace,MID,available,,,,,418,4,1.02,0.06,4.8
 219,Jesurun Rak-Sakyi,Crystal Palace,MID,unavailable,0.0,0.0,has joined  Kasimpasa on loan for the rest of the seaon.,2026-09-10T09:12:47.224598Z,0,0,0.00,0.00,4.9
 221,Joél Drakes-Thomas,Crystal Palace,MID,available,,,,,0,0,0.00,0.00,4.3
 215,Justin Devenny,Crystal Palace,MID,unavailable,0.0,0.0,Has joined Stoke City permanently,2026-09-02T15:41:07.346849Z,0,0,0.00,0.00,5.0
@@ -267,34 +267,34 @@ player_id,name,team,position,status,chance_this_round,chance_next_round,news,new
 644,Quinten Timber,Crystal Palace,MID,available,100.0,100.0,,2026-10-21T22:00:10.028638Z,598,7,0.49,0.40,4.9
 216,Romain Esse,Crystal Palace,MID,unavailable,0.0,0.0,Has joined Millwall on loan for the rest of the season,2026-09-02T15:41:07.376544Z,0,0,0.00,0.00,5.0
 212,Will Hughes,Crystal Palace,MID,available,,,,,44,0,0.00,0.04,4.2
-211,Yéremy Pino Santos,Crystal Palace,MID,available,100.0,100.0,,2026-11-21T17:30:05.694046Z,906,12,2.22,1.93,5.5
+211,Yéremy Pino Santos,Crystal Palace,MID,available,100.0,100.0,,2026-11-21T17:30:05.694046Z,991,13,2.32,1.98,5.5
 595,Zavier Gozo,Crystal Palace,MID,available,,,,,36,0,0.44,0.03,4.8
 235,Adam Aznou,Everton,DEF,unavailable,0.0,0.0,Has joined Malaga on loan for the rest of the season,2026-09-01T13:23:16.934847Z,0,0,0.00,0.00,4.0
 649,Ainsley Maitland-Niles,Everton,DEF,available,,,,,374,5,0.06,0.75,4.4
 232,Jake O'Brien,Everton,DEF,available,,,,,486,5,0.51,0.09,4.8
-229,James Tarkowski,Everton,DEF,available,100.0,100.0,,2026-11-23T21:00:06.268052Z,984,12,0.18,0.11,6.1
-230,Jarrad Branthwaite,Everton,DEF,available,100.0,100.0,,2026-11-05T16:57:40.272082Z,1204,14,1.18,0.25,5.5
+229,James Tarkowski,Everton,DEF,available,100.0,100.0,,2026-11-23T21:00:06.268052Z,1029,12,0.18,0.14,6.1
+230,Jarrad Branthwaite,Everton,DEF,available,100.0,100.0,,2026-11-05T16:57:40.272082Z,1249,14,1.18,0.26,5.5
 231,Michael Keane,Everton,DEF,available,,,,,323,3,0.18,0.02,4.6
 234,Nathan Patterson,Everton,DEF,unavailable,0.0,0.0,Has joined Torino permanently,2026-09-02T16:05:23.326971Z,0,0,0.00,0.00,4.5
-233,Vitalii Mykolenko,Everton,DEF,available,100.0,100.0,,2026-10-24T19:00:09.907289Z,1198,14,0.23,0.82,4.5
+233,Vitalii Mykolenko,Everton,DEF,available,100.0,100.0,,2026-10-24T19:00:09.907289Z,1243,14,0.23,0.83,4.5
 248,Norberto Bercique Gomes Betuncal,Everton,FWD,unavailable,0.0,0.0,Has joined Fiorentina permanently,2026-09-02T16:05:23.357221Z,31,0,0.09,0.00,5.4
-249,Thierno Barry,Everton,FWD,available,,,,,1225,15,9.24,0.51,5.7
+249,Thierno Barry,Everton,FWD,available,,,,,1242,15,9.24,0.51,5.7
 676,George Pickford,Everton,GK,available,,,,,0,0,0.00,0.00,4.0
-226,Jordan Pickford,Everton,GK,available,,,,,1305,15,0.00,0.04,5.5
+226,Jordan Pickford,Everton,GK,available,,,,,1350,15,0.00,0.09,5.5
 227,Mark Travers,Everton,GK,available,,,,,0,0,0.00,0.00,5.0
 228,Tom King,Everton,GK,available,,,,,0,0,0.00,0.00,4.4
 654,Braiden Graham,Everton,MID,available,,,,,0,0,0.00,0.00,4.4
-209,Brennan Johnson,Everton,MID,available,,,,,436,5,1.16,0.39,5.7
-243,Carlos Alcaraz Durán,Everton,MID,available,,,,,23,0,0.20,0.02,4.7
+209,Brennan Johnson,Everton,MID,available,,,,,438,5,1.16,0.39,5.7
+243,Carlos Alcaraz Durán,Everton,MID,available,,,,,50,0,0.39,0.06,4.7
 21,Christian Nørgaard,Everton,MID,injured,0.0,0.0,Achilles injury - Unknown return date,2026-12-01T14:30:05.394959Z,10,0,0.00,0.00,4.8
-244,Harrison Armstrong,Everton,MID,available,100.0,100.0,,2026-09-17T08:30:08.942299Z,993,11,0.99,0.79,5.0
-247,Hayden Hackney,Everton,MID,available,100.0,100.0,,2026-08-26T22:00:07.797766Z,472,5,0.17,0.50,5.2
-238,Jack Grealish,Everton,MID,available,100.0,100.0,,2026-10-24T14:30:09.610430Z,662,7,0.28,1.85,6.5
-239,James Garner,Everton,MID,available,100.0,100.0,,2026-09-06T18:00:08.301702Z,1177,14,0.77,1.58,6.0
-236,Kiernan Dewsbury-Hall,Everton,MID,available,,,,,1276,15,3.15,1.68,6.7
-246,Merlin Röhl,Everton,MID,available,100.0,100.0,,2026-09-16T18:00:09.541933Z,881,11,0.10,0.41,4.9
-245,Tyler Dibling,Everton,MID,available,,,,,321,4,0.50,0.61,5.3
-242,Tyrique George,Everton,MID,available,,,,,705,8,0.57,1.19,5.5
+244,Harrison Armstrong,Everton,MID,available,100.0,100.0,,2026-09-17T08:30:08.942299Z,1020,11,1.07,0.81,5.0
+247,Hayden Hackney,Everton,MID,available,100.0,100.0,,2026-08-26T22:00:07.797766Z,489,5,0.17,0.50,5.2
+238,Jack Grealish,Everton,MID,available,100.0,100.0,,2026-10-24T14:30:09.610430Z,679,7,0.28,1.85,6.5
+239,James Garner,Everton,MID,available,100.0,100.0,,2026-09-06T18:00:08.301702Z,1222,14,0.77,1.66,6.0
+236,Kiernan Dewsbury-Hall,Everton,MID,available,,,,,1321,15,3.17,1.72,6.7
+246,Merlin Röhl,Everton,MID,available,100.0,100.0,,2026-09-16T18:00:09.541933Z,923,11,0.11,0.46,4.9
+245,Tyler Dibling,Everton,MID,available,,,,,366,4,0.72,0.62,5.3
+242,Tyrique George,Everton,MID,available,,,,,732,8,0.62,1.22,5.5
 254,Antonee Robinson,Fulham,DEF,available,100.0,100.0,,2026-10-09T11:30:11.109085Z,1109,12,0.43,0.92,4.3
 257,Calvin Bassey,Fulham,DEF,available,0.0,100.0,,2026-12-06T14:30:06.430550Z,1260,14,0.47,0.17,4.5
 650,David Affengruber,Fulham,DEF,available,100.0,100.0,,2026-10-29T08:30:08.436091Z,1080,12,0.66,0.25,4.4
@@ -506,40 +506,41 @@ player_id,name,team,position,status,chance_this_round,chance_next_round,news,new
 402,Rodrigo 'Rodri' Hernandez Cascante,Man City,MID,unavailable,0.0,0.0,Has joined Barcelona permanently,2026-07-23T12:01:23.675537Z,0,0,0.00,0.00,6.5
 621,Ryan McAidoo,Man City,MID,available,,,,,32,0,0.10,0.07,4.3
 404,Tijjani Reijnders,Man City,MID,unavailable,0.0,0.0,Has joined Al Qadsiah permanently,2026-08-20T14:02:58.154273Z,0,0,0.00,0.00,6.0
-421,Ayden Heaven,Man Utd,DEF,available,100.0,100.0,,2026-11-20T17:30:06.088714Z,278,2,0.12,0.05,4.2
-417,Diogo Dalot Teixeira,Man Utd,DEF,available,,,,,997,11,0.37,1.10,4.7
+421,Ayden Heaven,Man Utd,DEF,available,100.0,100.0,,2026-12-13T20:30:06.295758Z,340,3,0.12,0.05,4.2
+683,Daniel Armer,Man Utd,DEF,available,,,,,0,0,0.00,0.00,4.0
+417,Diogo Dalot Teixeira,Man Utd,DEF,available,,,,,1083,12,0.37,1.15,4.7
 424,Harry Amass,Man Utd,DEF,available,,,,,0,0,0.00,0.00,3.9
-418,Harry Maguire,Man Utd,DEF,available,100.0,100.0,,2026-12-05T19:00:06.023910Z,1089,12,0.86,0.60,4.5
+418,Harry Maguire,Man Utd,DEF,available,100.0,100.0,,2026-12-05T19:00:06.023910Z,1179,13,1.38,0.62,4.5
 420,Leny Yoro,Man Utd,DEF,injured,0.0,0.0,Hamstring injury - Unknown return date,2026-12-05T17:00:06.700257Z,630,9,0.18,0.39,4.8
 419,Lisandro Martínez,Man Utd,DEF,doubtful,25.0,25.0,Unspecified injury - 25% chance of playing,2026-12-07T15:00:06.115927Z,791,10,0.29,0.88,4.8
-423,Luke Shaw,Man Utd,DEF,available,100.0,100.0,,2026-12-05T22:30:06.051830Z,605,7,0.63,0.75,4.2
-416,Matthijs de Ligt,Man Utd,DEF,available,100.0,100.0,,2026-07-23T12:01:23.690880Z,256,2,0.16,0.11,4.9
+423,Luke Shaw,Man Utd,DEF,available,100.0,100.0,,2026-12-05T22:30:06.051830Z,695,8,0.63,0.78,4.2
+416,Matthijs de Ligt,Man Utd,DEF,doubtful,100.0,75.0,Unspecified injury - 75% chance of playing,2026-12-13T19:00:06.276940Z,256,2,0.16,0.11,4.9
 422,Noussair Mazraoui,Man Utd,DEF,available,100.0,100.0,,2026-11-30T16:30:06.615649Z,271,2,0.24,0.13,4.3
 425,Tyler Fredricson,Man Utd,DEF,unavailable,0.0,0.0,Has joined Lausanne-Sport permanently,2026-08-18T14:12:31.904433Z,0,0,0.00,0.00,4.0
 439,Benjamin Sesko,Man Utd,FWD,injured,0.0,0.0,Shin injury - Unknown return date,2026-09-20T19:30:08.505755Z,76,0,0.39,0.01,6.8
 441,Chido Obi,Man Utd,FWD,unavailable,0.0,0.0,Has joined Willem II on loan for the rest of the season,2026-09-14T16:12:42.090874Z,0,0,0.00,0.00,4.5
-440,Joshua Zirkzee,Man Utd,FWD,available,,,,,300,2,1.11,0.58,5.3
+440,Joshua Zirkzee,Man Utd,FWD,available,,,,,345,3,1.60,0.64,5.3
 413,Altay Bayındır,Man Utd,GK,unavailable,0.0,0.0,Has joined Celta Vigo on loan for the rest of the season,2026-08-10T14:02:28.608415Z,0,0,0.00,0.00,4.5
 325,Karl Darlow,Man Utd,GK,available,100.0,100.0,,2026-11-20T17:00:04.943349Z,0,0,0.00,0.00,4.4
-412,Senne Lammens,Man Utd,GK,available,,,,,1260,14,0.00,0.04,4.7
+412,Senne Lammens,Man Utd,GK,available,,,,,1350,15,0.00,0.04,4.7
 414,Tom Heaton,Man Utd,GK,available,100.0,100.0,,2026-08-15T16:00:07.854151Z,0,0,0.00,0.00,4.0
-431,Amad Diallo,Man Utd,MID,available,100.0,100.0,,2026-10-31T17:30:08.280248Z,471,7,1.48,0.54,5.7
-162,Andrey Nascimento dos Santos,Man Utd,MID,available,,,,,435,5,0.24,0.35,4.6
+431,Amad Diallo,Man Utd,MID,available,100.0,100.0,,2026-10-31T17:30:08.280248Z,474,7,1.56,0.55,5.7
+162,Andrey Nascimento dos Santos,Man Utd,MID,available,,,,,506,6,0.24,0.37,4.6
 437,Bendito Mantato,Man Utd,MID,available,,,,,0,0,0.00,0.00,4.3
-426,Bruno Borges Fernandes,Man Utd,MID,available,100.0,100.0,,2026-11-27T13:00:06.141043Z,1170,13,4.93,3.38,11.7
-427,Bryan Mbeumo,Man Utd,MID,available,,,,,1078,12,5.50,2.21,7.6
+426,Bruno Borges Fernandes,Man Utd,MID,available,100.0,100.0,,2026-11-27T13:00:06.141043Z,1260,14,5.02,3.93,11.7
+427,Bryan Mbeumo,Man Utd,MID,available,,,,,1168,13,6.62,2.28,7.6
 131,Carlos Baleba,Man Utd,MID,injured,0.0,0.0,Hamstring injury - Expected back 1 Feb,2026-11-03T22:00:07.995956Z,232,3,0.14,0.05,4.8
 434,Jack Fletcher,Man Utd,MID,available,,,,,0,0,0.00,0.00,4.8
-432,Kobbie Mainoo,Man Utd,MID,doubtful,75.0,75.0,Illness - 75% chance of playing,2026-12-06T21:00:06.667965Z,832,9,0.51,0.84,5.5
+432,Kobbie Mainoo,Man Utd,MID,available,75.0,100.0,,2026-12-06T21:00:06.667965Z,859,9,0.51,0.89,5.5
 433,Manuel Ugarte Ribeiro,Man Utd,MID,injured,0.0,0.0,Knee injury - Unknown return date,2026-07-23T12:01:23.706702Z,0,0,0.00,0.00,5.0
-429,Marcus Rashford,Man Utd,MID,doubtful,75.0,75.0,Hip injury - 75% chance of playing,2026-10-20T20:00:09.925594Z,352,4,0.78,0.43,6.8
-430,Mason Mount,Man Utd,MID,available,100.0,100.0,,2026-08-15T16:00:07.879135Z,286,2,1.32,0.22,5.4
-428,Matheus Santos Carneiro da Cunha,Man Utd,MID,available,,,,,872,10,2.45,1.52,7.8
-415,Patrick Dorgu,Man Utd,MID,available,100.0,100.0,,2026-11-14T10:00:05.646862Z,394,5,1.80,0.40,5.7
-435,Shea Lacey,Man Utd,MID,available,,,,,66,0,0.13,0.14,4.9
+429,Marcus Rashford,Man Utd,MID,available,75.0,100.0,,2026-10-20T20:00:09.925594Z,397,4,0.94,1.01,6.8
+430,Mason Mount,Man Utd,MID,available,100.0,100.0,,2026-08-15T16:00:07.879135Z,376,3,1.40,0.44,5.4
+428,Matheus Santos Carneiro da Cunha,Man Utd,MID,doubtful,,75.0,Unspecified injury - 75% chance of playing,2026-12-13T19:00:06.308632Z,872,10,2.45,1.52,7.8
+415,Patrick Dorgu,Man Utd,MID,available,100.0,100.0,,2026-11-14T10:00:05.646862Z,421,5,1.87,0.42,5.7
+435,Shea Lacey,Man Utd,MID,available,,,,,84,0,0.43,0.15,4.9
 436,Toby Collyer,Man Utd,MID,unavailable,0.0,0.0,Has joined West Brom permanently,2026-09-01T13:16:48.584385Z,0,0,0.00,0.00,5.0
 438,Tyler Fletcher,Man Utd,MID,available,,,,,0,0,0.00,0.00,4.3
-43,Youri Tielemans,Man Utd,MID,available,100.0,100.0,,2026-07-23T12:01:23.321726Z,963,13,1.07,1.27,5.6
+43,Youri Tielemans,Man Utd,MID,available,100.0,100.0,,2026-07-23T12:01:23.321726Z,1025,14,1.17,1.32,5.6
 451,Alex Murphy,Newcastle,DEF,unavailable,0.0,0.0,Has joined FC Kaiserslautern on loan for the rest of the season,2026-08-12T14:05:29.224600Z,0,0,0.00,0.00,4.0
 593,Amar Dedic,Newcastle,DEF,available,0.0,100.0,,2026-12-06T15:00:05.854343Z,794,9,0.18,0.40,4.3
 448,Dan Burn,Newcastle,DEF,available,100.0,100.0,,2026-08-23T18:00:08.367241Z,719,8,0.51,0.22,4.8
@@ -575,37 +576,37 @@ player_id,name,team,position,status,chance_this_round,chance_next_round,news,new
 665,Michael Mills,Newcastle,MID,available,,,,,0,0,0.00,0.00,4.5
 405,Nico González Iglesias,Newcastle,MID,available,100.0,100.0,,2026-09-14T21:30:07.343728Z,682,9,0.05,0.81,5.5
 462,Sean Steur,Newcastle,MID,available,75.0,100.0,,2026-11-29T14:30:05.969253Z,372,4,0.06,0.12,4.6
-201,Daniel Muñoz Mejía,Nott'm Forest,DEF,available,,,,,1032,12,1.10,1.02,5.2
+201,Daniel Muñoz Mejía,Nott'm Forest,DEF,available,,,,,1077,12,1.10,1.02,5.2
 470,Felipe Rodrigues da Silva,Nott'm Forest,DEF,unavailable,0.0,0.0,Has joined West Ham on loan for the rest of the season,2026-09-02T16:19:54.503286Z,0,0,0.00,0.00,5.0
-474,Jair Paula da Cunha Filho,Nott'm Forest,DEF,available,100.0,100.0,,2026-09-12T14:00:09.724349Z,1119,13,0.65,0.20,4.4
+474,Jair Paula da Cunha Filho,Nott'm Forest,DEF,available,100.0,100.0,,2026-09-12T14:00:09.724349Z,1164,13,0.65,0.21,4.4
 478,Luca Netz,Nott'm Forest,DEF,available,,,,,97,0,0.00,0.03,4.4
-472,Murillo Costa dos Santos,Nott'm Forest,DEF,available,100.0,100.0,,2026-07-23T12:01:23.801183Z,1304,15,1.40,0.73,5.5
-469,Neco Williams,Nott'm Forest,DEF,available,100.0,100.0,,2026-11-16T19:00:05.480350Z,1257,15,1.06,1.35,4.8
+472,Murillo Costa dos Santos,Nott'm Forest,DEF,suspended,100.0,0.0,Suspended until 27 Dec,2026-12-13T16:00:05.631403Z,1349,15,1.40,0.75,5.5
+469,Neco Williams,Nott'm Forest,DEF,available,100.0,100.0,,2026-11-16T19:00:05.480350Z,1302,15,1.06,1.40,4.8
 475,Nicolò Savona,Nott'm Forest,DEF,injured,0.0,0.0,Knee injury - Unknown return date,2026-07-23T12:01:23.816304Z,0,0,0.00,0.00,4.5
 471,Nikola Milenković,Nott'm Forest,DEF,available,100.0,100.0,,2026-12-02T19:30:06.130822Z,720,8,0.21,0.14,5.4
 473,Ola Aina,Nott'm Forest,DEF,available,,,,,441,6,0.06,0.54,4.1
 476,Omar Richards,Nott'm Forest,DEF,available,,,,,0,0,0.00,0.00,3.9
-581,Ousmane Diomande,Nott'm Forest,DEF,available,,,,,568,7,0.45,0.03,5.3
+581,Ousmane Diomande,Nott'm Forest,DEF,available,,,,,613,7,0.45,0.03,5.3
 479,Tyler Bindon,Nott'm Forest,DEF,unavailable,0.0,0.0,Has joined Charlton Athletic on loan for the rest of the season,2026-09-01T13:16:05.383880Z,0,0,0.00,0.00,4.0
 477,Zach Abbott,Nott'm Forest,DEF,unavailable,0.0,0.0,Has joined Southampton on loan for the rest of the season,2026-09-02T16:19:54.536676Z,0,0,0.00,0.00,4.0
 493,Arnaud Kalimuendo,Nott'm Forest,FWD,available,,,,,67,0,0.03,0.00,5.3
-490,Chris Wood,Nott'm Forest,FWD,available,,,,,198,0,1.65,0.02,5.6
+490,Chris Wood,Nott'm Forest,FWD,available,,,,,204,0,1.65,0.02,5.6
 491,Igor Jesus Maciel da Cruz,Nott'm Forest,FWD,doubtful,75.0,75.0,Illness - 75% chance of playing,2026-12-11T15:00:06.525441Z,526,5,2.14,0.14,5.6
-167,Liam Delap,Nott'm Forest,FWD,available,100.0,100.0,,2026-12-02T21:00:06.141878Z,955,12,3.18,0.77,5.3
+167,Liam Delap,Nott'm Forest,FWD,available,100.0,100.0,,2026-12-02T21:00:06.141878Z,993,12,4.22,0.79,5.3
 468,John Victor Maciel Furtado,Nott'm Forest,GK,available,,,,,0,0,0.00,0.00,4.4
-467,Matz Sels,Nott'm Forest,GK,available,,,,,1305,15,0.00,0.07,4.9
+467,Matz Sels,Nott'm Forest,GK,available,,,,,1350,15,0.00,0.07,4.9
 590,Steven Benda,Nott'm Forest,GK,available,,,,,0,0,0.00,0.00,4.5
-482,Callum Hudson-Odoi,Nott'm Forest,MID,available,100.0,100.0,,2026-11-19T15:30:05.816247Z,56,0,0.20,0.09,5.7
-483,Dan Ndoye,Nott'm Forest,MID,available,100.0,100.0,,2026-10-29T15:00:10.057610Z,780,12,3.25,1.39,5.4
+482,Callum Hudson-Odoi,Nott'm Forest,MID,available,100.0,100.0,,2026-11-19T15:30:05.816247Z,76,0,0.21,0.10,5.7
+483,Dan Ndoye,Nott'm Forest,MID,available,100.0,100.0,,2026-10-29T15:00:10.057610Z,804,12,3.30,1.39,5.4
 485,Dilane Bakwa,Nott'm Forest,MID,unavailable,0.0,0.0,Has joined Lille on loan for the rest of the season,2026-08-27T14:53:03.381941Z,0,0,0.00,0.00,5.5
 679,Grady McDonnell,Nott'm Forest,MID,available,,,,,0,0,0.00,0.00,4.5
-488,Ibrahim Sangaré,Nott'm Forest,MID,available,100.0,100.0,,2026-08-28T09:30:07.471668Z,203,1,0.09,0.08,4.6
+488,Ibrahim Sangaré,Nott'm Forest,MID,available,100.0,100.0,,2026-08-28T09:30:07.471668Z,231,1,0.11,0.12,4.6
 486,James McAtee,Nott'm Forest,MID,injured,0.0,0.0,Hamstring injury - Expected back 2 Jan,2026-12-02T20:00:06.129898Z,995,12,1.43,1.79,5.5
-480,Morgan Gibbs-White,Nott'm Forest,MID,available,100.0,100.0,,2026-10-16T17:30:09.546992Z,1215,14,4.98,3.29,8.0
+480,Morgan Gibbs-White,Nott'm Forest,MID,available,100.0,100.0,,2026-10-16T17:30:09.546992Z,1260,14,5.06,3.34,8.0
 487,Nicolás Domínguez,Nott'm Forest,MID,injured,0.0,0.0,Muscular injury - Expected back 30 Dec,2026-10-24T13:00:08.751863Z,74,1,0.00,0.01,4.7
 484,Omari Hutchinson,Nott'm Forest,MID,unavailable,0.0,0.0,Has joined AC Milan on loan for the rest of the season,2026-09-01T13:23:52.340206Z,0,0,0.00,0.00,5.4
-489,Ryan Yates,Nott'm Forest,MID,available,100.0,100.0,,2026-08-17T20:30:08.195072Z,351,5,0.65,0.05,4.3
-558,Xaver Schlager,Nott'm Forest,MID,available,100.0,100.0,,2026-11-15T17:00:06.045512Z,1109,13,0.49,1.06,4.9
+489,Ryan Yates,Nott'm Forest,MID,available,100.0,100.0,,2026-08-17T20:30:08.195072Z,367,5,0.65,0.05,4.3
+558,Xaver Schlager,Nott'm Forest,MID,available,100.0,100.0,,2026-11-15T17:00:06.045512Z,1154,13,0.49,1.06,4.9
 502,Andrew Robertson,Spurs,DEF,available,100.0,100.0,,2026-10-19T22:30:08.861525Z,872,10,0.27,2.30,4.3
 507,Ashley Phillips,Spurs,DEF,unavailable,0.0,0.0,Has joined Middlesbrough permanently,2026-08-18T14:13:08.474144Z,0,0,0.00,0.00,4.5
 508,Ben Davies,Spurs,DEF,available,,,,,22,0,0.04,0.00,3.9
@@ -652,30 +653,30 @@ player_id,name,team,position,status,chance_this_round,chance_next_round,news,new
 612,Dayann Méthalie,Sunderland,DEF,available,100.0,100.0,,2026-11-26T21:00:06.487816Z,108,1,0.03,0.01,4.5
 677,Jenson Jones,Sunderland,DEF,available,,,,,0,0,0.00,0.00,4.0
 537,Jenson Seelt,Sunderland,DEF,unavailable,0.0,0.0,Has joined Swansea City on loan for the rest of the season,2026-08-29T00:34:52.425076Z,0,0,0.00,0.00,4.5
-501,Kevin Danso,Sunderland,DEF,available,100.0,100.0,,2026-11-21T17:00:05.766153Z,601,8,0.30,0.22,5.0
+501,Kevin Danso,Sunderland,DEF,available,100.0,100.0,,2026-11-21T17:00:05.766153Z,646,8,0.30,0.24,5.0
 538,Leo Fuhr Hjelde,Sunderland,DEF,unavailable,0.0,0.0,Has joined KV Mechelen on loan for the rest of the season,2026-08-12T14:08:03.081789Z,0,0,0.00,0.00,4.0
-539,Luke O'Nien,Sunderland,DEF,available,,,,,772,9,0.33,0.28,3.9
-533,Nordi Mukiele,Sunderland,DEF,available,100.0,100.0,,2026-12-02T21:30:06.432169Z,1085,13,0.97,0.56,5.3
+539,Luke O'Nien,Sunderland,DEF,available,,,,,817,9,1.33,0.29,3.9
+533,Nordi Mukiele,Sunderland,DEF,available,100.0,100.0,,2026-12-02T21:30:06.432169Z,1130,13,1.08,0.88,5.3
 535,Omar Alderete,Sunderland,DEF,doubtful,75.0,75.0,Illness - 75% chance of playing,2026-11-30T18:00:06.452930Z,209,2,0.02,0.02,4.8
-536,Reinildo Mandava,Sunderland,DEF,available,75.0,100.0,,2026-12-11T07:30:06.365141Z,1197,14,0.03,0.39,4.4
-541,Thomas Meunier,Sunderland,DEF,suspended,0.0,0.0,Suspended until 20 Dec,2026-11-29T15:30:06.231871Z,635,9,0.49,0.66,4.4
-534,Trai Hume,Sunderland,DEF,available,,,,,1045,12,1.40,1.00,4.1
-552,Brian Brobbey,Sunderland,FWD,available,75.0,100.0,,2026-11-10T11:30:10.818854Z,619,8,4.21,0.13,5.6
+536,Reinildo Mandava,Sunderland,DEF,available,75.0,100.0,,2026-12-11T07:30:06.365141Z,1242,14,0.03,0.40,4.4
+541,Thomas Meunier,Sunderland,DEF,available,0.0,100.0,,2026-11-29T15:30:06.231871Z,635,9,0.49,0.66,4.4
+534,Trai Hume,Sunderland,DEF,available,,,,,1090,12,1.44,1.17,4.1
+552,Brian Brobbey,Sunderland,FWD,available,75.0,100.0,,2026-11-10T11:30:10.818854Z,664,8,4.21,0.14,5.6
 651,Juan Angulo,Sunderland,FWD,available,,,,,9,0,0.00,0.00,4.4
-553,Wilson Isidor,Sunderland,FWD,available,100.0,100.0,,2026-10-15T16:30:07.851112Z,629,6,3.70,0.23,5.3
+553,Wilson Isidor,Sunderland,FWD,doubtful,100.0,75.0,Hamstring injury - 75% chance of playing,2026-12-13T16:30:05.980255Z,629,6,3.72,0.23,5.3
 530,Anthony Patterson,Sunderland,GK,unavailable,0.0,0.0,Has joined Wrexham permanently,2026-08-12T14:08:03.064533Z,0,0,0.00,0.00,4.0
 531,Melker Ellborg,Sunderland,GK,available,,,,,0,0,0.00,0.00,4.4
-529,Robin Roefs,Sunderland,GK,available,,,,,1305,15,0.00,0.06,4.8
+529,Robin Roefs,Sunderland,GK,available,,,,,1350,15,0.00,0.06,4.8
 673,Alan Browne,Sunderland,MID,available,,,,,0,0,0.00,0.00,4.5
-549,Chemsdine Talbi,Sunderland,MID,doubtful,,75.0,Thigh injury - 75% chance of playing,2026-12-13T15:00:06.260755Z,501,6,0.54,0.49,5.2
-548,Chris Rigg,Sunderland,MID,available,,,,,475,6,0.42,0.25,4.7
+549,Chemsdine Talbi,Sunderland,MID,doubtful,,75.0,Hamstring injury - 75% chance of playing,2026-12-13T15:00:06.260755Z,501,6,0.54,0.49,5.2
+548,Chris Rigg,Sunderland,MID,available,,,,,520,6,0.42,0.25,4.7
 550,Djiamgone Jocelin Ta Bi,Sunderland,MID,available,,,,,25,0,0.00,0.03,4.9
 542,Enzo Le Fée,Sunderland,MID,injured,0.0,0.0,Knee injury - Unknown return date,2026-11-29T17:00:06.022267Z,1021,12,3.99,1.95,5.6
 544,Granit Xhaka,Sunderland,MID,injured,0.0,0.0,Calf injury - Unknown return date,2026-11-08T14:30:09.504002Z,813,10,0.15,1.82,5.2
-543,Habib Diarra,Sunderland,MID,available,75.0,100.0,,2026-11-01T08:30:09.264068Z,70,0,0.03,0.16,5.3
-613,Jules Ahoka,Sunderland,MID,available,,,,,516,5,0.41,0.24,4.4
-646,Malick Fofana,Sunderland,MID,available,,,,,150,0,0.42,0.03,5.3
-551,Nilson Angulo,Sunderland,MID,available,,,,,636,9,0.79,0.35,4.9
+543,Habib Diarra,Sunderland,MID,available,75.0,100.0,,2026-11-01T08:30:09.264068Z,83,0,0.07,0.17,5.3
+613,Jules Ahoka,Sunderland,MID,available,,,,,561,5,0.54,0.28,4.4
+646,Malick Fofana,Sunderland,MID,available,,,,,195,0,0.42,0.03,5.3
+551,Nilson Angulo,Sunderland,MID,available,,,,,667,9,0.79,0.36,4.9
 545,Noah Sadiki,Sunderland,MID,doubtful,75.0,75.0,Calf injury - 75% chance of playing,2026-12-10T21:30:06.667726Z,1195,14,0.59,0.53,4.8
 547,Romaine Mundle,Sunderland,MID,injured,0.0,0.0,Knee injury - Unknown return date,2026-09-09T14:00:08.462705Z,1,0,0.17,0.00,4.8
 546,Simon Adingra,Sunderland,MID,unavailable,0.0,0.0,Has joined Ajax on loan for the rest of the season,2026-08-20T14:00:08.416985Z,0,0,0.00,0.00,4.9
