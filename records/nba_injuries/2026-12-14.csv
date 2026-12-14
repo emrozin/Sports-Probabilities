@@ -1,6 +1,6 @@
 team,player_id,name,status,return_date,comment
+Atlanta Hawks,4701230,Jalen Johnson,Out,2026-12-26,"Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site reports."
 Atlanta Hawks,4397020,Luguentz Dort,Out,2026-12-14,Dort (shoulder) is listed as questionable for Monday's game against the Suns.
-Atlanta Hawks,4701230,Jalen Johnson,Out,2026-12-17,Johnson (ankle) won't play in Monday's game against the Suns.
 Atlanta Hawks,4712863,Mouhamed Gueye,Out,2027-01-07,"Gueye (foot) is continuing to progress in his on-court activities and will be re-evaluated in approximately three-to-four weeks, Kevin Chouinard of the Hawks' official site reports."
 Atlanta Hawks,4873201,Asa Newell,Out,2027-03-17,"Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, Brad Rowland of the Locked On Podcast Network reports."
 Atlanta Hawks,2490149,CJ McCollum,Out,2026-12-19,"McCollum (calf) will miss at least four weeks, per Brad Rowland of the Locked On Podcast Network."
@@ -15,16 +15,15 @@ Charlotte Hornets,5061575,Kon Knueppel,Out,2026-12-18,"Knueppel (hamstring) rema
 Chicago Bulls,5044385,Leonard Miller,Out,2026-12-16,Miller (illness) has been ruled out for Monday's game against the Heat.
 Chicago Bulls,5095151,Caleb Wilson,Out,2026-12-21,"Wilson (hand) has been dribbling, shooting and doing conditioning work for over a week, though he has yet to be cleared for contact or practice, K.C. Johnson of Chicago Sports Network reports."
 Cleveland Cavaliers,5106268,Nae'Qwan Tomlin,Out,2027-01-06,Tomlin (back) has been ruled out for Tuesday's game against the Spurs.
-Dallas Mavericks,4701208,Moussa Cisse,Day-To-Day,2026-12-14,Cisse (shoulder) has been upgraded to probable for Monday's game against the Bucks.
-Dallas Mavericks,6442,Kyrie Irving,Day-To-Day,2026-12-14,Irving (thumb) is doubtful for Monday's game against the Bucks.
+Dallas Mavericks,6442,Kyrie Irving,Out,2026-12-16,Irving (thumb) has been ruled out for Monday's game against Milwaukee.
 Dallas Mavericks,5279129,Sergio de Larrea,Out,2026-12-22,De Larrea (knee) has been ruled out for Monday's game against the Bucks.
 Dallas Mavericks,5105806,Jett Howard,Day-To-Day,2026-12-14,Howard (calf) is available for Saturday's game against the Spurs.
 Dallas Mavericks,4683688,Dereck Lively II,Out,2026-12-22,Lively (foot) has progressed to non-contact work in team practices and will be re-evaluated in approximately two weeks.
 Dallas Mavericks,5148538,Tarik Biberovic,Out,2026-12-22,Biberovic (heel) will remain on the inactive list for Wednesday's game against the Magic.
 Denver Nuggets,4592427,Spencer Jones,Out,2026-12-17,"Jones (thumb) is scheduled to visit a specialist next week, per Vic Lombardi of Altitude Sports."
+Detroit Pistons,4433621,Jalen Duren,Out,2026-12-16,Duren (hamstring/ankle) is listed as out for Monday's game versus Brooklyn.
 Detroit Pistons,2596112,Javonte Green,Out,2026-12-16,Green (adductor) has been ruled out for Monday's game against the Nets.
 Detroit Pistons,4278562,Paul Reed,Out,2026-12-16,Reed (ankle) has been ruled out for Monday's game against the Nets.
-Detroit Pistons,4433621,Jalen Duren,Out,2026-12-14,"Duren (hamstring, ankle) is doubtful for Monday's game against the Nets."
 Detroit Pistons,4432166,Cade Cunningham,Out,2026-12-27,"Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN."
 Detroit Pistons,2990962,Taurean Prince,Out,2026-12-27,"Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports."
 Golden State Warriors,3134903,Gary Payton II,Day-To-Day,2026-12-14,Payton is questionable for Monday's game against the Grizzlies due to left knee swelling.
@@ -73,7 +72,6 @@ Orlando Magic,4065654,Jonathan Isaac,Out,2026-12-16,Isaac (knee) has been ruled 
 Orlando Magic,4432573,Paolo Banchero,Out,2026-12-16,"Banchero (ankle) is ""progressing well"" in his recovery and has done some on-court work, though head coach Sean Sweeney said Friday that he's still without a timetable to return, Jason Beede of the Orlando Sentinel reports."
 Philadelphia 76ers,3917376,Jaylen Brown,Out,2026-12-17,"Brown (hamstring) is targeting Thursday's game against Dallas for his return to game action, Shams Charania of ESPN reports."
 Philadelphia 76ers,3059318,Joel Embiid,Day-To-Day,2026-12-14,"Embiid (hip) has been downgraded to probable for Monday's game against the Magic, Austin Krell of Vertical 76 reports."
-Philadelphia 76ers,4870562,Dominick Barlow,Day-To-Day,2026-12-14,Barlow (knee) is listed as probable for Monday's game against the Magic.
 Philadelphia 76ers,3912848,Dean Wade,Out,2026-12-17,Wade (hamstring) won't play in Monday's game against Orlando.
 Philadelphia 76ers,4871141,Ariel Hukporti,Out,2027-10-01,"Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN."
 Phoenix Suns,3913174,Luke Kennard,Out,2026-12-16,"Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports."
@@ -85,17 +83,16 @@ Portland Trail Blazers,4578893,Vit Krejci,Out,2027-01-12,"Krejci underwent surge
 Portland Trail Blazers,4914336,Shaedon Sharpe,Out,2027-03-02,"Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN."
 Sacramento Kings,4594327,Keegan Murray,Day-To-Day,2026-12-16,Murray (ankle) is listed as out for Sunday's game versus New Orleans.
 Sacramento Kings,3907387,Ben Simmons,Out,2027-10-01,"Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports."
-San Antonio Spurs,3064560,Luke Kornet,Out,2026-12-16,"Kornet (personal) is not listed on the injury report for Sunday's game against the Clippers, Paul Garcia of ProjectSpurs.com reports."
+San Antonio Spurs,5037871,Dylan Harper,Day-To-Day,2026-12-15,"Harper (ankle) is questionable for Tuesday's game versus Cleveland, Jared Weiss of The Athletic reports."
+San Antonio Spurs,3064560,Luke Kornet,Out,2026-12-16,"Kornet (personal) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports."
+San Antonio Spurs,5101845,Jayden Quaintance,Out,2027-01-01,"Quaintance (knee) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports."
 San Antonio Spurs,4066259,De'Aaron Fox,Out,2027-01-06,"Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports."
-San Antonio Spurs,5037871,Dylan Harper,Day-To-Day,2026-12-15,"Harper (ankle) has been ruled out for Sunday's game against the Clippers, Ohm Youngmisuk of ESPN.com reports."
 San Antonio Spurs,4395723,Keldon Johnson,Out,2027-01-01,"Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports."
-San Antonio Spurs,5101845,Jayden Quaintance,Out,2027-01-01,Quaintance (knee) has been ruled out for Friday's game against the Mavericks.
-Toronto Raptors,5093267,Collin Murray-Boyles,Day-To-Day,2026-12-14,"Murray-Boyles is questionable for Monday's game against the Hornets, Josh Lewenberg of TSN.ca reports."
+Toronto Raptors,5093267,Collin Murray-Boyles,Out,2026-12-16,"Murray-Boyles (leg) has been ruled out for Monday's game against the Hornets, Sam Perley of the Hornets' official site reports."
 Toronto Raptors,4395625,RJ Barrett,Out,2026-12-16,"Barrett (hamstring injury management) has been ruled out for Monday's game against the Hornets, Josh Lewenberg of TSN.ca reports."
 Toronto Raptors,4431684,Trayce Jackson-Davis,Out,2026-12-22,"Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports."
 Utah Jazz,4277961,Jaren Jackson Jr.,Out,2026-12-14,Jackson (knee) has been upgraded to questionable ahead of Monday's game against the Timberwolves.
 Utah Jazz,4432811,Josh Green,Out,2026-12-16,"Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports."
-Washington Wizards,5174563,Kyshawn George,Day-To-Day,2026-12-14,George (wrist) is listed as questionable for Monday's game against the Celtics.
 Washington Wizards,4997537,Tristan Vukcevic,Out,2026-12-16,Vukcevic (hip) has been ruled out for Thursday's game at Miami.
 Washington Wizards,4432907,Justin Champagnie,Out,2027-02-25,"Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic."
 Washington Wizards,4606840,Jamir Watkins,Out,2027-04-02,The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL.
