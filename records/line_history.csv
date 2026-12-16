@@ -22845,6 +22845,7 @@ CBB,2026-12-16,Arkansas State,South Alabama,2026-12-13 11:21,,,0.7157,
 CBB,2026-12-16,Arkansas State,South Alabama,2026-12-15 17:41,,,0.6838,
 CBB,2026-12-16,Arkansas State,South Alabama,2026-12-15 18:38,0.7061,,0.6838,
 CBB,2026-12-16,Arkansas State,South Alabama,2026-12-16 10:11,0.7195,,0.685,
+CBB,2026-12-16,Arkansas State,South Alabama,2026-12-16 18:08,0.7427,,0.685,
 CBB,2026-12-16,Arkansas State,South Alabama,open,0.7061,,,
 CBB,2026-12-16,Ball State,Ohio,2026-12-08 10:21,,,0.5097,
 CBB,2026-12-16,Ball State,Ohio,2026-12-09 10:10,,,0.4843,
@@ -22867,6 +22868,7 @@ CBB,2026-12-16,Bowling Green,Miami (OH),2026-12-08 10:21,,,0.5246,
 CBB,2026-12-16,Bowling Green,Miami (OH),2026-12-13 11:21,,,0.5623,
 CBB,2026-12-16,Bowling Green,Miami (OH),2026-12-15 17:41,,,0.4733,
 CBB,2026-12-16,Bowling Green,Miami (OH),2026-12-15 18:38,0.4548,,0.4733,
+CBB,2026-12-16,Bowling Green,Miami (OH),2026-12-16 18:08,0.4637,,0.4727,
 CBB,2026-12-16,Bowling Green,Miami (OH),open,0.4548,,,
 CBB,2026-12-16,Buffalo,Akron,2026-12-08 10:21,,,0.3996,
 CBB,2026-12-16,Buffalo,Akron,2026-12-10 10:15,,,0.3926,
@@ -22875,6 +22877,7 @@ CBB,2026-12-16,Buffalo,Akron,2026-12-14 10:10,,,0.4545,
 CBB,2026-12-16,Buffalo,Akron,2026-12-15 17:41,,,0.3396,
 CBB,2026-12-16,Buffalo,Akron,2026-12-15 18:38,0.3932,,0.3396,
 CBB,2026-12-16,Buffalo,Akron,2026-12-16 10:11,0.3826,,0.3447,
+CBB,2026-12-16,Buffalo,Akron,2026-12-16 18:08,0.3749,,0.3447,
 CBB,2026-12-16,Buffalo,Akron,open,0.3932,,,
 CBB,2026-12-16,Butler,South Carolina Upstate,2026-12-08 10:21,,,0.9842,
 CBB,2026-12-16,Butler,South Carolina Upstate,2026-12-13 11:21,,,0.9726,
@@ -22905,6 +22908,7 @@ CBB,2026-12-16,Elon,Longwood,2026-12-13 11:21,,,0.6714,
 CBB,2026-12-16,Elon,Longwood,2026-12-14 10:10,,,0.6743,
 CBB,2026-12-16,Elon,Longwood,2026-12-15 17:41,,,0.6247,
 CBB,2026-12-16,Elon,Longwood,2026-12-16 10:11,0.5768,,0.6255,
+CBB,2026-12-16,Elon,Longwood,2026-12-16 18:08,0.6596,,0.6255,
 CBB,2026-12-16,Elon,Longwood,open,0.6664,,,
 CBB,2026-12-16,Florida State,Jacksonville,2026-12-08 10:21,,,0.9868,
 CBB,2026-12-16,Florida State,Jacksonville,2026-12-10 10:15,,,0.9831,
@@ -22937,6 +22941,7 @@ CBB,2026-12-16,Louisiana,UL Monroe,2026-12-08 10:21,,,0.6819,
 CBB,2026-12-16,Louisiana,UL Monroe,2026-12-13 11:21,,,0.8238,
 CBB,2026-12-16,Louisiana,UL Monroe,2026-12-15 17:41,,,0.8075,
 CBB,2026-12-16,Louisiana,UL Monroe,2026-12-16 10:11,0.7944,,0.8074,
+CBB,2026-12-16,Louisiana,UL Monroe,2026-12-16 18:08,0.8059,,0.8074,
 CBB,2026-12-16,Louisiana,UL Monroe,open,0.7764,,,
 CBB,2026-12-16,Louisville,Long Island University,2026-12-08 10:21,,,0.9948,
 CBB,2026-12-16,Louisville,Long Island University,2026-12-13 11:21,,,0.9911,
@@ -22949,11 +22954,13 @@ CBB,2026-12-16,Marshall,Old Dominion,2026-12-15 18:38,0.553,,0.5614,
 CBB,2026-12-16,Marshall,Old Dominion,2026-12-16 10:11,0.5594,,0.5677,
 CBB,2026-12-16,Marshall,Old Dominion,open,0.553,,,
 CBB,2026-12-16,Miami,Alcorn State,2026-12-08 10:21,,,1.0,
+CBB,2026-12-16,Miami,Alcorn State,2026-12-16 18:08,,,1.0,
 CBB,2026-12-16,Minnesota,Texas Southern,2026-12-08 10:21,,,0.9975,
 CBB,2026-12-16,North Florida,Charleston Southern,2026-12-08 10:21,,,0.4855,
 CBB,2026-12-16,North Florida,Charleston Southern,2026-12-13 11:21,,,0.515,
 CBB,2026-12-16,North Florida,Charleston Southern,2026-12-15 17:41,,,0.4372,
 CBB,2026-12-16,North Florida,Charleston Southern,2026-12-16 10:11,0.5966,,0.4325,
+CBB,2026-12-16,North Florida,Charleston Southern,2026-12-16 18:08,0.5511,,0.4325,
 CBB,2026-12-16,North Florida,Charleston Southern,open,0.5966,,,
 CBB,2026-12-16,North Texas,Winthrop,2026-12-08 10:21,,,0.8801,
 CBB,2026-12-16,North Texas,Winthrop,2026-12-09 10:10,,,0.8645,
@@ -22961,20 +22968,24 @@ CBB,2026-12-16,North Texas,Winthrop,2026-12-13 11:21,,,0.8869,
 CBB,2026-12-16,North Texas,Winthrop,2026-12-14 10:10,,,0.8827,
 CBB,2026-12-16,North Texas,Winthrop,2026-12-15 17:41,,,0.8848,
 CBB,2026-12-16,North Texas,Winthrop,2026-12-16 10:11,0.8777,,0.8729,
+CBB,2026-12-16,North Texas,Winthrop,2026-12-16 18:08,0.8887,,0.8729,
 CBB,2026-12-16,North Texas,Winthrop,open,0.8959,,,
 CBB,2026-12-16,Northwestern,Mercyhurst,2026-12-08 10:21,,,0.9388,
 CBB,2026-12-16,Northwestern,Mercyhurst,2026-12-10 10:15,,,0.9358,
 CBB,2026-12-16,Northwestern,Mercyhurst,2026-12-13 11:21,,,0.9493,
 CBB,2026-12-16,Northwestern,Mercyhurst,2026-12-15 17:41,,,0.9525,
 CBB,2026-12-16,Northwestern,Mercyhurst,2026-12-16 10:11,0.9164,,0.9535,
+CBB,2026-12-16,Northwestern,Mercyhurst,2026-12-16 18:08,0.9085,,0.9535,
 CBB,2026-12-16,Northwestern,Mercyhurst,open,0.9102,,,
 CBB,2026-12-16,Oklahoma State,Oral Roberts,2026-12-08 10:21,,,0.984,
 CBB,2026-12-16,Oklahoma State,Oral Roberts,2026-12-15 18:38,0.9638,,0.9846,
 CBB,2026-12-16,Oklahoma State,Oral Roberts,2026-12-16 10:11,,,0.9849,
+CBB,2026-12-16,Oklahoma State,Oral Roberts,2026-12-16 18:08,0.9576,,0.9849,
 CBB,2026-12-16,Oklahoma State,Oral Roberts,open,0.9638,,,
 CBB,2026-12-16,Oregon,Southern,2026-12-08 10:21,,,0.9836,
 CBB,2026-12-16,Oregon,Southern,2026-12-10 10:15,,,0.9764,
 CBB,2026-12-16,Oregon,Southern,2026-12-16 10:11,0.9794,,0.9748,
+CBB,2026-12-16,Oregon,Southern,2026-12-16 18:08,0.9703,,0.9748,
 CBB,2026-12-16,Oregon,Southern,open,0.972,,,
 CBB,2026-12-16,Penn State,UT Martin,2026-12-08 10:21,,,0.8344,
 CBB,2026-12-16,Penn State,UT Martin,2026-12-09 10:10,,,0.8042,
@@ -22983,6 +22994,7 @@ CBB,2026-12-16,Penn State,UT Martin,2026-12-13 11:21,,,0.7475,
 CBB,2026-12-16,Penn State,UT Martin,2026-12-15 17:41,,,0.6571,
 CBB,2026-12-16,Penn State,UT Martin,2026-12-15 18:38,0.7439,,0.6571,
 CBB,2026-12-16,Penn State,UT Martin,2026-12-16 10:11,0.7707,,0.6936,
+CBB,2026-12-16,Penn State,UT Martin,2026-12-16 18:08,0.7849,,0.6936,
 CBB,2026-12-16,Penn State,UT Martin,open,0.7439,,,
 CBB,2026-12-16,Queens University,UNC Asheville,2026-12-08 10:21,,,0.7096,
 CBB,2026-12-16,Queens University,UNC Asheville,2026-12-09 10:10,,,0.7263,
@@ -22991,6 +23003,7 @@ CBB,2026-12-16,Queens University,UNC Asheville,2026-12-11 10:10,,,0.7112,
 CBB,2026-12-16,Queens University,UNC Asheville,2026-12-13 11:21,,,0.7243,
 CBB,2026-12-16,Queens University,UNC Asheville,2026-12-15 17:41,,,0.7142,
 CBB,2026-12-16,Queens University,UNC Asheville,2026-12-16 10:11,0.7825,,0.7176,
+CBB,2026-12-16,Queens University,UNC Asheville,2026-12-16 18:08,0.7605,,0.7176,
 CBB,2026-12-16,Queens University,UNC Asheville,open,0.7733,,,
 CBB,2026-12-16,Rutgers,Saint Peter's,2026-12-08 10:21,,,0.9724,
 CBB,2026-12-16,Rutgers,Saint Peter's,2026-12-10 10:15,,,0.9667,
@@ -23011,36 +23024,43 @@ CBB,2026-12-16,South Florida,Alabama,2026-12-13 11:21,,,0.4108,
 CBB,2026-12-16,South Florida,Alabama,2026-12-15 17:41,,,0.3702,
 CBB,2026-12-16,South Florida,Alabama,2026-12-15 18:38,0.2594,,0.3702,
 CBB,2026-12-16,South Florida,Alabama,2026-12-16 10:11,0.2554,,0.3691,
+CBB,2026-12-16,South Florida,Alabama,2026-12-16 18:08,0.2532,,0.3691,
 CBB,2026-12-16,South Florida,Alabama,open,0.2594,,,
 CBB,2026-12-16,Southern Indiana,Bellarmine,2026-12-08 10:21,,,0.4995,
 CBB,2026-12-16,Southern Indiana,Bellarmine,2026-12-11 10:10,,,0.505,
 CBB,2026-12-16,Southern Indiana,Bellarmine,2026-12-13 11:21,,,0.5153,
 CBB,2026-12-16,Southern Indiana,Bellarmine,2026-12-15 17:41,,,0.4484,
 CBB,2026-12-16,Southern Indiana,Bellarmine,2026-12-16 10:11,0.4425,,0.4504,
+CBB,2026-12-16,Southern Indiana,Bellarmine,2026-12-16 18:08,0.4509,,0.4504,
 CBB,2026-12-16,Southern Indiana,Bellarmine,open,0.4326,,,
 CBB,2026-12-16,St. Bonaventure,UAlbany,2026-12-08 10:21,,,0.977,
 CBB,2026-12-16,St. Bonaventure,UAlbany,2026-12-09 10:10,,,0.9836,
 CBB,2026-12-16,St. Bonaventure,UAlbany,2026-12-13 11:21,,,0.977,
 CBB,2026-12-16,St. Bonaventure,UAlbany,2026-12-15 17:41,,,0.9811,
 CBB,2026-12-16,St. Bonaventure,UAlbany,2026-12-16 10:11,0.9434,,0.9807,
+CBB,2026-12-16,St. Bonaventure,UAlbany,2026-12-16 18:08,0.9305,,0.9807,
 CBB,2026-12-16,St. Bonaventure,UAlbany,open,0.9434,,,
 CBB,2026-12-16,Syracuse,Canisius,2026-12-08 10:21,,,0.9893,
 CBB,2026-12-16,Syracuse,Canisius,2026-12-13 11:21,,,0.9945,
 CBB,2026-12-16,Syracuse,Canisius,2026-12-15 17:41,,,0.9977,
+CBB,2026-12-16,Syracuse,Canisius,2026-12-16 18:08,,,0.9977,
 CBB,2026-12-16,Temple,Dartmouth,2026-12-08 10:21,,,0.7119,
 CBB,2026-12-16,Temple,Dartmouth,2026-12-09 10:10,,,0.7144,
 CBB,2026-12-16,Temple,Dartmouth,2026-12-10 10:15,,,0.7891,
 CBB,2026-12-16,Temple,Dartmouth,2026-12-13 11:21,,,0.7864,
 CBB,2026-12-16,Temple,Dartmouth,2026-12-15 17:41,,,0.8234,
 CBB,2026-12-16,Temple,Dartmouth,2026-12-16 10:11,0.8175,,0.8181,
+CBB,2026-12-16,Temple,Dartmouth,2026-12-16 18:08,0.8231,,0.8181,
 CBB,2026-12-16,Temple,Dartmouth,open,0.7918,,,
 CBB,2026-12-16,Tennessee,Morehead State,2026-12-08 10:21,,,0.9961,
+CBB,2026-12-16,Tennessee,Morehead State,2026-12-16 18:08,,,0.9964,
 CBB,2026-12-16,Texas,Memphis,2026-12-08 10:21,,,0.9174,
 CBB,2026-12-16,Texas,Memphis,2026-12-09 10:10,,,0.9222,
 CBB,2026-12-16,Texas,Memphis,2026-12-12 10:48,,,0.9267,
 CBB,2026-12-16,Texas,Memphis,2026-12-13 11:21,,,0.9328,
 CBB,2026-12-16,Texas,Memphis,2026-12-15 17:41,,,0.9095,
 CBB,2026-12-16,Texas,Memphis,2026-12-16 10:11,0.9021,,0.91,
+CBB,2026-12-16,Texas,Memphis,2026-12-16 18:08,0.9049,,0.91,
 CBB,2026-12-16,Texas,Memphis,open,0.897,,,
 CBB,2026-12-16,Texas State,San Francisco,2026-12-08 10:21,,,0.911,
 CBB,2026-12-16,Texas State,San Francisco,2026-12-09 10:10,,,0.8858,
@@ -23051,12 +23071,14 @@ CBB,2026-12-16,Texas State,San Francisco,2026-12-14 10:10,,,0.8715,
 CBB,2026-12-16,Texas State,San Francisco,2026-12-15 17:41,,,0.8252,
 CBB,2026-12-16,Texas State,San Francisco,2026-12-15 18:38,0.7819,,0.8252,
 CBB,2026-12-16,Texas State,San Francisco,2026-12-16 10:11,0.778,,0.8246,
+CBB,2026-12-16,Texas State,San Francisco,2026-12-16 18:08,0.7689,,0.8246,
 CBB,2026-12-16,Texas State,San Francisco,open,0.7819,,,
 CBB,2026-12-16,Toledo,Oakland,2026-12-08 10:21,,,0.7944,
 CBB,2026-12-16,Toledo,Oakland,2026-12-10 10:15,,,0.8089,
 CBB,2026-12-16,Toledo,Oakland,2026-12-13 11:21,,,0.8023,
 CBB,2026-12-16,Toledo,Oakland,2026-12-15 17:41,,,0.7977,
 CBB,2026-12-16,Toledo,Oakland,2026-12-16 10:11,0.6753,,0.801,
+CBB,2026-12-16,Toledo,Oakland,2026-12-16 18:08,0.6818,,0.801,
 CBB,2026-12-16,Toledo,Oakland,open,0.6871,,,
 CBB,2026-12-16,Troy,Louisiana Tech,2026-12-08 10:21,,,0.5573,
 CBB,2026-12-16,Troy,Louisiana Tech,2026-12-10 10:15,,,0.6127,
@@ -23064,11 +23086,13 @@ CBB,2026-12-16,Troy,Louisiana Tech,2026-12-13 11:21,,,0.544,
 CBB,2026-12-16,Troy,Louisiana Tech,2026-12-14 10:10,,,0.5386,
 CBB,2026-12-16,Troy,Louisiana Tech,2026-12-15 17:41,,,0.516,
 CBB,2026-12-16,Troy,Louisiana Tech,2026-12-16 10:11,0.4191,,0.5156,
+CBB,2026-12-16,Troy,Louisiana Tech,2026-12-16 18:08,0.4055,,0.5156,
 CBB,2026-12-16,Troy,Louisiana Tech,open,0.4752,,,
 CBB,2026-12-16,UCF,Florida International,2026-12-08 10:21,,,0.9318,
 CBB,2026-12-16,UCF,Florida International,2026-12-13 11:21,,,0.9417,
 CBB,2026-12-16,UCF,Florida International,2026-12-15 17:41,,,0.9471,
 CBB,2026-12-16,UCF,Florida International,2026-12-16 10:11,0.9275,,0.9481,
+CBB,2026-12-16,UCF,Florida International,2026-12-16 18:08,0.924,,0.9481,
 CBB,2026-12-16,UCF,Florida International,open,0.9275,,,
 CBB,2026-12-16,Utah,Portland,2026-12-08 10:21,,,0.7916,
 CBB,2026-12-16,Utah,Portland,2026-12-10 10:15,,,0.7691,
@@ -23086,6 +23110,7 @@ CBB,2026-12-16,West Florida,Alabama State,open,0.6274,,,
 CBB,2026-12-16,West Virginia,Northern Arizona,2026-12-08 10:21,,,0.9908,
 CBB,2026-12-16,West Virginia,Northern Arizona,2026-12-10 10:15,,,0.9941,
 CBB,2026-12-16,West Virginia,Northern Arizona,2026-12-15 17:41,,,0.9976,
+CBB,2026-12-16,West Virginia,Northern Arizona,2026-12-16 18:08,0.9703,,0.9981,
 CBB,2026-12-16,West Virginia,Northern Arizona,open,0.979,,,
 CBB,2026-12-16,Western Kentucky,Lipscomb,2026-12-08 10:21,,,0.8394,
 CBB,2026-12-16,Western Kentucky,Lipscomb,2026-12-13 11:21,,,0.8598,
@@ -23098,6 +23123,7 @@ CBB,2026-12-16,Wright State,Stetson,2026-12-08 10:21,,,0.9208,
 CBB,2026-12-16,Wright State,Stetson,2026-12-10 10:15,,,0.9328,
 CBB,2026-12-16,Wright State,Stetson,2026-12-15 17:41,,,0.9213,
 CBB,2026-12-16,Wright State,Stetson,2026-12-16 10:11,0.9275,,0.9466,
+CBB,2026-12-16,Wright State,Stetson,2026-12-16 18:08,0.9229,,0.9466,
 CBB,2026-12-16,Wright State,Stetson,open,0.9275,,,
 CFB,2026-12-16,Fresno State,South Alabama,2026-12-08 10:21,0.6575,,0.7042,
 CFB,2026-12-16,Fresno State,South Alabama,2026-12-10 18:21,0.6447,,0.7041,
@@ -23106,6 +23132,7 @@ CFB,2026-12-16,Fresno State,South Alabama,2026-12-13 17:40,0.6225,,0.7056,
 CFB,2026-12-16,Fresno State,South Alabama,2026-12-14 17:40,0.6309,,0.7056,
 CFB,2026-12-16,Fresno State,South Alabama,2026-12-15 17:41,0.6164,,0.7055,
 CFB,2026-12-16,Fresno State,South Alabama,2026-12-16 10:11,0.6225,,0.7055,
+CFB,2026-12-16,Fresno State,South Alabama,2026-12-16 18:08,0.583,,0.7055,
 CFB,2026-12-16,Fresno State,South Alabama,open,0.6636,,,
 NBA,2026-12-16,Boston Celtics,Washington Wizards,2026-12-08 10:21,,,0.8926,
 NBA,2026-12-16,Boston Celtics,Washington Wizards,2026-12-09 10:10,,,0.8982,
@@ -23126,6 +23153,7 @@ NBA,2026-12-16,Brooklyn Nets,Dallas Mavericks,2026-12-14 17:40,,,0.1642,
 NBA,2026-12-16,Brooklyn Nets,Dallas Mavericks,2026-12-14 18:37,,,0.3422,
 NBA,2026-12-16,Brooklyn Nets,Dallas Mavericks,2026-12-15 17:41,,,0.2628,
 NBA,2026-12-16,Brooklyn Nets,Dallas Mavericks,2026-12-16 10:11,0.4088,,0.2632,
+NBA,2026-12-16,Brooklyn Nets,Dallas Mavericks,2026-12-16 18:08,0.3704,,0.2632,
 NBA,2026-12-16,Brooklyn Nets,Dallas Mavericks,open,0.421,,,
 NBA,2026-12-16,Charlotte Hornets,LA Clippers,2026-12-08 10:21,,,0.4934,
 NBA,2026-12-16,Charlotte Hornets,LA Clippers,2026-12-11 10:10,,,0.5007,
@@ -23133,6 +23161,7 @@ NBA,2026-12-16,Charlotte Hornets,LA Clippers,2026-12-13 11:21,,,0.5048,
 NBA,2026-12-16,Charlotte Hornets,LA Clippers,2026-12-14 10:10,,,0.4983,
 NBA,2026-12-16,Charlotte Hornets,LA Clippers,2026-12-15 17:41,0.5617,,0.5068,
 NBA,2026-12-16,Charlotte Hornets,LA Clippers,2026-12-16 10:11,0.5912,,0.5073,
+NBA,2026-12-16,Charlotte Hornets,LA Clippers,2026-12-16 18:08,0.5986,,0.5073,
 NBA,2026-12-16,Charlotte Hornets,LA Clippers,open,0.5591,,,
 NBA,2026-12-16,Chicago Bulls,Utah Jazz,2026-12-08 10:21,,,0.5411,
 NBA,2026-12-16,Chicago Bulls,Utah Jazz,2026-12-09 17:40,,,0.6143,
@@ -23144,6 +23173,7 @@ NBA,2026-12-16,Chicago Bulls,Utah Jazz,2026-12-14 10:10,,,0.5135,
 NBA,2026-12-16,Chicago Bulls,Utah Jazz,2026-12-14 17:40,,,0.5749,
 NBA,2026-12-16,Chicago Bulls,Utah Jazz,2026-12-15 17:41,,,0.5771,
 NBA,2026-12-16,Chicago Bulls,Utah Jazz,2026-12-16 10:11,0.5066,,0.5762,
+NBA,2026-12-16,Chicago Bulls,Utah Jazz,2026-12-16 18:08,0.4978,,0.5762,
 NBA,2026-12-16,Chicago Bulls,Utah Jazz,open,0.5154,,,
 NBA,2026-12-16,Detroit Pistons,Phoenix Suns,2026-12-08 10:21,,,0.7649,
 NBA,2026-12-16,Detroit Pistons,Phoenix Suns,2026-12-09 17:40,,,0.7559,
@@ -23174,6 +23204,7 @@ NBA,2026-12-16,Indiana Pacers,Golden State Warriors,2026-12-14 10:10,,,0.4914,
 NBA,2026-12-16,Indiana Pacers,Golden State Warriors,2026-12-14 17:40,,,0.6022,
 NBA,2026-12-16,Indiana Pacers,Golden State Warriors,2026-12-15 17:41,,,0.5856,
 NBA,2026-12-16,Indiana Pacers,Golden State Warriors,2026-12-16 10:11,0.5912,,0.5865,
+NBA,2026-12-16,Indiana Pacers,Golden State Warriors,2026-12-16 18:08,0.6851,,0.5865,
 NBA,2026-12-16,Indiana Pacers,Golden State Warriors,open,0.5122,,,
 NBA,2026-12-16,Memphis Grizzlies,Miami Heat,2026-12-08 10:21,,,0.6517,
 NBA,2026-12-16,Memphis Grizzlies,Miami Heat,2026-12-08 18:37,,,0.6008,
@@ -23187,6 +23218,7 @@ NBA,2026-12-16,Memphis Grizzlies,Miami Heat,2026-12-13 17:40,,,0.5399,
 NBA,2026-12-16,Memphis Grizzlies,Miami Heat,2026-12-15 17:41,0.4654,,0.5548,
 NBA,2026-12-16,Memphis Grizzlies,Miami Heat,2026-12-15 18:38,0.4613,,0.5548,
 NBA,2026-12-16,Memphis Grizzlies,Miami Heat,2026-12-16 10:11,0.4573,,0.5558,
+NBA,2026-12-16,Memphis Grizzlies,Miami Heat,2026-12-16 18:08,0.4846,,0.5558,
 NBA,2026-12-16,Memphis Grizzlies,Miami Heat,open,0.4654,,,
 NBA,2026-12-16,Minnesota Timberwolves,Los Angeles Lakers,2026-12-08 10:21,,,0.5775,
 NBA,2026-12-16,Minnesota Timberwolves,Los Angeles Lakers,2026-12-10 10:15,,,0.6356,
@@ -23197,6 +23229,7 @@ NBA,2026-12-16,Minnesota Timberwolves,Los Angeles Lakers,2026-12-14 10:10,,,0.62
 NBA,2026-12-16,Minnesota Timberwolves,Los Angeles Lakers,2026-12-14 17:40,,,0.6639,
 NBA,2026-12-16,Minnesota Timberwolves,Los Angeles Lakers,2026-12-15 17:41,,,0.6441,
 NBA,2026-12-16,Minnesota Timberwolves,Los Angeles Lakers,2026-12-16 10:11,0.5714,,0.6438,
+NBA,2026-12-16,Minnesota Timberwolves,Los Angeles Lakers,2026-12-16 18:08,0.5824,,0.6438,
 NBA,2026-12-16,Minnesota Timberwolves,Los Angeles Lakers,open,0.5378,,,
 NBA,2026-12-16,New Orleans Pelicans,New York Knicks,2026-12-08 10:21,,,0.2761,
 NBA,2026-12-16,New Orleans Pelicans,New York Knicks,2026-12-10 18:21,,,0.2736,
@@ -23206,6 +23239,7 @@ NBA,2026-12-16,New Orleans Pelicans,New York Knicks,2026-12-14 10:10,,,0.3061,
 NBA,2026-12-16,New Orleans Pelicans,New York Knicks,2026-12-15 17:41,,,0.293,
 NBA,2026-12-16,New Orleans Pelicans,New York Knicks,2026-12-15 18:38,,,0.3046,
 NBA,2026-12-16,New Orleans Pelicans,New York Knicks,2026-12-16 10:11,0.321,,0.3037,
+NBA,2026-12-16,New Orleans Pelicans,New York Knicks,2026-12-16 18:08,0.3108,,0.3037,
 NBA,2026-12-16,New Orleans Pelicans,New York Knicks,open,0.3212,,,
 NBA,2026-12-16,Oklahoma City Thunder,Sacramento Kings,2026-12-08 10:21,,,0.9233,
 NBA,2026-12-16,Oklahoma City Thunder,Sacramento Kings,2026-12-11 10:10,,,0.9186,
@@ -23224,6 +23258,7 @@ NBA,2026-12-16,Orlando Magic,Cleveland Cavaliers,2026-12-13 17:40,,,0.6821,
 NBA,2026-12-16,Orlando Magic,Cleveland Cavaliers,2026-12-14 10:10,,,0.679,
 NBA,2026-12-16,Orlando Magic,Cleveland Cavaliers,2026-12-15 17:41,,,0.7244,
 NBA,2026-12-16,Orlando Magic,Cleveland Cavaliers,2026-12-16 10:11,0.6068,,0.7223,
+NBA,2026-12-16,Orlando Magic,Cleveland Cavaliers,2026-12-16 18:08,0.5534,,0.7223,
 NBA,2026-12-16,Orlando Magic,Cleveland Cavaliers,open,0.5918,,,
 NBA,2026-12-16,Toronto Raptors,San Antonio Spurs,2026-12-08 10:21,,,0.3055,
 NBA,2026-12-16,Toronto Raptors,San Antonio Spurs,2026-12-08 18:37,,,0.3164,
@@ -23240,6 +23275,7 @@ NBA,2026-12-16,Toronto Raptors,San Antonio Spurs,2026-12-14 18:37,,,0.4368,
 NBA,2026-12-16,Toronto Raptors,San Antonio Spurs,2026-12-15 17:41,,,0.3803,
 NBA,2026-12-16,Toronto Raptors,San Antonio Spurs,2026-12-15 18:38,,,0.4487,
 NBA,2026-12-16,Toronto Raptors,San Antonio Spurs,2026-12-16 10:11,0.511,,0.451,
+NBA,2026-12-16,Toronto Raptors,San Antonio Spurs,2026-12-16 18:08,0.6082,,0.451,
 NBA,2026-12-16,Toronto Raptors,San Antonio Spurs,open,0.4705,,,
 CBB,2026-12-17,Duke,Grambling,2026-12-09 10:10,,,0.9981,
 CBB,2026-12-17,Houston Christian,Nicholls,2026-12-09 10:10,,,0.7316,
@@ -23335,12 +23371,14 @@ UECL,2026-12-17,AS Monaco,Lincoln Red Imps,2026-12-09 10:10,,,0.9417,0.0418
 UECL,2026-12-17,AS Monaco,Lincoln Red Imps,2026-12-11 10:10,,,0.9685,0.0236
 UECL,2026-12-17,AS Monaco,Lincoln Red Imps,2026-12-14 10:10,0.905,0.0588,0.9681,0.0238
 UECL,2026-12-17,AS Monaco,Lincoln Red Imps,2026-12-14 17:40,0.9189,0.0503,0.9681,0.0238
+UECL,2026-12-17,AS Monaco,Lincoln Red Imps,2026-12-16 18:08,0.9108,0.0563,0.968,0.0238
 UECL,2026-12-17,Ajax Amsterdam,Getafe,2026-12-09 10:10,,,0.5425,0.2479
 UECL,2026-12-17,Ajax Amsterdam,Getafe,2026-12-10 10:15,,,0.5396,0.2487
 UECL,2026-12-17,Ajax Amsterdam,Getafe,2026-12-11 10:10,,,0.5012,0.2536
 UECL,2026-12-17,Ajax Amsterdam,Getafe,2026-12-14 10:10,0.6185,0.2098,0.508,0.2527
 UECL,2026-12-17,Ajax Amsterdam,Getafe,2026-12-14 17:40,0.6592,0.1943,0.508,0.2527
 UECL,2026-12-17,Ajax Amsterdam,Getafe,2026-12-15 10:26,0.6533,0.1994,0.5078,0.2527
+UECL,2026-12-17,Ajax Amsterdam,Getafe,2026-12-16 18:08,0.6592,0.1943,0.5082,0.2526
 UECL,2026-12-17,Atalanta,Mjällby AIF,2026-12-09 10:10,,,0.8016,0.1324
 UECL,2026-12-17,Atalanta,Mjällby AIF,2026-12-11 10:10,,,0.8368,0.1125
 UECL,2026-12-17,Atalanta,Mjällby AIF,2026-12-14 10:10,0.7865,0.1348,0.8359,0.1132
@@ -23387,6 +23425,7 @@ UECL,2026-12-17,Inter D'Escaldes,AGF,2026-12-14 10:10,0.1713,0.2005,0.1814,0.214
 UECL,2026-12-17,Inter D'Escaldes,AGF,2026-12-14 17:40,0.1734,0.2074,0.1814,0.2142
 UECL,2026-12-17,Inter D'Escaldes,AGF,2026-12-15 10:26,0.1914,0.2127,0.1816,0.2143
 UECL,2026-12-17,Inter D'Escaldes,AGF,2026-12-16 10:11,0.1732,0.2027,0.1815,0.2143
+UECL,2026-12-17,Inter D'Escaldes,AGF,2026-12-16 18:08,0.1667,0.1997,0.1815,0.2143
 UECL,2026-12-17,Jablonec,Iberia 1999,2026-12-09 10:10,,,0.6481,0.2407
 UECL,2026-12-17,Jablonec,Iberia 1999,2026-12-11 10:10,,,0.5819,0.2812
 UECL,2026-12-17,Jablonec,Iberia 1999,2026-12-13 11:21,,,0.5798,0.2817
@@ -23401,6 +23440,7 @@ UECL,2026-12-17,Kauno Zalgiris,SC Freiburg,2026-12-09 10:10,,,0.0956,0.157
 UECL,2026-12-17,Kauno Zalgiris,SC Freiburg,2026-12-11 10:10,,,0.0717,0.1307
 UECL,2026-12-17,Kauno Zalgiris,SC Freiburg,2026-12-14 10:10,0.105,0.1644,0.0705,0.129
 UECL,2026-12-17,Kauno Zalgiris,SC Freiburg,2026-12-14 17:40,0.087,0.1473,0.0705,0.129
+UECL,2026-12-17,Kauno Zalgiris,SC Freiburg,2026-12-16 18:08,0.079,0.1458,0.0706,0.1291
 UECL,2026-12-17,Pafos,Heart of Midlothian,2026-12-09 10:10,,,0.5155,0.2476
 UECL,2026-12-17,Pafos,Heart of Midlothian,2026-12-11 10:10,,,0.4784,0.2649
 UECL,2026-12-17,Pafos,Heart of Midlothian,2026-12-14 10:10,0.4302,0.249,0.4764,0.2654
@@ -23410,6 +23450,7 @@ UECL,2026-12-17,Panathinaikos,Brighton & Hove Albion,2026-12-11 10:10,,,0.1828,0
 UECL,2026-12-17,Panathinaikos,Brighton & Hove Albion,2026-12-14 10:10,0.2302,0.2551,0.1847,0.2203
 UECL,2026-12-17,Panathinaikos,Brighton & Hove Albion,2026-12-14 17:40,0.231,0.2525,0.1847,0.2203
 UECL,2026-12-17,Panathinaikos,Brighton & Hove Albion,2026-12-16 10:11,0.2267,0.2539,0.1846,0.2203
+UECL,2026-12-17,Panathinaikos,Brighton & Hove Albion,2026-12-16 18:08,0.2333,0.2551,0.1846,0.2203
 UECL,2026-12-17,Red Star Belgrade,Trabzonspor,2026-12-09 10:10,,,0.4323,0.2481
 UECL,2026-12-17,Red Star Belgrade,Trabzonspor,2026-12-11 10:10,,,0.415,0.2558
 UECL,2026-12-17,Red Star Belgrade,Trabzonspor,2026-12-14 10:10,0.4003,0.2577,0.4174,0.2561
@@ -23419,6 +23460,7 @@ UECL,2026-12-17,Universitatea Craiova,F.C. København,2026-12-11 10:10,,,0.39,0.
 UECL,2026-12-17,Universitatea Craiova,F.C. København,2026-12-14 10:10,0.3773,0.2858,0.3888,0.2479
 UECL,2026-12-17,Universitatea Craiova,F.C. København,2026-12-14 17:40,0.382,0.2768,0.3888,0.2479
 UECL,2026-12-17,Universitatea Craiova,F.C. København,2026-12-15 10:26,0.3891,0.2763,0.3888,0.2479
+UECL,2026-12-17,Universitatea Craiova,F.C. København,2026-12-16 18:08,0.3914,0.2779,0.3887,0.2479
 CBB,2026-12-18,Air Force,Alabama State,2026-12-10 10:15,,,0.8821,
 CBB,2026-12-18,Air Force,Alabama State,2026-12-11 10:10,,,0.8773,
 CBB,2026-12-18,Air Force,Alabama State,2026-12-14 10:10,,,0.8845,
@@ -23565,11 +23607,13 @@ CBB,2026-12-18,Wichita State,South Carolina State,2026-12-16 10:11,,,0.9873,
 CFB,2026-12-18,Alabama,Cincinnati,2026-12-10 10:15,0.8043,,0.9168,
 CFB,2026-12-18,Alabama,Cincinnati,2026-12-11 17:40,0.8119,,0.9168,
 CFB,2026-12-18,Alabama,Cincinnati,2026-12-16 10:11,0.8173,,0.9168,
+CFB,2026-12-18,Alabama,Cincinnati,2026-12-16 18:08,0.8316,,0.9168,
 CFB,2026-12-18,Alabama,Cincinnati,open,0.7659,,,
 CFB,2026-12-18,BYU,Indiana,2026-12-10 10:15,0.5427,,0.4511,
 CFB,2026-12-18,BYU,Indiana,2026-12-10 18:21,0.5325,,0.4511,
 CFB,2026-12-18,BYU,Indiana,2026-12-13 17:40,0.5325,,0.4451,
 CFB,2026-12-18,BYU,Indiana,2026-12-14 17:40,0.5043,,0.4451,
+CFB,2026-12-18,BYU,Indiana,2026-12-16 18:08,0.4826,,0.4451,
 CFB,2026-12-18,BYU,Indiana,open,0.4365,,,
 CFB,2026-12-18,Florida Atlantic,UConn,2026-12-10 10:15,0.417,,0.4995,
 CFB,2026-12-18,Florida Atlantic,UConn,2026-12-12 17:40,0.4279,,0.4995,
@@ -24087,6 +24131,7 @@ ESP,2026-12-19,Barcelona,Real Sociedad,2026-12-11 10:10,0.8299,0.0983,0.7991,0.1
 ESP,2026-12-19,Barcelona,Real Sociedad,2026-12-11 17:40,0.8373,0.0949,0.7991,0.1232
 ESP,2026-12-19,Barcelona,Real Sociedad,2026-12-13 11:21,0.8383,0.0943,0.8013,0.1221
 ESP,2026-12-19,Barcelona,Real Sociedad,2026-12-13 17:40,0.8421,0.0947,0.7977,0.1243
+ESP,2026-12-19,Barcelona,Real Sociedad,2026-12-16 18:08,0.8493,0.091,0.7966,0.1248
 ESP,2026-12-19,Osasuna,Villarreal,2026-12-09 10:10,0.345,0.2587,,
 ESP,2026-12-19,Osasuna,Villarreal,2026-12-11 10:10,0.345,0.2587,0.3299,0.2688
 ESP,2026-12-19,Osasuna,Villarreal,2026-12-12 17:40,0.3449,0.2599,0.3249,0.2677
@@ -24094,6 +24139,7 @@ ESP,2026-12-19,Osasuna,Villarreal,2026-12-13 17:40,0.3449,0.2599,0.3222,0.2676
 ESP,2026-12-19,Osasuna,Villarreal,2026-12-14 10:10,0.3299,0.2612,0.3186,0.2674
 ESP,2026-12-19,Osasuna,Villarreal,2026-12-15 10:26,0.3194,0.2618,0.3186,0.2674
 ESP,2026-12-19,Osasuna,Villarreal,2026-12-15 17:41,0.3146,0.2659,0.3186,0.2674
+ESP,2026-12-19,Osasuna,Villarreal,2026-12-16 18:08,0.3122,0.2645,0.3186,0.2674
 ESP,2026-12-19,Sevilla,Racing Santander,2026-12-09 10:10,0.6036,0.2086,,
 ESP,2026-12-19,Sevilla,Racing Santander,2026-12-10 10:15,0.6135,0.2081,,
 ESP,2026-12-19,Sevilla,Racing Santander,2026-12-11 10:10,0.6163,0.2045,0.5635,0.2382
@@ -24105,6 +24151,7 @@ ESP,2026-12-19,Valencia,Espanyol,2026-12-11 10:10,0.4342,0.2872,0.4745,0.27
 ESP,2026-12-19,Valencia,Espanyol,2026-12-11 17:40,0.4379,0.2853,0.4745,0.27
 ESP,2026-12-19,Valencia,Espanyol,2026-12-13 11:21,0.4379,0.2853,0.479,0.2687
 ESP,2026-12-19,Valencia,Espanyol,2026-12-14 17:40,0.4508,0.2826,0.4809,0.2682
+ESP,2026-12-19,Valencia,Espanyol,2026-12-16 18:08,0.4527,0.2796,0.481,0.2683
 GER,2026-12-19,Bayer Leverkusen,Eintracht Frankfurt,2026-12-09 10:10,0.6208,0.1935,,
 GER,2026-12-19,Bayer Leverkusen,Eintracht Frankfurt,2026-12-11 10:10,0.6257,0.191,0.6338,0.211
 GER,2026-12-19,Bayer Leverkusen,Eintracht Frankfurt,2026-12-12 10:48,0.6148,0.1946,0.6336,0.2111
@@ -24138,6 +24185,7 @@ GER,2026-12-19,RB Leipzig,Borussia Dortmund,2026-12-12 17:40,0.4164,0.2379,0.305
 GER,2026-12-19,RB Leipzig,Borussia Dortmund,2026-12-13 11:21,0.4247,0.2372,0.3031,0.262
 GER,2026-12-19,RB Leipzig,Borussia Dortmund,2026-12-13 17:40,0.4331,0.2362,0.3031,0.262
 GER,2026-12-19,RB Leipzig,Borussia Dortmund,2026-12-14 10:10,0.426,0.2348,0.3031,0.2622
+GER,2026-12-19,RB Leipzig,Borussia Dortmund,2026-12-16 18:08,0.4272,0.2325,0.3031,0.2622
 GER,2026-12-19,SV Elversberg,Hamburg SV,2026-12-09 10:10,0.4613,0.2573,,
 GER,2026-12-19,SV Elversberg,Hamburg SV,2026-12-11 10:10,0.459,0.2586,0.3998,0.2646
 GER,2026-12-19,SV Elversberg,Hamburg SV,2026-12-11 17:40,0.4816,0.2519,0.4143,0.2619
@@ -24154,6 +24202,7 @@ ITA,2026-12-19,AC Milan,Como,2026-12-11 17:40,0.3656,0.2688,0.3775,0.2714
 ITA,2026-12-19,AC Milan,Como,2026-12-12 17:40,0.3789,0.2714,0.3738,0.2719
 ITA,2026-12-19,AC Milan,Como,2026-12-14 10:10,0.3755,0.2706,0.3744,0.2722
 ITA,2026-12-19,AC Milan,Como,2026-12-15 10:26,0.3656,0.2688,0.3744,0.2722
+ITA,2026-12-19,AC Milan,Como,2026-12-16 18:08,0.3697,0.2679,0.3743,0.2722
 ITA,2026-12-19,AS Roma,Juventus,2026-12-09 10:10,0.4722,0.2774,,
 ITA,2026-12-19,AS Roma,Juventus,2026-12-11 10:10,0.4722,0.2774,0.4565,0.2691
 ITA,2026-12-19,AS Roma,Juventus,2026-12-13 11:21,0.4702,0.2782,0.4492,0.271
@@ -24345,6 +24394,7 @@ ESP,2026-12-20,Deportivo,Real Madrid,2026-12-10 18:21,0.1172,0.1631,,
 ESP,2026-12-20,Deportivo,Real Madrid,2026-12-12 10:48,0.1172,0.1631,0.0772,0.1354
 ESP,2026-12-20,Deportivo,Real Madrid,2026-12-12 17:40,0.118,0.1574,0.0772,0.1354
 ESP,2026-12-20,Deportivo,Real Madrid,2026-12-13 17:40,0.1048,0.1572,0.0776,0.1358
+ESP,2026-12-20,Deportivo,Real Madrid,2026-12-16 18:08,0.094,0.1447,0.0766,0.1348
 ESP,2026-12-20,Getafe,Levante,2026-12-10 10:15,0.4059,0.2829,,
 ESP,2026-12-20,Getafe,Levante,2026-12-12 10:48,0.4059,0.2829,0.4009,0.2791
 ESP,2026-12-20,Getafe,Levante,2026-12-12 17:40,0.4097,0.2813,0.4009,0.2791
@@ -24384,6 +24434,7 @@ ITA,2026-12-20,Atalanta,Napoli,2026-12-12 17:40,0.3208,0.254,0.4474,0.2675
 ITA,2026-12-20,Atalanta,Napoli,2026-12-14 10:10,0.333,0.2509,0.4473,0.2676
 ITA,2026-12-20,Atalanta,Napoli,2026-12-14 17:40,0.3402,0.2516,0.4531,0.2668
 ITA,2026-12-20,Atalanta,Napoli,2026-12-15 10:26,0.353,0.248,0.4542,0.2666
+ITA,2026-12-20,Atalanta,Napoli,2026-12-16 18:08,0.3727,0.2468,0.4542,0.2666
 ITA,2026-12-20,Fiorentina,Bologna,2026-12-10 10:15,0.4037,0.2884,,
 ITA,2026-12-20,Fiorentina,Bologna,2026-12-12 10:48,0.4055,0.2851,0.3521,0.2778
 ITA,2026-12-20,Fiorentina,Bologna,2026-12-12 17:40,0.4055,0.2851,0.3553,0.2781
@@ -24941,6 +24992,7 @@ CBB,2026-12-22,Xavier,Creighton,2026-12-15 17:41,,,0.5643,
 CBB,2026-12-22,Xavier,Creighton,2026-12-16 10:11,,,0.5613,
 CFB,2026-12-22,Georgia Southern,Toledo,2026-12-13 17:40,0.718,,,
 CFB,2026-12-22,Georgia Southern,Toledo,2026-12-14 10:10,0.7136,,0.6876,
+CFB,2026-12-22,Georgia Southern,Toledo,2026-12-16 18:08,0.7659,,0.6876,
 CFB,2026-12-22,Georgia Southern,Toledo,open,0.705,,,
 CFB,2026-12-22,Miami (OH),Delaware,2026-12-13 17:40,0.4365,,,
 CFB,2026-12-22,Miami (OH),Delaware,2026-12-14 10:10,0.4365,,0.4967,
@@ -24977,6 +25029,7 @@ CFB,2026-12-23,Air Force,UTSA,2026-12-16 10:11,0.7335,,0.435,
 CFB,2026-12-23,Air Force,UTSA,open,0.705,,,
 CFB,2026-12-23,Jacksonville State,Louisiana,2026-12-13 17:40,0.4486,,,
 CFB,2026-12-23,Jacksonville State,Louisiana,2026-12-15 17:41,0.4486,,0.5052,
+CFB,2026-12-23,Jacksonville State,Louisiana,2026-12-16 18:08,0.4365,,0.5052,
 CFB,2026-12-23,Jacksonville State,Louisiana,open,0.5108,,,
 CFB,2026-12-23,New Mexico,Liberty,2026-12-13 17:40,0.417,,,
 CFB,2026-12-23,New Mexico,Liberty,2026-12-15 17:41,0.417,,0.6166,
