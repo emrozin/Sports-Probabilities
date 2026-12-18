@@ -40,7 +40,7 @@ player_id,name,team,position,status,chance_this_round,chance_next_round,news,new
 630,Taylor Harwood-Bellis,Aston Villa,DEF,available,,,,,472,5,0.22,0.30,4.5
 606,Triston Rowe,Aston Villa,DEF,available,,,,,0,0,0.00,0.00,4.0
 33,Tyrone Mings,Aston Villa,DEF,available,100.0,100.0,,2026-12-06T10:00:05.141137Z,515,5,0.20,0.03,4.4
-37,Victor Lindelöf,Aston Villa,DEF,doubtful,100.0,75.0,Hamstring injury - 75% chance of playing,2026-12-13T18:00:05.153898Z,1226,14,0.60,0.25,4.5
+37,Victor Lindelöf,Aston Villa,DEF,injured,100.0,0.0,Hamstring injury - Expected back 2 Jan,2026-12-13T18:00:05.153898Z,1226,14,0.60,0.25,4.5
 582,Brian Madjo,Aston Villa,FWD,available,100.0,100.0,,2026-08-15T16:00:07.974271Z,82,0,1.16,0.00,5.3
 166,Nicolas Jackson,Aston Villa,FWD,available,,,,,1098,14,6.46,1.22,7.1
 55,Ollie Watkins,Aston Villa,FWD,unavailable,0.0,0.0,Has joined Al Hilal permanently,2026-09-01T13:15:16.698799Z,0,0,0.00,0.00,7.8
@@ -61,7 +61,7 @@ player_id,name,team,position,status,chance_this_round,chance_next_round,news,new
 45,John McGinn,Aston Villa,MID,available,,,,,1154,13,3.47,2.36,5.4
 35,Lamare Bogarde,Aston Villa,MID,available,,,,,16,0,0.00,0.00,4.8
 44,Leon Bailey,Aston Villa,MID,unavailable,0.0,0.0,Has joined Olympiakos permanently,2026-09-04T12:35:14.472260Z,0,0,0.00,0.00,5.4
-618,Leon Goretzka,Aston Villa,MID,doubtful,100.0,75.0,Unspecified injury - 75% chance of playing,2026-12-13T17:00:05.801147Z,304,4,0.84,0.26,5.9
+618,Leon Goretzka,Aston Villa,MID,injured,100.0,0.0,Unspecified injury - Expected back 16 Jan,2026-12-13T17:00:05.801147Z,304,4,0.84,0.26,5.9
 607,Luka Lynch,Aston Villa,MID,unavailable,0.0,0.0,Has joined Oxford United on loan until January,2026-09-04T12:35:39.820426Z,0,0,0.00,0.00,4.5
 46,Ross Barkley,Aston Villa,MID,available,100.0,100.0,,2026-10-16T17:30:09.276181Z,425,4,0.66,0.23,4.8
 49,Samuel Iling-Junior,Aston Villa,MID,unavailable,0.0,0.0,Has joined Bolton Wanderers on loan for the rest of the season,2026-08-17T13:52:28.532616Z,0,0,0.00,0.00,5.0
@@ -99,7 +99,7 @@ player_id,name,team,position,status,chance_this_round,chance_next_round,news,new
 620,El Hadji Malick Diouf,Brentford,DEF,available,,,,,252,1,0.11,0.25,4.4
 93,Jannik Schuster,Brentford,DEF,injured,0.0,0.0,Knock - Unknown return date,2026-12-11T15:00:06.153300Z,298,3,0.10,0.54,4.3
 92,Kim Ji-soo,Brentford,DEF,available,,,,,0,0,0.00,0.00,4.4
-87,Kristoffer Ajer,Brentford,DEF,doubtful,,75.0,Illness - 75% chance of playing,2026-12-12T14:30:05.953302Z,1260,14,1.25,0.40,4.7
+87,Kristoffer Ajer,Brentford,DEF,available,,100.0,,2026-12-12T14:30:05.953302Z,1260,14,1.25,0.40,4.7
 88,Michael Kayode,Brentford,DEF,available,,,,,1191,14,1.04,1.38,4.5
 84,Nathan Collins,Brentford,DEF,injured,0.0,0.0,Knee injury - Expected back 26 Dec,2026-11-16T19:00:05.204970Z,241,3,0.51,0.05,5.4
 89,Rico Henry,Brentford,DEF,injured,0.0,0.0,Hip injury - Unknown return date,2026-10-27T16:30:09.444144Z,2,0,0.00,0.00,4.3
@@ -134,7 +134,7 @@ player_id,name,team,position,status,chance_this_round,chance_next_round,news,new
 115,Maxim De Cuyper,Brighton,DEF,available,,,,,1228,15,3.49,2.87,5.7
 120,Michael Svoboda,Brighton,DEF,available,,,,,96,1,0.01,0.03,5.0
 114,Olivier Boscagli,Brighton,DEF,available,100.0,100.0,,2026-11-29T15:30:05.876023Z,973,13,0.17,1.54,4.5
-328,Pascal Struijk,Brighton,DEF,available,100.0,100.0,,2026-10-16T17:30:09.428175Z,470,5,0.64,0.14,4.9
+328,Pascal Struijk,Brighton,DEF,doubtful,100.0,75.0,Unspecified injury - 75% chance of playing,2026-12-18T16:30:06.447312Z,470,5,0.64,0.14,4.9
 138,Charalampos Kostoulas,Brighton,FWD,available,,,,,915,11,3.58,0.28,5.4
 139,Evan Ferguson,Brighton,FWD,injured,0.0,0.0,Ankle injury - Unknown return date,2026-07-23T12:01:23.448357Z,0,0,0.00,0.00,4.9
 125,Georginio Rutter,Brighton,FWD,available,100.0,100.0,,2026-08-26T16:00:07.608056Z,432,4,1.18,1.04,5.2
@@ -253,7 +253,7 @@ player_id,name,team,position,status,chance_this_round,chance_next_round,news,new
 555,Remi Matthews,Crystal Palace,GK,available,,,,,0,0,0.00,0.00,3.9
 199,Walter Benítez,Crystal Palace,GK,available,,,,,450,5,0.00,0.00,4.4
 210,Adam Wharton,Crystal Palace,MID,available,100.0,100.0,,2026-07-23T12:01:23.498963Z,1330,15,0.58,1.54,5.3
-218,Cheick Doucouré,Crystal Palace,MID,available,,,,,0,0,0.00,0.00,4.7
+218,Cheick Doucouré,Crystal Palace,MID,doubtful,,75.0,Unspecified injury - 75% chance of playing,2026-12-18T16:00:07.962804Z,0,0,0.00,0.00,4.7
 214,Daichi Kamada,Crystal Palace,MID,available,,,,,1308,15,1.39,0.93,5.0
 647,Darío Osorio,Crystal Palace,MID,available,,,,,234,2,0.33,1.06,5.4
 241,Dwight McNeil,Crystal Palace,MID,available,,,,,540,6,0.71,0.56,5.2
