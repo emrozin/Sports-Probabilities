@@ -28,42 +28,42 @@ player_id,name,team,position,status,chance_this_round,chance_next_round,news,new
 7,Myles Lewis-Skelly,Arsenal,MID,available,,,,,501,6,0.22,0.68,5.2
 16,Noni Madueke,Arsenal,MID,available,100.0,100.0,,2026-10-28T00:00:08.492716Z,889,10,2.05,2.17,6.2
 24,Reiss Nelson,Arsenal,MID,unavailable,0.0,0.0,has departed the club as a free agent.,2026-08-29T00:33:08.556767Z,0,0,0.00,0.00,5.5
-611,Aaron Wan-Bissaka,Aston Villa,DEF,available,100.0,100.0,,2026-10-17T19:30:10.120990Z,363,4,0.00,0.14,4.5
+611,Aaron Wan-Bissaka,Aston Villa,DEF,available,100.0,100.0,,2026-10-17T19:30:10.120990Z,365,4,0.00,0.14,4.5
 38,Andrés García,Aston Villa,DEF,unavailable,0.0,0.0,Has joined Getafe on loan for the rest of the season,2026-10-21T13:24:48.628998Z,0,0,0.00,0.00,4.0
-36,Ian Maatsen,Aston Villa,DEF,available,100.0,100.0,,2026-09-12T18:00:08.729468Z,1055,12,0.56,0.82,4.4
+36,Ian Maatsen,Aston Villa,DEF,available,100.0,100.0,,2026-09-12T18:00:08.729468Z,1145,13,0.85,0.88,4.4
 39,Kosta Nedeljkovic,Aston Villa,DEF,unavailable,0.0,0.0,Has joined Rangers on loan for the rest of the season,2026-08-19T13:56:46.385411Z,0,0,0.00,0.00,4.0
 30,Lucas Digne,Aston Villa,DEF,unavailable,0.0,0.0,Has joined Paris Saint-Germain permanently,2026-08-10T14:03:30.089007Z,0,0,0.00,0.00,4.5
 596,Matteo Ruggeri,Aston Villa,DEF,available,100.0,100.0,,2026-10-10T18:00:10.750593Z,158,2,0.03,0.02,4.3
-32,Matty Cash,Aston Villa,DEF,available,100.0,100.0,,2026-11-15T10:30:05.648897Z,846,9,0.21,0.74,4.3
+32,Matty Cash,Aston Villa,DEF,available,100.0,100.0,,2026-11-15T10:30:05.648897Z,923,10,0.21,0.74,4.3
 672,Modou Kéba Cissé,Aston Villa,DEF,available,,,,,0,0,0.00,0.00,4.5
-34,Pau Torres,Aston Villa,DEF,available,100.0,100.0,,2026-09-12T18:00:08.712707Z,845,10,1.21,0.58,4.4
-630,Taylor Harwood-Bellis,Aston Villa,DEF,available,,,,,472,5,0.22,0.30,4.5
+34,Pau Torres,Aston Villa,DEF,available,100.0,100.0,,2026-09-12T18:00:08.712707Z,935,11,1.21,0.58,4.4
+630,Taylor Harwood-Bellis,Aston Villa,DEF,available,,,,,562,6,0.22,0.30,4.5
 606,Triston Rowe,Aston Villa,DEF,available,,,,,0,0,0.00,0.00,4.0
-33,Tyrone Mings,Aston Villa,DEF,available,100.0,100.0,,2026-12-06T10:00:05.141137Z,515,5,0.20,0.03,4.4
+33,Tyrone Mings,Aston Villa,DEF,available,100.0,100.0,,2026-12-06T10:00:05.141137Z,527,5,0.20,0.03,4.4
 37,Victor Lindelöf,Aston Villa,DEF,injured,0.0,0.0,Hamstring injury - Expected back 2 Jan,2026-12-13T18:00:05.153898Z,1226,14,0.60,0.25,4.5
 582,Brian Madjo,Aston Villa,FWD,available,100.0,100.0,,2026-08-15T16:00:07.974271Z,82,0,1.16,0.00,5.3
-166,Nicolas Jackson,Aston Villa,FWD,available,,,,,1098,14,6.46,1.22,7.1
+166,Nicolas Jackson,Aston Villa,FWD,available,,,,,1185,15,6.58,1.42,7.1
 55,Ollie Watkins,Aston Villa,FWD,unavailable,0.0,0.0,Has joined Al Hilal permanently,2026-09-01T13:15:16.698799Z,0,0,0.00,0.00,7.8
 56,Tammy Abraham,Aston Villa,FWD,available,100.0,100.0,,2026-08-15T16:00:07.558543Z,71,0,0.00,0.00,5.5
 667,James Wright,Aston Villa,GK,available,,,,,0,0,0.00,0.00,4.0
 29,Marco Bizot,Aston Villa,GK,available,100.0,100.0,,2026-09-17T07:30:09.058151Z,90,1,0.00,0.00,4.5
-597,Zion Suzuki,Aston Villa,GK,available,,,,,1260,14,0.00,0.01,5.1
-160,Alejandro Garnacho Ferreyra,Aston Villa,MID,not eligible,0.0,0.0,Ineligible to face parent club - Expected back 21 Dec,2026-12-13T19:00:06.022981Z,34,0,0.09,0.05,5.6
-52,Alysson Edward Franco da Rocha dos Santos,Aston Villa,MID,available,100.0,100.0,,2026-09-19T11:30:09.355376Z,591,7,1.69,0.21,5.0
+597,Zion Suzuki,Aston Villa,GK,available,,,,,1350,15,0.00,0.01,5.1
+160,Alejandro Garnacho Ferreyra,Aston Villa,MID,available,0.0,100.0,,2026-12-13T19:00:06.022981Z,34,0,0.09,0.05,5.6
+52,Alysson Edward Franco da Rocha dos Santos,Aston Villa,MID,available,100.0,100.0,,2026-09-19T11:30:09.355376Z,663,8,2.74,0.21,5.0
 48,Amadou Onana,Aston Villa,MID,injured,0.0,0.0,Knee injury - Unknown return date,2026-07-23T12:01:23.352497Z,0,0,0.00,0.00,4.9
-47,Boubacar Kamara,Aston Villa,MID,available,100.0,100.0,,2026-07-23T12:01:23.337269Z,1196,14,0.49,0.45,5.0
+47,Boubacar Kamara,Aston Villa,MID,available,100.0,100.0,,2026-07-23T12:01:23.337269Z,1286,15,0.49,0.45,5.0
 50,Bradley Burrowes,Aston Villa,MID,available,,,,,0,0,0.00,0.00,4.3
-41,Emiliano Buendía Stati,Aston Villa,MID,available,,,,,811,9,2.15,1.79,5.7
+41,Emiliano Buendía Stati,Aston Villa,MID,available,,,,,823,9,2.15,1.80,5.7
 51,George Hemmings,Aston Villa,MID,available,100.0,100.0,,2026-10-10T18:00:10.386738Z,316,4,0.07,0.18,4.2
-631,Ibrahim Mbaye,Aston Villa,MID,available,,,,,320,1,0.51,0.78,6.0
-54,Joao Gomes,Aston Villa,MID,available,100.0,100.0,,2026-09-16T19:30:08.742410Z,694,8,0.74,0.41,5.5
-53,Johan Manzambi,Aston Villa,MID,available,100.0,100.0,,2026-11-12T13:00:05.872260Z,794,11,2.67,1.98,6.2
-45,John McGinn,Aston Villa,MID,available,,,,,1154,13,3.47,2.36,5.3
+631,Ibrahim Mbaye,Aston Villa,MID,available,,,,,337,1,0.51,0.78,6.0
+54,Joao Gomes,Aston Villa,MID,suspended,100.0,0.0,Suspended until 2 Jan,2026-12-21T21:30:05.731548Z,748,9,0.74,0.41,5.5
+53,Johan Manzambi,Aston Villa,MID,available,100.0,100.0,,2026-11-12T13:00:05.872260Z,871,12,2.69,2.29,6.2
+45,John McGinn,Aston Villa,MID,available,,,,,1241,14,3.55,2.38,5.3
 35,Lamare Bogarde,Aston Villa,MID,available,,,,,16,0,0.00,0.00,4.8
 44,Leon Bailey,Aston Villa,MID,unavailable,0.0,0.0,Has joined Olympiakos permanently,2026-09-04T12:35:14.472260Z,0,0,0.00,0.00,5.4
 618,Leon Goretzka,Aston Villa,MID,injured,0.0,0.0,Unspecified injury - Expected back 16 Jan,2026-12-13T17:00:05.801147Z,304,4,0.84,0.26,5.9
 607,Luka Lynch,Aston Villa,MID,unavailable,0.0,0.0,Has joined Oxford United on loan until January,2026-09-04T12:35:39.820426Z,0,0,0.00,0.00,4.5
-46,Ross Barkley,Aston Villa,MID,available,100.0,100.0,,2026-10-16T17:30:09.276181Z,425,4,0.66,0.23,4.8
+46,Ross Barkley,Aston Villa,MID,available,100.0,100.0,,2026-10-16T17:30:09.276181Z,427,4,0.66,0.23,4.8
 49,Samuel Iling-Junior,Aston Villa,MID,unavailable,0.0,0.0,Has joined Bolton Wanderers on loan for the rest of the season,2026-08-17T13:52:28.532616Z,0,0,0.00,0.00,5.0
 64,Adam Smith,Bournemouth,DEF,available,,,,,1297,16,0.72,0.54,4.5
 61,Adrien Truffert,Bournemouth,DEF,available,,,,,1433,16,0.24,1.42,5.4
@@ -163,39 +163,39 @@ player_id,name,team,position,status,chance_this_round,chance_next_round,news,new
 561,Aaron Anselmino,Chelsea,DEF,injured,0.0,0.0,Thigh injury - Unknown return date,2026-12-01T14:30:05.580941Z,0,0,0.00,0.00,4.5
 146,Benoît Badiashile Mukinayi,Chelsea,DEF,unavailable,0.0,0.0,Has joined Napoli on loan for the rest of the season,2026-08-25T14:03:47.079414Z,0,0,0.00,0.00,4.5
 148,Jorrel Hato,Chelsea,DEF,injured,0.0,0.0,Back injury - Unknown return date,2026-10-29T22:00:09.909621Z,412,6,0.01,0.23,4.4
-151,Josh Acheampong,Chelsea,DEF,available,100.0,100.0,,2026-11-08T15:00:09.230933Z,945,10,0.23,0.10,4.5
-149,Levi Samuels Colwill,Chelsea,DEF,available,,,,,1140,13,1.64,0.36,4.8
-144,Malo Gusto,Chelsea,DEF,available,100.0,100.0,,2026-10-29T22:00:09.886054Z,414,4,0.20,0.46,4.7
+151,Josh Acheampong,Chelsea,DEF,available,100.0,100.0,,2026-11-08T15:00:09.230933Z,1035,11,0.23,0.11,4.5
+149,Levi Samuels Colwill,Chelsea,DEF,suspended,,0.0,Suspended until 30 Dec,2026-12-21T21:00:06.900717Z,1230,14,1.71,0.37,4.8
+144,Malo Gusto,Chelsea,DEF,available,100.0,100.0,,2026-10-29T22:00:09.886054Z,475,5,0.23,0.48,4.7
 150,Mamadou Sarr,Chelsea,DEF,unavailable,0.0,0.0,Has joined Real Sociedad on loan for the rest of the season,2026-08-29T00:34:23.077418Z,0,0,0.00,0.00,4.5
 152,Marco Palestra,Chelsea,DEF,available,100.0,100.0,,2026-08-24T18:30:07.421239Z,330,4,0.14,0.16,5.2
 200,Maxence Lacroix,Chelsea,DEF,available,100.0,100.0,,2026-10-28T23:00:10.088612Z,634,7,0.40,0.22,5.8
 670,Olutayo Subuloye,Chelsea,DEF,available,,,,,0,0,0.00,0.00,4.0
-583,Pep Chavarría,Chelsea,DEF,available,100.0,100.0,,2026-10-17T12:00:10.154091Z,817,8,0.10,0.62,4.9
+583,Pep Chavarría,Chelsea,DEF,available,100.0,100.0,,2026-10-17T12:00:10.154091Z,896,9,0.14,0.79,4.9
 142,Reece James,Chelsea,DEF,injured,0.0,0.0,Knee injury - Unknown return date,2026-10-10T13:30:08.699019Z,292,3,0.33,0.26,5.2
 143,Trevoh Chalobah,Chelsea,DEF,unavailable,0.0,0.0,Has joined Como permanently,2026-08-10T14:03:50.769483Z,0,0,0.00,0.00,5.5
 145,Wesley Fofana,Chelsea,DEF,available,100.0,100.0,,2026-07-23T12:01:23.464591Z,637,8,0.19,0.13,5.0
-136,Danny Welbeck,Chelsea,FWD,available,100.0,100.0,,2026-08-20T14:00:07.949090Z,310,3,0.38,0.20,5.7
+136,Danny Welbeck,Chelsea,FWD,available,100.0,100.0,,2026-08-20T14:00:07.949090Z,400,4,0.59,0.20,5.7
 170,Emmanuel Emegha,Chelsea,FWD,injured,0.0,0.0,Hamstring injury - Unknown return date,2026-12-12T18:00:05.679898Z,255,3,3.14,0.00,4.9
-165,João Pedro Junqueira de Jesus,Chelsea,FWD,doubtful,75.0,75.0,Thigh injury - 75% chance of playing,2026-10-24T16:30:09.687729Z,521,6,3.05,0.31,7.5
+165,João Pedro Junqueira de Jesus,Chelsea,FWD,available,75.0,100.0,,2026-10-24T16:30:09.687729Z,549,6,3.09,0.31,7.5
 168,Marc Guiu Paz,Chelsea,FWD,unavailable,0.0,0.0,Has joined RB Leipzig permanently,2026-09-01T13:24:48.857362Z,0,0,0.00,0.00,5.0
 169,Shumaira Mheuka,Chelsea,FWD,available,,,,,0,0,0.00,0.00,4.5
-28,Emiliano Martínez Romero,Chelsea,GK,available,100.0,100.0,,2026-10-17T13:30:08.724000Z,974,11,0.00,0.04,4.9
+28,Emiliano Martínez Romero,Chelsea,GK,available,100.0,100.0,,2026-10-17T13:30:08.724000Z,1064,12,0.00,0.04,4.9
 141,Filip Jörgensen,Chelsea,GK,unavailable,0.0,0.0,Has joined RC Strasbourg on loan for the rest of the season,2026-08-12T14:07:02.607115Z,0,0,0.00,0.00,5.0
 560,Mike Penders,Chelsea,GK,available,,,,,285,3,0.00,0.00,4.4
 140,Robert Lynch Sánchez,Chelsea,GK,unavailable,0.0,0.0,Has joined Como on loan for the rest of the season,2026-09-02T16:20:41.841936Z,90,1,0.00,0.01,4.9
 669,Teddy Sharman-Lowe,Chelsea,GK,available,,,,,0,0,0.00,0.00,3.9
-154,Cole Palmer,Chelsea,MID,available,100.0,100.0,,2026-09-21T13:00:09.022726Z,1320,15,3.48,1.82,9.5
+154,Cole Palmer,Chelsea,MID,available,100.0,100.0,,2026-09-21T13:00:09.022726Z,1348,15,3.64,1.90,9.5
 163,Dário Luís Essugo,Chelsea,MID,unavailable,0.0,0.0,Has joined RC Strasbourg on loan for the rest of the season,2026-09-02T16:20:41.865225Z,0,0,0.00,0.00,4.5
-157,Estêvão Almeida de Oliveira Gonçalves,Chelsea,MID,available,,,,,290,2,0.64,0.87,6.3
+157,Estêvão Almeida de Oliveira Gonçalves,Chelsea,MID,available,,,,,380,3,0.78,0.94,6.3
 164,Geovany Quenda,Chelsea,MID,available,100.0,100.0,,2026-07-24T20:30:10.609931Z,133,1,0.13,0.03,5.2
-158,Jamie Bynoe-Gittens,Chelsea,MID,available,100.0,100.0,,2026-09-26T05:30:09.245832Z,0,0,0.00,0.00,5.8
+158,Jamie Bynoe-Gittens,Chelsea,MID,doubtful,100.0,75.0,Unspecified injury - 75% chance of playing,2026-12-21T19:00:07.036652Z,0,0,0.00,0.00,5.8
 101,Jordan Henderson,Chelsea,MID,available,100.0,100.0,,2026-10-31T13:30:08.172741Z,683,7,0.48,0.65,4.9
 662,Mahdi Nicoll-Jazuli,Chelsea,MID,available,,,,,3,0,0.00,0.00,4.5
-159,Moisés Caicedo Corozo,Chelsea,MID,available,100.0,100.0,,2026-12-13T14:00:06.087368Z,806,10,0.19,0.66,5.3
-40,Morgan Rogers,Chelsea,MID,available,,,,,1330,15,3.92,2.16,8.0
-156,Pedro Lomba Neto,Chelsea,MID,available,,,,,1116,13,2.03,2.59,6.6
-161,Roméo Lavia,Chelsea,MID,available,,,,,892,11,0.96,0.26,5.0
-568,Valentín Barco,Chelsea,MID,available,,,,,131,1,0.58,0.23,5.3
+159,Moisés Caicedo Corozo,Chelsea,MID,available,100.0,100.0,,2026-12-13T14:00:06.087368Z,896,11,0.19,0.83,5.3
+40,Morgan Rogers,Chelsea,MID,available,,,,,1420,16,4.03,2.23,8.0
+156,Pedro Lomba Neto,Chelsea,MID,available,,,,,1206,14,2.19,2.85,6.6
+161,Roméo Lavia,Chelsea,MID,available,,,,,953,12,0.96,0.30,5.0
+568,Valentín Barco,Chelsea,MID,available,,,,,141,1,0.75,0.30,5.3
 182,Aurèle Amenda,Coventry City,DEF,available,100.0,100.0,,2026-09-17T07:30:09.329041Z,424,5,0.02,0.39,3.8
 173,Bobby Thomas,Coventry City,DEF,available,100.0,100.0,,2026-10-24T17:00:09.115906Z,1216,14,0.63,0.82,3.9
 91,Ethan Pinnock,Coventry City,DEF,available,,,,,1272,14,0.44,0.37,4.5
